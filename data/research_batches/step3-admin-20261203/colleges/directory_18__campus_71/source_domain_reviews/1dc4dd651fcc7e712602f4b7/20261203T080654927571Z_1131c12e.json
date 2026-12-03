@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 71,
+  "college_directory_id": 18,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sju.edu.in/about/contact-us"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "8ebd48f218c86dc650bed1bf580377b0ca00873966a54fc7ac4ca662c5de333b",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sju.edu.in",
+  "source_id": "src_61c80efdd0e45c81a36e925e",
+  "source_url": "https://www.sju.edu.in/about/contact-us"
+}

@@ -1,0 +1,80 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <a class="back-link" href="{{ url_for('campus_map') }}">â† Campus map</a>
+    <h1>{{ building.name if verified or admin_registered else 'Building details unavailable' }}</h1>
+    {% if verified or admin_registered %}
+      <p class="muted">{{ building.category or 'Information Pending' }} Â· {{ campus.name if campus else 'Information Pending' }}</p>
+    {% else %}
+      <p class="muted">This development record is not verified against an official campus source.</p>
+    {% endif %}
+  </div>
+  <span class="status-tag {{ 'good' if verified else 'warning' }}">{{ building.verification_status if verified or admin_registered else data_source_status }}</span>
+</section>
+{% if admin_registered %}
+<section class="panel college-source-warning" role="status">
+  <strong>{{ building.registration_status }}</strong> Â· Administrator Registered; this record has not been independently verified.
+</section>
+<section class="metric-grid">
+  <div class="metric-card"><div class="metric-top"><span>Registered floors</span></div><strong>{{ floors|length }}</strong><small>{{ building.registration_status }}</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Rooms</span></div><strong>{{ 'Registered' if rooms else 'Not Registered' }}</strong><small>{{ rooms|length }} record(s)</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Equipment</span></div><strong>{{ 'Registered' if equipment else 'Not Registered' }}</strong><small>{{ equipment|length }} record(s)</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Sensor data</span></div><strong>{{ data_source_status }}</strong><small>No readings are inferred from inventory records.</small></div>
+</section>
+<section class="panel room-panel">
+  <div class="panel-head"><div><p class="eyebrow">Registered floor records</p><h2>Floors</h2></div></div>
+  {% for floor in floors %}<div class="room-row"><div><strong>{{ floor.name or 'Information Pending' }}</strong><small>Floor number: {{ floor.floor_number if floor.floor_number is not none else 'Information Pending' }}</small></div><span>{{ floor.verification_status or 'Admin Registered' }}</span></div>
+  {% else %}<div class="empty-state">Information Pending Â— no floor records are registered.</div>{% endfor %}
+</section>
+<section class="panel room-panel">
+  <div class="panel-head"><div><p class="eyebrow">Registered rooms</p><h2>Rooms</h2></div></div>
+  {% for room in rooms %}<div class="room-row"><div><strong>{{ room.name or 'Information Pending' }}</strong><small>{{ room.room_type or 'Information Pending' }}</small></div><span>{{ room.verification_status or 'Admin Registered' }}</span></div>
+  {% else %}<div class="empty-state">Rooms Not Registered</div>{% endfor %}
+</section>
+<section class="panel room-panel">
+  <div class="panel-head"><div><p class="eyebrow">Registered equipment</p><h2>Equipment</h2></div></div>
+  {% for item in equipment %}<div class="room-row"><div><strong>{{ item.name or 'Information Pending' }}</strong><small>{{ item.equipment_type or 'Information Pending' }}</small></div><span>{{ item.verification_status or 'Admin Registered' }}</span></div>
+  {% else %}<div class="empty-state">Equipment Not Registered</div>{% endfor %}
+</section>
+{% elif not verified %}
+<section class="panel college-source-warning" role="note">
+  Building name, layout, floors, rooms and sensor assignments are not verified college information.
+  Infrastructure and live readings are therefore shown as Information Not Available.
+  {% if session.get('role') == 'Administrator' and campus %}
+  <p>To add or manage infrastructure for {{ campus.name }}, use the campus registration workspace.</p>
+  <a class="primary-button" href="{{ url_for('campus_detail', campus_id=campus.id) }}#infrastructure-editor">Admin: register campus infrastructure</a>
+  {% endif %}
+</section>
+{% else %}
+<section class="metric-grid">
+  <div class="metric-card accent"><div class="metric-top"><span>Connected sensors</span><b>âŒ</b></div><strong>{{ sensors|length }}</strong><small>authorized and fresh</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Verified floors</span><b>â–¦</b></div><strong>{{ floors|length }}</strong><small>{{ 'Registered' if floors else 'Information Pending' }}</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Verified rooms</span><b>â–¦</b></div><strong>{{ rooms|length }}</strong><small>{{ 'Registered' if rooms else 'Not Registered' }}</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Verified equipment</span><b>â–¦</b></div><strong>{{ equipment|length }}</strong><small>{{ 'Registered' if equipment else 'Not Registered' }}</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Building status</span><b>â—‡</b></div><strong>{{ building.status }}</strong><small>Based on authorized current sensor connection</small></div>
+</section>
+<section class="panel">
+  <div class="panel-head"><div><p class="eyebrow">Authorized sensor data</p><h2>Current readings</h2></div><span class="muted">{{ data_source_status }}</span></div>
+  <div class="sensor-grid">
+    {% for sensor in sensors %}<div class="sensor-item"><div><span class="sensor-name">{{ sensor.sensor_type }}</span><span class="sensor-unit">{{ sensor.unit or '' }}</span></div><strong>{{ sensor.last_value }}</strong><small class="online-dot">â— {{ sensor.status }} Â· {{ sensor.last_seen_at or sensor.updated_at }}</small></div>
+    {% else %}<div class="empty-state">Data Not Available â€” no fresh, authorized sensor readings are connected.</div>{% endfor %}
+  </div>
+</section>
+<section class="panel room-panel">
+  <div class="panel-head"><div><p class="eyebrow">Verified floor records</p><h2>Floors</h2></div></div>
+  {% for floor in floors %}<div class="room-row"><div><strong>{{ floor.name or 'Information Pending' }}</strong><small>Floor number: {{ floor.floor_number if floor.floor_number is not none else 'Information Pending' }}</small></div></div>
+  {% else %}<div class="empty-state">Information Pending Â— no verified floors are registered.</div>{% endfor %}
+</section>
+<section class="panel room-panel">
+  <div class="panel-head"><div><p class="eyebrow">Verified room records</p><h2>Rooms and device status</h2></div><span class="muted">Unknown means no fresh authorized reading</span></div>
+  {% for room in rooms %}<div class="room-row"><div><strong>{{ room.name }}</strong><small>{{ room.room_type or 'Information Pending' }} Â· capacity {{ room.capacity if room.capacity is not none else 'Information Pending' }} Â· occupancy {{ room.occupancy if room.occupancy is not none else 'Data Not Available' }}</small><small>{{ room.data_source_status }}</small></div><div class="room-controls">{% for device, state in room.device_states.items() %}<span class="status-tag {{ 'good' if state in ['ON', 'OFF'] else 'warning' }}">{{ device }} {{ state }}</span>{% endfor %}</div></div>
+  {% else %}<div class="empty-state">Rooms Not Registered</div>{% endfor %}
+</section>
+<section class="panel room-panel">
+  <div class="panel-head"><div><p class="eyebrow">Verified equipment</p><h2>Equipment</h2></div></div>
+  {% for item in equipment %}<div class="room-row"><div><strong>{{ item.name or 'Information Pending' }}</strong><small>{{ item.equipment_type or 'Information Pending' }}</small></div></div>
+  {% else %}<div class="empty-state">Equipment Not Registered</div>{% endfor %}
+</section>
+{% endif %}
+{% endblock %}

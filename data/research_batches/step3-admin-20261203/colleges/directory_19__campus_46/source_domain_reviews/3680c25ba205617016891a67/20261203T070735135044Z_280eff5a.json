@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 46,
+  "college_directory_id": 19,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://mccblr.edu.in/wp-content/uploads/2026/01/Grievance-Policy-2024.pdf"
+  ],
+  "review_note": "Official Mount Carmel College grievance policy identifies the institution and 58 Palace Road address.",
+  "review_sha256": "dc9474c7e6e0e3cfb072755750234aa8f67335bba20e231a2e8cc76368c9409d",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "mccblr.edu.in",
+  "source_id": "src_4131d391c5e2db487904ecf3",
+  "source_url": "https://mccblr.edu.in/wp-content/uploads/2026/01/Grievance-Policy-2024.pdf"
+}

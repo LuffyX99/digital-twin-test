@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 73,
+  "college_directory_id": 21,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.vcj.edu.in/institutions"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "4164ef7aa9a14727978759a0f20b900e19cd50067ac4b89cc0580e3899945e43",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.vcj.edu.in",
+  "source_id": "src_abdd7cf079631ba8b76b54f1",
+  "source_url": "https://www.vcj.edu.in/institutions"
+}

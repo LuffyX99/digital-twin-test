@@ -1,0 +1,572 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "New Horizon College of Engineering",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/4a42060bd7c1474f098428210ef2adad08dc481e843209250950dca64095b228.html",
+      "campus_id": 65,
+      "canonical_url": "https://newhorizoncollegeofengineering.in/",
+      "classification_evidence": "Official NHCE website identifies the college and Bellandur campus address.",
+      "college_directory_id": 11,
+      "content_sha256": "4a42060bd7c1474f098428210ef2adad08dc481e843209250950dca64095b228",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:07:34.470994Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official NHCE website identifies the college and Bellandur campus address.",
+          "discovered_at": "2026-12-03T07:07:34.470994Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:43.091819Z",
+      "last_discovered_at": "2026-12-03T07:07:34.470994Z",
+      "last_final_url": "https://newhorizoncollegeofengineering.in/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "01a8512bd3020e3ec98d0c98310ab1db008cddbeeaa30a57710788072b68c359",
+      "metadata_version": "meta_01a8512bd3020e3ec98d0c98",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official NHCE website identifies the college and Bellandur campus address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:11.119494Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:40.866040Z",
+          "attempts": 1,
+          "content_sha256": "4a42060bd7c1474f098428210ef2adad08dc481e843209250950dca64095b228",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://newhorizoncollegeofengineering.in/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "newhorizoncollegeofengineering.in",
+      "source_id": "src_a0474ea471a3ee428b682c5e",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://newhorizoncollegeofengineering.in/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/f0d3573ee1245a40b1af4951d6574e1f08fac079c2c43478ed01a6d2995bbe41.html",
+      "campus_id": 65,
+      "canonical_url": "https://newhorizoncollegeofengineering.in/infrastructure/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 11,
+      "content_sha256": "f0d3573ee1245a40b1af4951d6574e1f08fac079c2c43478ed01a6d2995bbe41",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:36.465973Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.465973Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:46.953656Z",
+      "last_discovered_at": "2026-12-03T07:12:36.465973Z",
+      "last_final_url": "https://newhorizoncollegeofengineering.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:12.801124Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:43.956509Z",
+          "attempts": 1,
+          "content_sha256": "f0d3573ee1245a40b1af4951d6574e1f08fac079c2c43478ed01a6d2995bbe41",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://newhorizoncollegeofengineering.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "newhorizoncollegeofengineering.in",
+      "source_id": "src_b391c16e46f639ab56e126ae",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://newhorizoncollegeofengineering.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/5dc85df8e07a1b07f82455c61bbe7ab3c94f9a8f318b628c13df851cfef626d1.html",
+      "campus_id": 65,
+      "canonical_url": "https://information-science-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 11,
+      "content_sha256": "5dc85df8e07a1b07f82455c61bbe7ab3c94f9a8f318b628c13df851cfef626d1",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:36.602118Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.602118Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:49.307444Z",
+      "last_discovered_at": "2026-12-03T07:12:36.602118Z",
+      "last_final_url": "https://information-science-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:14.860228Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:47.682409Z",
+          "attempts": 1,
+          "content_sha256": "5dc85df8e07a1b07f82455c61bbe7ab3c94f9a8f318b628c13df851cfef626d1",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://information-science-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "information-science-engineering.newhorizoncollegeofengineering.in",
+      "source_id": "src_f02eabdfe4d39b12cf75e676",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://information-science-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/c90ac6e7e7dfd5627665c03732b5cc1715837a46626c4aa77500f6088637648d.html",
+      "campus_id": 65,
+      "canonical_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 11,
+      "content_sha256": "c90ac6e7e7dfd5627665c03732b5cc1715837a46626c4aa77500f6088637648d",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:36.704503Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.704503Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:51.171271Z",
+      "last_discovered_at": "2026-12-03T07:12:36.704503Z",
+      "last_final_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:16.513477Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:49.797567Z",
+          "attempts": 1,
+          "content_sha256": "c90ac6e7e7dfd5627665c03732b5cc1715837a46626c4aa77500f6088637648d",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in",
+      "source_id": "src_365aa1de205c0270251de415",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/95c30e59132e86749c9e50d54b5a29bf894c020e25dbb89458a0e640d8023ec6.html",
+      "campus_id": 65,
+      "canonical_url": "https://department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 11,
+      "content_sha256": "95c30e59132e86749c9e50d54b5a29bf894c020e25dbb89458a0e640d8023ec6",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:36.799192Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.799192Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:54.012038Z",
+      "last_discovered_at": "2026-12-03T07:12:36.799192Z",
+      "last_final_url": "https://department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:18.229847Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:51.699844Z",
+          "attempts": 1,
+          "content_sha256": "95c30e59132e86749c9e50d54b5a29bf894c020e25dbb89458a0e640d8023ec6",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in",
+      "source_id": "src_9b1b0419dd5f87a4ef9e8373",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/e191d37ca50bb8255975fa24439cd561761caf5fceee872affc32577349e1026.html",
+      "campus_id": 65,
+      "canonical_url": "https://mechanical-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 11,
+      "content_sha256": "e191d37ca50bb8255975fa24439cd561761caf5fceee872affc32577349e1026",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:36.887277Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.887277Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:56.880649Z",
+      "last_discovered_at": "2026-12-03T07:12:36.887277Z",
+      "last_final_url": "https://mechanical-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:19.859583Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:54.465430Z",
+          "attempts": 1,
+          "content_sha256": "e191d37ca50bb8255975fa24439cd561761caf5fceee872affc32577349e1026",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://mechanical-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "mechanical-engineering.newhorizoncollegeofengineering.in",
+      "source_id": "src_11ee4752f29c8c4305409c1f",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://mechanical-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/9f8b858ec3b2b4113081eae9288ccf815ab825d93579b334eb7e12b1df6618a1.pdf",
+      "campus_id": 65,
+      "canonical_url": "https://newhorizoncollegeofengineering.in/wp-content/uploads/2025/02/Tweaked-MCA-2024-25-final-academic-ruls-and-regulation.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 11,
+      "content_sha256": "9f8b858ec3b2b4113081eae9288ccf815ab825d93579b334eb7e12b1df6618a1",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:12:36.981499Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.981499Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "New Horizon College of Engineering",
+      "last_checked_at": "2026-12-03T07:21:58.035128Z",
+      "last_discovered_at": "2026-12-03T07:12:36.981499Z",
+      "last_final_url": "https://newhorizoncollegeofengineering.in/wp-content/uploads/2025/02/Tweaked-MCA-2024-25-final-academic-ruls-and-regulation.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Tue, 25 Feb 2025 08:56:11 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:21.512881Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:57.347615Z",
+          "attempts": 1,
+          "content_sha256": "9f8b858ec3b2b4113081eae9288ccf815ab825d93579b334eb7e12b1df6618a1",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://newhorizoncollegeofengineering.in/wp-content/uploads/2025/02/Tweaked-MCA-2024-25-final-academic-ruls-and-regulation.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "newhorizoncollegeofengineering.in",
+      "source_id": "src_39c44be2cfb4f3978e950322",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://newhorizoncollegeofengineering.in/wp-content/uploads/2025/02/Tweaked-MCA-2024-25-final-academic-ruls-and-regulation.pdf"
+    }
+  ]
+}

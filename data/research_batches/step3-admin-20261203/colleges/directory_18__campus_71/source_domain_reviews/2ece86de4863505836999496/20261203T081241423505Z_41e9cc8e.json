@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 71,
+  "college_directory_id": 18,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sju.edu.in/assets/documents/Best-pracatices-and-major-highlights-2022-24.pdf"
+  ],
+  "review_note": "Source is on the official institutional domain or government regulator domain. Use only source-stated campus facts; no inferred physical parent links.",
+  "review_sha256": "c67745d0f84f39b2bd400b919455d375fc0d6772d68c9a307fb60985fb10c579",
+  "reviewed_at": "2026-12-03T08:12:40.649496Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sju.edu.in",
+  "source_id": "src_0b430d00c1682da215a92d97",
+  "source_url": "https://www.sju.edu.in/assets/documents/Best-pracatices-and-major-highlights-2022-24.pdf"
+}

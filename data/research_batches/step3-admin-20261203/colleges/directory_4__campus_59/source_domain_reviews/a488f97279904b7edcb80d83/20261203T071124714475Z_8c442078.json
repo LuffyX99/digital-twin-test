@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 59,
+  "college_directory_id": 4,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.msrit.edu/department/ise.html"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "7669ae9c6dc0980184981da8ffb0c0072de0755f9f37f612b81b8635650eb623",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.msrit.edu",
+  "source_id": "src_72465ae8f7279cead14abbac",
+  "source_url": "https://www.msrit.edu/department/ise.html"
+}

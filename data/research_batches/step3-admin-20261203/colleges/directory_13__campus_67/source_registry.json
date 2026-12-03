@@ -1,0 +1,630 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 67,
+  "college_directory_id": 13,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Dr. Ambedkar Institute of Technology",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 67,
+      "canonical_url": "https://drait.edu.in/home/Contact-Us",
+      "classification_evidence": "Official Dr. AIT contact page identifies the institute and Mallathahalli address.",
+      "college_directory_id": 13,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:07:34.720380Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official Dr. AIT contact page identifies the institute and Mallathahalli address.",
+          "discovered_at": "2026-12-03T07:07:34.720380Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "Dr. Ambedkar Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:37.630439Z",
+      "last_discovered_at": "2026-12-03T07:07:34.720380Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "3764b65488337123c3ccb1a4dce1e9d3fd6977902f06b61a28ed5ad64a628022",
+      "metadata_version": "meta_3764b65488337123c3ccb1a4",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official Dr. AIT contact page identifies the institute and Mallathahalli address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:34.946674Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:26.015551Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:36.411225Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "drait.edu.in",
+      "source_id": "src_0c9010a72a4acd050c03ef26",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://drait.edu.in/home/Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 67,
+      "canonical_url": "https://drait.edu.in/assets/files/NAAC/NAAC_SSR.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 13,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:37.603059Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:37.603059Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "Dr. Ambedkar Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:38.861311Z",
+      "last_discovered_at": "2026-12-03T07:12:37.603059Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:36.927841Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:27.662253Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:37.671612Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "drait.edu.in",
+      "source_id": "src_5c5f539513c7a2bce22a8f31",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://drait.edu.in/assets/files/NAAC/NAAC_SSR.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 67,
+      "canonical_url": "https://drait.edu.in/home/Library-Location-and-Services",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 13,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:37.689713Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:37.689713Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "Dr. Ambedkar Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:40.192168Z",
+      "last_discovered_at": "2026-12-03T07:12:37.689713Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:38.975756Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:29.279887Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:38.921108Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "drait.edu.in",
+      "source_id": "src_80476514cf616f6d2899a28d",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://drait.edu.in/home/Library-Location-and-Services"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 67,
+      "canonical_url": "https://drait.edu.in/home/Institute",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 13,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:37.775727Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:37.775727Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "Dr. Ambedkar Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:41.548000Z",
+      "last_discovered_at": "2026-12-03T07:12:37.775727Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:41.028043Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:30.807225Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:40.261565Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "drait.edu.in",
+      "source_id": "src_0aed4c16f2f298d1597edde2",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://drait.edu.in/home/Institute"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 67,
+      "canonical_url": "https://drait.edu.in/home/Electrical-and-Electronics-Engineering-Facilities",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 13,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:37.860591Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:37.860591Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "Dr. Ambedkar Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:42.918729Z",
+      "last_discovered_at": "2026-12-03T07:12:37.860591Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:43.045688Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:32.692441Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:41.615378Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "drait.edu.in",
+      "source_id": "src_031883853587dd99a0ea7820",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://drait.edu.in/home/Electrical-and-Electronics-Engineering-Facilities"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 67,
+      "canonical_url": "https://drait.edu.in/home/Physics-Facilities",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 13,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:37.947462Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:37.947462Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "Dr. Ambedkar Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:44.290903Z",
+      "last_discovered_at": "2026-12-03T07:12:37.947462Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:45.084026Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:34.244154Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:42.979585Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "drait.edu.in",
+      "source_id": "src_692dbb3cb3e0508d53f48341",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://drait.edu.in/home/Physics-Facilities"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://mechanical-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "01212abf37776378461e5272a7a2cc3786aa14beee12feb5839000f49a27015e",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "mechanical-engineering.newhorizoncollegeofengineering.in",
+  "source_id": "src_11ee4752f29c8c4305409c1f",
+  "source_url": "https://mechanical-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+}

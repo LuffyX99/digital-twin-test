@@ -1,0 +1,172 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 75,
+  "college_directory_id": 23,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "MES College",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/bce414b18ce53652e64c9f674f7da5863d2b67b60b86ffa468b41c64bb7987f9.html",
+      "campus_id": 75,
+      "canonical_url": "https://www.mesacs.in/contact",
+      "classification_evidence": "Official MES College of Arts, Commerce & Science contact page identifies the college and Malleswaram address.",
+      "college_directory_id": 23,
+      "content_sha256": "bce414b18ce53652e64c9f674f7da5863d2b67b60b86ffa468b41c64bb7987f9",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:07:35.293671Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official MES College of Arts, Commerce & Science contact page identifies the college and Malleswaram address.",
+          "discovered_at": "2026-12-03T07:07:35.293671Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "MES College",
+      "last_checked_at": "2026-12-03T07:23:45.798632Z",
+      "last_discovered_at": "2026-12-03T07:07:35.293671Z",
+      "last_final_url": "https://www.mesacs.in/contact",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "3621de8cc126dd63f2e9f31bac9e62e51e7a5f3b0f9b0586a3f6fcc9ec27ab7e",
+      "metadata_version": "meta_3621de8cc126dd63f2e9f31b",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official MES College of Arts, Commerce & Science contact page identifies the college and Malleswaram address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:18.032268Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:23:44.786013Z",
+          "attempts": 1,
+          "content_sha256": "bce414b18ce53652e64c9f674f7da5863d2b67b60b86ffa468b41c64bb7987f9",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.mesacs.in/contact",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.mesacs.in",
+      "source_id": "src_4c170fc96e4ed0eff4f9d79a",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://www.mesacs.in/contact"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/735c427b3a2cac19df521478b6e90169fd0c2f5bb2957ebc4f683e46012ce353.html",
+      "campus_id": 75,
+      "canonical_url": "https://www.mesacs.in/infrastructure/introduction",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 23,
+      "content_sha256": "735c427b3a2cac19df521478b6e90169fd0c2f5bb2957ebc4f683e46012ce353",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:39.366454Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:39.366454Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "MES College",
+      "last_checked_at": "2026-12-03T07:23:47.005361Z",
+      "last_discovered_at": "2026-12-03T07:12:39.366454Z",
+      "last_final_url": "https://www.mesacs.in/infrastructure/introduction",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:19.735538Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:23:46.176830Z",
+          "attempts": 1,
+          "content_sha256": "735c427b3a2cac19df521478b6e90169fd0c2f5bb2957ebc4f683e46012ce353",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.mesacs.in/infrastructure/introduction",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.mesacs.in",
+      "source_id": "src_5ad46e428cdb9410704bc8ed",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.mesacs.in/infrastructure/introduction"
+    }
+  ]
+}

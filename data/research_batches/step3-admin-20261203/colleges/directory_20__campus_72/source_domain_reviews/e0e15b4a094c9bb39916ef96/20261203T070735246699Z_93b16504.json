@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 72,
+  "college_directory_id": 20,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://nmkrv.edu.in/about-us/"
+  ],
+  "review_note": "Official NMKRV page identifies NMKRV College and its Bengaluru context.",
+  "review_sha256": "ffbeaabd64b5d8b634f8a6af1aaae7df1e6906c71da5b92a890ccf2e1142a7ab",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "nmkrv.edu.in",
+  "source_id": "src_e3b83cb3bb7d06044cef2b36",
+  "source_url": "https://nmkrv.edu.in/about-us/"
+}

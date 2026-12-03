@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 66,
+  "college_directory_id": 12,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.cmrit.ac.in/placements/college-resources/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "36c82dbd979761ac17b8830b73c43e2a4f5636c558827ea6390c542448c191be",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.cmrit.ac.in",
+  "source_id": "src_2c72c02cbec48ea4d008b551",
+  "source_url": "https://www.cmrit.ac.in/placements/college-resources/"
+}

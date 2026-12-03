@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/issues.css') }}">
+<section class="page-head">
+  <div>
+    <p class="eyebrow">Campus facilities</p>
+    <h1>Maintenance management</h1>
+    <p class="muted">{% if session.get('role') == 'Administrator' %}Review and track reported campus issues.{% else %}Send a facilities issue to the campus team and follow its status.{% endif %}</p>
+  </div>
+</section>
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% for category, message in messages %}
+    <div class="issue-notice {{ category }}" role="status">{{ message }}</div>
+  {% endfor %}
+{% endwith %}
+<section class="issue-layout">
+  <form class="panel issue-form" method="post">
+    <div class="panel-head">
+      <div><p class="eyebrow">New report</p><h2>Tell us what needs attention</h2></div>
+    </div>
+    <label for="building_id">Building</label>
+    <select id="building_id" name="building_id" required>
+      <option value="">Choose a building</option>
+      {% for building in buildings %}<option value="{{ building.id }}">{{ building.name }}</option>{% endfor %}
+    </select>
+    <label for="category">Issue category</label>
+    <select id="category" name="category" required>
+      {% for category in categories %}<option value="{{ category }}">{{ category }}</option>{% endfor %}
+    </select>
+    <label for="description">Description</label>
+    <textarea id="description" name="description" rows="5" maxlength="1000" placeholder="Describe the issue and where it is happening..." required></textarea>
+    <button class="primary-button" type="submit">Submit issue</button>
+  </form>
+  <section class="panel issue-list">
+    <div class="panel-head">
+      <div><p class="eyebrow">{% if session.get('role') == 'Administrator' %}Campus requests{% else %}Your assigned work and reports{% endif %}</p><h2>Maintenance register</h2></div>
+      <span class="status-tag good">{{ issues|length }} reports</span>
+    </div>
+    {% for issue in issues %}
+      <article class="issue-item">
+        <div class="issue-item-head">
+          <div><strong>{{ issue.title or issue.category }} · {{ issue.building_name }}</strong><small>{% if session.get('role') == 'Administrator' %}Reported by {{ issue.reporter_username }} · {% endif %}{{ issue.created_at }}</small></div>
+          <span class="status-tag {{ 'good' if issue.status in ['Resolved', 'Closed'] else 'warning' if issue.status in ['Assigned', 'In Progress', 'Pending'] else 'critical' }}">{{ issue.status }}</span>
+        </div>
+        <p>{{ issue.description }}</p>
+        {% if issue.maintenance_request and session.get('role') == 'Administrator' %}
+          <form class="issue-status-form" method="post" action="{{ url_for('update_maintenance_request_form', request_id=issue.id) }}" enctype="multipart/form-data">
+            <label for="status-{{ issue.id }}">Status</label>
+            <select id="status-{{ issue.id }}" name="status">
+              {% for status in ('New', 'Pending', 'Assigned', 'In Progress', 'Resolved', 'Closed') %}<option value="{{ status }}" {{ 'selected' if issue.status == status else '' }}>{{ status }}</option>{% endfor %}
+            </select>
+            <label for="assignee-{{ issue.id }}">Assign Faculty</label>
+            <select id="assignee-{{ issue.id }}" name="assigned_to">
+              <option value="">Keep current assignment</option>
+              {% for faculty in faculty_members %}<option value="{{ faculty.username }}" {{ 'selected' if issue.assigned_to == faculty.username else '' }}>{{ faculty.display_name or faculty.name or faculty.username }}</option>{% endfor %}
+            </select>
+            <label for="priority-{{ issue.id }}">Priority</label>
+            <select id="priority-{{ issue.id }}" name="priority">
+              {% for priority in ('Low', 'Medium', 'High', 'Critical') %}<option value="{{ priority }}" {{ 'selected' if issue.priority == priority else '' }}>{{ priority }}</option>{% endfor %}
+            </select>
+            {% if issue.status == 'Resolved' %}<label for="remarks-{{ issue.id }}">Repair verification note</label><textarea id="remarks-{{ issue.id }}" name="remarks" maxlength="1000"></textarea>{% endif %}
+            <button class="secondary-button" type="submit">Save request</button>
+          </form>
+        {% elif issue.maintenance_request and session.get('role') == 'Faculty' and issue.assigned_to == session.get('user') %}
+          <form class="issue-status-form" method="post" action="{{ url_for('update_maintenance_request_form', request_id=issue.id) }}" enctype="multipart/form-data">
+            <label for="faculty-status-{{ issue.id }}">Update status</label>
+            <select id="faculty-status-{{ issue.id }}" name="status">
+              {% for status in ('In Progress', 'Resolved') %}<option value="{{ status }}" {{ 'selected' if issue.status == status else '' }}>{{ status }}</option>{% endfor %}
+            </select>
+            <label for="remarks-{{ issue.id }}">Repair remarks (required for completion)</label>
+            <textarea id="remarks-{{ issue.id }}" name="remarks" maxlength="1000"></textarea>
+            <label for="evidence-{{ issue.id }}">Upload evidence (PNG, JPEG, WebP or PDF)</label>
+            <input id="evidence-{{ issue.id }}" name="evidence" type="file" accept=".png,.jpg,.jpeg,.webp,.pdf">
+            <button class="secondary-button" type="submit">Submit update</button>
+          </form>
+        {% elif not issue.maintenance_request and session.get('role') == 'Administrator' %}
+          <form class="issue-status-form" method="post" action="{{ url_for('update_issue_status', issue_id=issue.id) }}">
+            <label for="status-{{ issue.id }}">Update status</label>
+            <select id="status-{{ issue.id }}" name="status">
+              {% for status in ('Open', 'In Progress', 'Resolved') %}<option value="{{ status }}" {{ 'selected' if issue.status == status else '' }}>{{ status }}</option>{% endfor %}
+            </select>
+            <button class="secondary-button" type="submit">Save</button>
+          </form>
+        {% endif %}
+        {% if issue.evidence_files %}
+          <div class="maintenance-evidence"><strong>Evidence</strong>{% for evidence in issue.evidence_files %}<a href="{{ url_for('download_maintenance_evidence', evidence_id=evidence.id) }}">{{ evidence.original_name }}</a>{% endfor %}</div>
+        {% endif %}
+      </article>
+    {% else %}
+      <div class="empty-state">No issue reports yet.</div>
+    {% endfor %}
+  </section>
+</section>
+{% endblock %}

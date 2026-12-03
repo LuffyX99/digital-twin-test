@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="admin-page admin-management" data-admin-management-section="{{ section }}" data-management-campus-id="{{ campus.id if campus else '' }}">
+  <header class="management-heading">
+    <div><p class="eyebrow">SMART CAMPUS OPERATIONS</p><h1>{{ page }}</h1><p class="muted">Changes are saved to the connected MongoDB database.</p></div>
+    {% if section in ['buildings', 'rooms', 'equipment'] %}
+    <label class="dashboard-campus-picker">Managed campus
+      <select id="management-campus-picker" aria-label="Select managed campus">
+        {% for item in campuses %}<option value="{{ item.id }}" {{ 'selected' if campus and item.id == campus.id else '' }}>{{ item.name }}{% if item.demo_seed_key %} · DEMO / SIMULATED{% endif %}</option>{% endfor %}
+      </select>
+    </label>
+    {% endif %}
+  </header>
+  <p id="management-message" class="management-message" role="status" aria-live="polite">Loading saved records…</p>
+
+  {% if section == 'buildings' %}
+  <div class="management-columns">
+    <form class="panel management-form" id="building-create-form">
+      <p class="eyebrow">Campus infrastructure</p><h2>Add Building</h2>
+      <label>Name<input name="name" maxlength="120" required></label>
+      <label>Category<input name="category" maxlength="80" placeholder="Optional; shown as Information Pending when unknown"></label>
+      <button class="primary-button" type="submit">Save building</button>
+    </form>
+    <form class="panel management-form" id="floor-create-form">
+      <p class="eyebrow">Building levels</p><h2>Add Floor</h2>
+      <label>Building<select name="building_id" data-building-options required></select></label>
+      <label>Floor number<input name="floor_number" type="number" step="1" required></label>
+      <label>Display name<input name="name" maxlength="80" placeholder="Optional; leave blank if unavailable"></label>
+      <button class="primary-button" type="submit">Save floor</button>
+    </form>
+  </div>
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Persistent records</p><h2>Buildings</h2></div></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Category</th><th>Data classification</th><th>Actions</th></tr></thead><tbody id="management-buildings"></tbody></table></div></section>
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Parent-linked records</p><h2>Floors</h2></div></div><div class="table-wrap"><table><thead><tr><th>Building</th><th>Floor</th><th>Name</th><th>Actions</th></tr></thead><tbody id="management-floors"></tbody></table></div></section>
+
+  {% elif section == 'rooms' %}
+  <form class="panel management-form management-create-form" id="room-create-form">
+    <p class="eyebrow">Room directory</p><h2>Add Room or Classroom</h2>
+    <label>Building<select name="building_id" data-building-options required></select></label>
+    <label>Floor<select name="floor_id" data-floor-options><option value="">No floor assigned</option></select></label>
+    <label>Name<input name="name" maxlength="100" required></label>
+    <label>Room type<input name="room_type" maxlength="80" placeholder="Classroom, Lab, Library" required></label>
+    <label>Normalized type<select name="type"><option value="">Not supplied</option><option value="classroom">Classroom</option><option value="lab">Lab</option><option value="seminar_hall">Seminar hall</option><option value="study_room">Study room</option><option value="other">Other</option></select></label>
+    <label>Capacity<input name="capacity" type="number" min="1" step="1"></label>
+    <label>Confidence (0 to 1, if available)<input name="confidence" type="number" min="0" max="1" step="any"></label>
+    <button class="primary-button" type="submit">Save room</button>
+  </form>
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Campus inventory</p><h2>Rooms &amp; Classrooms</h2></div></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Building</th><th>Floor</th><th>Type</th><th>Capacity</th><th>Actions</th></tr></thead><tbody id="management-rooms"></tbody></table></div></section>
+
+  {% elif section == 'equipment' %}
+  <form class="panel management-form management-create-form" id="equipment-create-form">
+    <p class="eyebrow">Device registry</p><h2>Add Equipment or Device</h2>
+    <label>Building<select name="building_id" data-building-options required></select></label>
+    <label>Room<select name="room_id" data-room-options><option value="">No room assigned</option></select></label>
+    <label>Device name<input name="name" maxlength="120" required></label>
+    <label>Category<input name="equipment_type" maxlength="80" placeholder="Sensor, HVAC, Projector" required></label>
+    <label>Quantity (if source-backed)<input name="quantity" type="number" min="1" step="1"></label>
+    <label>Confidence (0 to 1, if available)<input name="confidence" type="number" min="0" max="1" step="any"></label>
+    <button class="primary-button" type="submit">Save device</button>
+  </form>
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Campus inventory</p><h2>Equipment &amp; Devices</h2></div></div><div class="table-wrap"><table><thead><tr><th>Device</th><th>Category</th><th>Building</th><th>Room</th><th>Status</th><th>Actions</th></tr></thead><tbody id="management-equipment"></tbody></table></div></section>
+
+  {% elif section == 'alerts' %}
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Source-labeled notifications</p><h2>Alerts &amp; Notifications</h2></div><a href="{{ url_for('section_page', section='alerts') }}" class="text-link">Open workflow view</a></div><div class="table-wrap"><table><thead><tr><th>Alert</th><th>Location</th><th>Severity</th><th>Source</th><th>Status</th><th>Action</th></tr></thead><tbody id="management-alerts"></tbody></table></div></section>
+
+  {% elif section == 'security' %}
+  <p class="demo-data-note"><strong>DEMO / SIMULATED security records.</strong> No physical CCTV or access-control system is connected. These records are for interface testing only.</p>
+  <form class="panel management-form management-create-form" id="security-incident-form">
+    <p class="eyebrow">Incident reporting</p><h2>Record an Incident</h2>
+    <label>Title<input name="title" maxlength="120" required></label>
+    <label>Description<textarea name="description" rows="3" maxlength="1000" required></textarea></label>
+    <label>Severity<select name="severity"><option>Low</option><option>Medium</option><option>High</option><option>Critical</option></select></label>
+    <button class="primary-button" type="submit">Save incident report</button>
+  </form>
+  <div class="management-columns">
+    <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Source: DEMO / SIMULATED</p><h2>CCTV &amp; Access Devices</h2></div></div><div class="table-wrap"><table><thead><tr><th>Device</th><th>Location</th><th>Status</th><th>Last communication</th></tr></thead><tbody id="management-security-devices"></tbody></table></div></section>
+    <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Source: DEMO / SIMULATED</p><h2>Security Incidents</h2></div></div><div class="table-wrap"><table><thead><tr><th>Incident</th><th>Severity</th><th>Status</th><th>Action</th></tr></thead><tbody id="management-security-incidents"></tbody></table></div></section>
+  </div>
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Audit log</p><h2>Entry &amp; Exit Events</h2></div></div><div class="table-wrap"><table><thead><tr><th>Time</th><th>Event</th><th>Location</th><th>Actor</th><th>Source</th></tr></thead><tbody id="management-security-events"></tbody></table></div></section>
+
+  {% elif section == 'faculty' %}
+  <p class="demo-data-note"><strong>DEMO / SIMULATED academic records.</strong> This synthetic dataset is separate from the verified campus directory.</p>
+  <form class="panel management-form management-create-form" id="faculty-class-assignment-form">
+    <p class="eyebrow">Teaching allocation</p><h2>Assign Faculty to a Class</h2>
+    <label>Class<select name="class_id" data-class-options required></select></label>
+    <label>Faculty<select name="username" data-faculty-options required></select></label>
+    <button class="primary-button" type="submit">Save class assignment</button>
+  </form>
+  <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Academic directory</p><h2>Faculty</h2></div><span class="source-pill">DEMO DATA</span></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Department</th><th>Title</th><th>Account</th><th>Actions</th></tr></thead><tbody id="management-academic-records"></tbody></table></div></section>
+
+  {% elif section == 'users' %}
+  <div class="management-columns">
+    <form class="panel management-form" id="user-create-form">
+      <p class="eyebrow">Role-based access</p><h2>Create User Account</h2>
+      <label>Username<input name="username" minlength="3" maxlength="40" pattern="[A-Za-z0-9._-]+" required></label>
+      <label>Display name<input name="display_name" maxlength="100" required></label>
+      <label>Email<input name="email" type="email" maxlength="254"></label>
+      <label>Role<select name="role" required><option>Faculty</option><option>Maintenance Staff</option><option>Security Staff</option><option>Administrator</option></select></label>
+      <label>Password<input name="password" type="password" minlength="12" autocomplete="new-password" required></label>
+      <div class="academic-profile-fields">
+        <label>Department<input name="department" maxlength="120" placeholder="Required for Faculty role"></label>
+      </div>
+      <button class="primary-button" type="submit">Create account</button>
+      <p class="form-feedback" role="status" aria-live="polite"></p>
+    </form>
+    <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Account registry</p><h2>Campus Users</h2></div></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Username</th><th>Role</th><th>Status</th><th>Actions</th></tr></thead><tbody id="management-users"></tbody></table></div></section>
+  </div>
+  {% endif %}
+</section>
+<script defer src="{{ url_for('static', filename='js/admin-management.js') }}"></script>
+{% endblock %}

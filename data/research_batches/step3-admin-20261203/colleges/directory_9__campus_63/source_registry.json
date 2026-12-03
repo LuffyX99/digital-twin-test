@@ -1,0 +1,272 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 63,
+  "college_directory_id": 9,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Cambridge Institute of Technology",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/f984923c6a7c130fc09a06a2fd59f376d12488722780eee43eb1b2a378f46fb1.html",
+      "campus_id": 63,
+      "canonical_url": "https://engg.cambridge.edu.in/contact-us/",
+      "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+      "college_directory_id": 9,
+      "content_sha256": "f984923c6a7c130fc09a06a2fd59f376d12488722780eee43eb1b2a378f46fb1",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:53.250403Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+          "discovered_at": "2026-12-03T08:06:53.250403Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Cambridge Institute of Technology",
+      "last_checked_at": "2026-12-03T08:07:29.836796Z",
+      "last_discovered_at": "2026-12-03T08:06:53.250403Z",
+      "last_final_url": "https://engg.cambridge.edu.in/contact-us/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751fca14dc79ee616ed15f49fed83ffe432292810b17ce9f68b43a942af875aa",
+      "metadata_version": "meta_751fca14dc79ee616ed15f49",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:27.540029Z",
+          "attempts": 1,
+          "content_sha256": "f984923c6a7c130fc09a06a2fd59f376d12488722780eee43eb1b2a378f46fb1",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://engg.cambridge.edu.in/contact-us/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "engg.cambridge.edu.in",
+      "source_id": "src_b4d0e32c5d49c13d9165f5ed",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://engg.cambridge.edu.in/contact-us/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/6cd7b4db821062d3d0ca92278b090391087c04d2f41d13e3f976b7451af42e97.html",
+      "campus_id": 63,
+      "canonical_url": "https://engg.cambridge.edu.in/infrastructure/",
+      "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+      "college_directory_id": 9,
+      "content_sha256": "6cd7b4db821062d3d0ca92278b090391087c04d2f41d13e3f976b7451af42e97",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:53.395229Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+          "discovered_at": "2026-12-03T08:06:53.395229Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Cambridge Institute of Technology",
+      "last_checked_at": "2026-12-03T08:07:31.181994Z",
+      "last_discovered_at": "2026-12-03T08:06:53.395229Z",
+      "last_final_url": "https://engg.cambridge.edu.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751fca14dc79ee616ed15f49fed83ffe432292810b17ce9f68b43a942af875aa",
+      "metadata_version": "meta_751fca14dc79ee616ed15f49",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:29.898490Z",
+          "attempts": 1,
+          "content_sha256": "6cd7b4db821062d3d0ca92278b090391087c04d2f41d13e3f976b7451af42e97",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://engg.cambridge.edu.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "engg.cambridge.edu.in",
+      "source_id": "src_7c8e807a4cfc0ad782d5498a",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://engg.cambridge.edu.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/3e7ad33eb4d0c29ae0b3c0e5910ffdfe5d7054c1896cb970404b7821475ed099.html",
+      "campus_id": 63,
+      "canonical_url": "https://engg.cambridge.edu.in/library/",
+      "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+      "college_directory_id": 9,
+      "content_sha256": "3e7ad33eb4d0c29ae0b3c0e5910ffdfe5d7054c1896cb970404b7821475ed099",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:53.539958Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+          "discovered_at": "2026-12-03T08:06:53.539958Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Cambridge Institute of Technology",
+      "last_checked_at": "2026-12-03T08:07:32.877612Z",
+      "last_discovered_at": "2026-12-03T08:06:53.539958Z",
+      "last_final_url": "https://engg.cambridge.edu.in/library/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751fca14dc79ee616ed15f49fed83ffe432292810b17ce9f68b43a942af875aa",
+      "metadata_version": "meta_751fca14dc79ee616ed15f49",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:31.244365Z",
+          "attempts": 1,
+          "content_sha256": "3e7ad33eb4d0c29ae0b3c0e5910ffdfe5d7054c1896cb970404b7821475ed099",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://engg.cambridge.edu.in/library/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "engg.cambridge.edu.in",
+      "source_id": "src_65eae6be27e2c5a428156277",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://engg.cambridge.edu.in/library/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/ca969db5268c127e5aaedbacccdd1b4ab272145f5d8fe14acdf164d765f0e9b9.html",
+      "campus_id": 63,
+      "canonical_url": "https://engg.cambridge.edu.in/cse_infrastructure/",
+      "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+      "college_directory_id": 9,
+      "content_sha256": "ca969db5268c127e5aaedbacccdd1b4ab272145f5d8fe14acdf164d765f0e9b9",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:53.670130Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+          "discovered_at": "2026-12-03T08:06:53.670130Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Cambridge Institute of Technology",
+      "last_checked_at": "2026-12-03T08:07:34.326484Z",
+      "last_discovered_at": "2026-12-03T08:06:53.670130Z",
+      "last_final_url": "https://engg.cambridge.edu.in/cse_infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751fca14dc79ee616ed15f49fed83ffe432292810b17ce9f68b43a942af875aa",
+      "metadata_version": "meta_751fca14dc79ee616ed15f49",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Cambridge Institute of Technology; directory-linked campuses.id is 63.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:32.944557Z",
+          "attempts": 1,
+          "content_sha256": "ca969db5268c127e5aaedbacccdd1b4ab272145f5d8fe14acdf164d765f0e9b9",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://engg.cambridge.edu.in/cse_infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "engg.cambridge.edu.in",
+      "source_id": "src_5fde78f0d8bb8b51ce498c92",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://engg.cambridge.edu.in/cse_infrastructure/"
+    }
+  ]
+}

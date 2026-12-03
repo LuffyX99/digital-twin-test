@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bmsce.ac.in/assets/files/aqar/aqar_2019-20.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "7e0a5b9d49991433562f99a53df07662738d1156bbed2a456135b993956abcfe",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bmsce.ac.in",
+  "source_id": "src_81c8f0afb4466daa0029ccf2",
+  "source_url": "https://bmsce.ac.in/assets/files/aqar/aqar_2019-20.pdf"
+}

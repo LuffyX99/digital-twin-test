@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 11,
+  "college_directory_id": 1,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "8a35f06210fa83512be20acfb80337811dad902c6273119ef5ab0fae4afc7341",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sirmvit.edu",
+  "source_id": "src_a3f29917af9c934d00ed53f8",
+  "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf"
+}

@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 11,
+  "college_directory_id": 1,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sirmvit.edu/hostel/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "93d289288750a6d8f5cd089d3fc9d6a9ca205102f1281c74ba2b9f71c7b70bf1",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sirmvit.edu",
+  "source_id": "src_e9113f8954eb0a351ea297e9",
+  "source_url": "https://www.sirmvit.edu/hostel/"
+}

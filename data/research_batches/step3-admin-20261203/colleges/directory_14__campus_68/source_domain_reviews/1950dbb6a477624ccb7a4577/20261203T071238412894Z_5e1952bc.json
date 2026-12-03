@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 68,
+  "college_directory_id": 14,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.iiitb.ac.in/testiiitb/iqac"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "29b8531e144367337c2c513e35e9b6c7cdfffadcf4cf3cbdd9d6c17ba3da91fa",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.iiitb.ac.in",
+  "source_id": "src_a0b0b68164b3eb739e1cd4e5",
+  "source_url": "https://www.iiitb.ac.in/testiiitb/iqac"
+}

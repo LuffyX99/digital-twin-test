@@ -1,0 +1,165 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 73,
+  "college_directory_id": 21,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Vijaya College",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 73,
+      "canonical_url": "https://eng-version.bcu.ac.in/index.php/academics/affiliated_colleges",
+      "classification_evidence": "Official source page checked for Vijaya College; directory-linked campuses.id is 73.",
+      "college_directory_id": 21,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:55.062305Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Vijaya College; directory-linked campuses.id is 73.",
+          "discovered_at": "2026-12-03T08:06:55.062305Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "authoritative_external_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "authoritative_external_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eng-version.bcu.ac.in'. (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "Vijaya College",
+      "last_checked_at": "2026-12-03T08:10:09.206548Z",
+      "last_discovered_at": "2026-12-03T08:06:55.062305Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "80ee9bc66d0a8fd3f780f1014ae511d592f94228e6d5bdc3c4a98f978c2a9243",
+      "metadata_version": "meta_80ee9bc66d0a8fd3f780f101",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Vijaya College; directory-linked campuses.id is 73.",
+        "document_version": null,
+        "domain_relationship_claim": "authoritative_external_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:45.779686Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eng-version.bcu.ac.in'. (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:10:06.564322Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eng-version.bcu.ac.in'. (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "eng-version.bcu.ac.in",
+      "source_id": "src_605f261353bb4e56c72fe141",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://eng-version.bcu.ac.in/index.php/academics/affiliated_colleges"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/40e063e37b3a5690cf76be05788e8bdf3367dbc3d5cf51f50f7f737a74e121d7.html",
+      "campus_id": 73,
+      "canonical_url": "https://www.vcj.edu.in/institutions",
+      "classification_evidence": "Official source page checked for Vijaya College; directory-linked campuses.id is 73.",
+      "college_directory_id": 21,
+      "content_sha256": "40e063e37b3a5690cf76be05788e8bdf3367dbc3d5cf51f50f7f737a74e121d7",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:55.222921Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Vijaya College; directory-linked campuses.id is 73.",
+          "discovered_at": "2026-12-03T08:06:55.222921Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Vijaya College",
+      "last_checked_at": "2026-12-03T08:07:49.808475Z",
+      "last_discovered_at": "2026-12-03T08:06:55.222921Z",
+      "last_final_url": "https://www.vcj.edu.in/institutions",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "92166a4c833aad2e82e03917f9422d9d7b51a663a47e693e2d40dc40a0252271",
+      "metadata_version": "meta_92166a4c833aad2e82e03917",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Vijaya College; directory-linked campuses.id is 73.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:48.523005Z",
+          "attempts": 1,
+          "content_sha256": "40e063e37b3a5690cf76be05788e8bdf3367dbc3d5cf51f50f7f737a74e121d7",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.vcj.edu.in/institutions",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.vcj.edu.in",
+      "source_id": "src_abdd7cf079631ba8b76b54f1",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.vcj.edu.in/institutions"
+    }
+  ]
+}

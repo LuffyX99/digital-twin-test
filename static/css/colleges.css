@@ -1,0 +1,147 @@
+.college-page-head{padding-bottom:22px}
+.college-search-form{display:grid;grid-template-columns:1fr auto;gap:10px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+.college-search-form .college-search{display:flex;align-items:center;gap:9px;padding:0 12px;border:1px solid var(--line);border-radius:5px;color:var(--muted)}
+.college-search-form input{width:100%;height:42px;border:0;outline:none;font:12px 'DM Sans'}
+.college-source-warning{padding:12px 14px;background:#fff8e9;border:1px solid #f1dfb8;border-radius:5px;color:#705b2a;font-size:12px;line-height:1.6}
+.college-search-status{padding:12px 2px;color:var(--muted);font-size:12px}
+.college-card-body small{display:block;color:var(--muted);font-size:10px;margin-top:12px}
+.college-detail{max-width:900px;margin:0 42px 40px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);overflow:hidden}
+.college-detail-content{display:grid;gap:20px;padding:28px 30px}
+.college-detail-content section{padding-top:12px;border-top:1px solid var(--line)}
+.college-detail-content section>p:not(.eyebrow){color:#626b68;font-size:14px;line-height:1.8}
+.college-detail-content a{color:var(--coral);overflow-wrap:anywhere}
+.college-detail-content ul{padding-left:20px;color:#626b68;font-size:13px;line-height:1.8}
+.college-data-items li{margin:8px 0}
+.college-data-items small{display:block;color:var(--muted);font-size:10px}
+.college-detail-content .college-source-warning{margin:0}
+.source-label{display:inline-block;padding:6px 9px;border-radius:4px;background:#f0f1ef;color:#626b68;font-size:10px;font-weight:600}
+.sensor-unavailable{font-weight:700;color:#9a4a30!important}
+.college-page-head h1{max-width:760px}
+.college-explorer{padding:0 42px 38px}
+.college-filters{display:grid;grid-template-columns:minmax(220px,1.8fr) repeat(3,minmax(135px,1fr));gap:12px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+.college-filters label{display:flex;flex-direction:column;gap:6px;min-width:0}
+.college-filters .college-search{flex-direction:row;align-items:center;gap:9px;padding:0 12px;border:1px solid var(--line);border-radius:5px;color:var(--muted)}
+.college-search input,.college-filters select{width:100%;height:40px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink);font:12px 'DM Sans';outline:none}
+.college-search input{height:42px;border:0}
+.college-search input:focus,.college-filters select:focus{border-color:var(--coral);box-shadow:0 0 0 2px rgba(238,108,77,.12)}
+.college-filters select{padding:0 10px}
+.filter-label{font-size:10px;font-weight:600;color:var(--muted)}
+.college-results-heading{display:flex;justify-content:space-between;align-items:center;padding:19px 2px 12px;font-size:11px}
+.college-results-heading p{margin:0}
+.college-results-heading strong{color:var(--ink)}
+.college-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.college-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.college-card:hover,.college-card:focus-visible{transform:translateY(-3px);border-color:#f0b09e;box-shadow:0 14px 28px rgba(34,44,38,.1);outline:none}
+.college-card[hidden]{display:none}
+.college-card-top{display:flex;align-items:center;justify-content:space-between;min-height:84px;padding:18px 20px;background:linear-gradient(115deg,#f5f8f3,#fff7f2);border-bottom:1px solid var(--line)}
+.college-logo-frame{position:relative;display:block;width:52px;height:52px}
+.college-logo{width:52px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:9px;padding:5px}
+.college-logo-fallback{position:absolute;inset:0}
+.college-monogram{display:grid;place-items:center;color:#b84934;font:700 15px 'Space Grotesk';letter-spacing:.5px}
+.college-ownership,.college-type{display:inline-flex;align-items:center;width:max-content;max-width:100%;padding:5px 8px;border-radius:4px;background:#eef5ef;color:#39734e;font-size:10px;font-weight:600}
+.college-ownership{background:#f4f4f0;color:#6b716d}
+.college-card-body{flex:1;padding:17px 19px 19px}
+.college-location{margin:0 0 8px;color:var(--coral);font-size:10px;font-weight:600}
+.college-card h2{font-size:16px;line-height:1.35;margin:0 0 11px}
+.college-description{min-height:60px;margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+.college-card-footer{display:flex;align-items:center;justify-content:space-between;padding:12px 19px;border-top:1px solid var(--line);color:var(--coral);font-size:11px;font-weight:600}
+.college-empty-state{padding:54px 20px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:7px}
+.college-empty-state[hidden]{display:none}
+.college-empty-state strong,.college-empty-state span{display:block}
+.college-empty-state span{margin-top:7px;color:var(--muted);font-size:12px}
+.college-detail-head{align-items:flex-start;padding-bottom:22px}
+.college-detail-head .back-link{display:inline-block;margin-bottom:20px}
+.college-detail{max-width:900px;margin:0 42px 40px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);overflow:hidden}
+.college-detail-banner{display:flex;align-items:center;gap:22px;padding:30px;background:linear-gradient(115deg,#f2f7f1,#fff6f1);border-bottom:1px solid var(--line)}
+.college-detail-logo{flex:0 0 84px;width:84px;height:84px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px}
+.college-detail-logo-frame{position:relative;display:block;flex:0 0 84px;width:84px;height:84px}
+.college-detail-logo-frame .college-detail-logo{position:absolute;inset:0}
+.college-detail-banner h2{font-size:23px;margin:7px 0 12px}
+.college-detail-tags{display:flex;flex-wrap:wrap;gap:8px}
+.college-detail-content{padding:28px 30px}
+.college-detail-content section>p:not(.eyebrow){max-width:700px;color:#626b68;font-size:14px;line-height:1.8}
+.college-link-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.college-action{display:inline-flex;align-items:center;gap:12px}
+.college-source-note{margin:23px 0 0;color:var(--muted);font-size:10px}
+.college-source-note a{color:var(--coral);font-weight:600}
+@media(max-width:1100px){.college-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.college-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.college-search{grid-column:1/-1}}
+@media(max-width:700px){.college-page-head{padding:28px 20px 20px}.college-explorer{padding:0 20px 28px}.college-filters{grid-template-columns:1fr 1fr;padding:12px}.college-search{grid-column:1/-1}.college-grid{grid-template-columns:1fr}.college-description{min-height:0}.college-results-heading{align-items:flex-start;gap:8px}.college-detail-head{padding:28px 20px 20px}.college-detail{margin:0 20px 28px}.college-detail-banner{align-items:flex-start;gap:15px;padding:20px}.college-detail-logo{flex-basis:64px;width:64px;height:64px}.college-detail-banner h2{font-size:18px}.college-detail-content{padding:22px 20px}.college-link-list{flex-direction:column;align-items:stretch}.college-action{justify-content:center}}
+.infrastructure-editor #infrastructure-editor-status{margin:8px 0;color:#52637a;font-size:11px}
+.infrastructure-editor h3{margin:0}
+.infrastructure-editor>p:not(.eyebrow){color:#62728a;font-size:11px;line-height:1.55}
+.infrastructure-forms form .primary-button{justify-self:start}
+.bengaluru-directory-head,.bengaluru-map-head{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:28px 32px 20px}
+.bengaluru-directory-head h1,.bengaluru-map-head h1{margin:4px 0 7px;color:var(--ink);font:700 27px 'Space Grotesk','DM Sans',sans-serif}
+.directory-actions{display:flex;flex-wrap:wrap;gap:9px}
+.secondary-button,.primary-button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;border:1px solid #d5e0ed;border-radius:6px;background:#fff;color:#24527f;text-decoration:none;font:600 12px 'DM Sans',sans-serif;cursor:pointer}
+.primary-button{border-color:#1677e8;background:#1677e8;color:#fff}
+.secondary-button:disabled,.primary-button:disabled{opacity:.55;cursor:wait}
+.bengaluru-directory-panel{margin:0 32px 34px;padding:18px 20px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.directory-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.directory-toolbar .college-search{display:flex;align-items:center;gap:8px;width:min(560px,100%);padding:0 12px;border:1px solid var(--line);border-radius:6px}
+.directory-toolbar .college-search input{font:12px 'DM Sans',sans-serif}
+.directory-category-filter{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;white-space:nowrap}
+.directory-category-filter select{min-width:170px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font:12px 'DM Sans',sans-serif}
+.directory-count{display:flex;align-items:baseline;gap:8px;white-space:nowrap;color:var(--muted);font-size:11px}
+.directory-count strong{color:var(--ink);font:700 24px 'Space Grotesk',sans-serif}
+.directory-table-wrap{width:100%;overflow:auto}
+.directory-table{width:100%;min-width:1260px;border-collapse:collapse;text-align:left}
+.directory-table th{padding:12px 10px;border-bottom:1px solid var(--line);color:#8290a4;font-size:10px;font-weight:600;white-space:nowrap}
+.directory-table td{padding:12px 10px;border-bottom:1px solid #edf1f6;color:#41516a;font-size:11px;vertical-align:top}
+.directory-table td:first-child{min-width:185px}
+.directory-table td strong,.directory-verification-status{display:block}
+.directory-table td strong{color:#24344e;font-size:12px}
+.directory-verification-status{margin-top:4px;color:#8b98aa;font-size:10px}
+.directory-source-link{display:inline-block;margin-top:5px;color:#1677e8;font-size:10px}
+.directory-row-actions{min-width:156px;white-space:nowrap}
+.directory-row-actions a,.directory-action-button{margin-right:8px}
+.directory-action-button{padding:0;border:0;background:transparent;color:#1677e8;font:600 10px 'DM Sans',sans-serif;cursor:pointer}
+.directory-action-button.danger{color:#bd4a50}
+.osm-attribution{margin:12px 0 0;color:#7f8da0;font-size:10px;line-height:1.55}
+.osm-attribution a{color:#1677e8}
+.directory-modal[hidden]{display:none}
+.directory-modal{position:fixed;z-index:60;inset:0;display:grid;place-items:center;padding:18px}
+.directory-modal-backdrop{position:absolute;inset:0;background:rgba(16,35,59,.55)}
+.directory-editor{position:relative;z-index:1;display:grid;gap:11px;width:min(540px,100%);max-height:92vh;overflow:auto;padding:24px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.directory-editor h2{margin:0 0 4px;color:var(--ink);font:700 20px 'Space Grotesk',sans-serif}
+.directory-editor>label{display:grid;gap:5px;color:#52637a;font-size:11px;font-weight:600}
+.directory-editor input:not([type=checkbox]){width:100%;height:38px;padding:0 10px;border:1px solid #dce5ef;border-radius:5px;color:#24344e;font:12px 'DM Sans',sans-serif}
+.directory-coordinate-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.directory-verification{display:flex!important;align-items:flex-start;gap:8px!important;line-height:1.5}
+.directory-verification input{margin-top:2px}
+.directory-editor-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:4px}
+.directory-modal-close{position:absolute;top:15px;right:17px;border:0;background:none;color:#738198;font-size:22px;cursor:pointer}
+.bengaluru-map-head{padding-bottom:18px}
+.bengaluru-map-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;padding:0 32px 32px}
+.bengaluru-map-panel{position:relative;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:9px;background:#eaf3ff}
+#bengaluru-map{height:min(72vh,720px);min-height:460px;width:100%}
+.map-control-bar{position:absolute;z-index:2;top:12px;left:12px;display:flex;gap:5px}
+.map-control-bar button{min-height:34px;padding:0 10px;border:1px solid #d8e2ed;border-radius:5px;background:#fff;color:#24466d;font:600 11px 'DM Sans',sans-serif;box-shadow:0 2px 8px #18355324;cursor:pointer}
+.map-status{position:absolute;z-index:2;left:12px;bottom:26px;max-width:calc(100% - 24px);padding:7px 10px;border:1px solid #d8e2ed;border-radius:5px;background:#fff;color:#42546c;font-size:10px;box-shadow:0 2px 8px #18355324}
+.map-attribution{position:absolute;z-index:2;right:8px;bottom:3px;margin:0;padding:2px 6px;border-radius:4px;background:#ffffffd9}
+.campus-map-details{padding:20px;border:1px solid var(--line);border-radius:9px;background:#fff}
+.campus-map-details h2{margin:5px 0 8px;color:#24344e;font:700 18px 'Space Grotesk',sans-serif}
+.campus-map-details>.muted{font-size:11px;line-height:1.55}
+.map-metrics{display:grid;grid-template-columns:1fr auto;gap:9px 10px;margin:16px 0 0}
+.map-metrics[hidden],.map-selection-actions[hidden]{display:none}
+.map-metrics dt{color:#7d8aa0;font-size:10px}
+.map-metrics dd{margin:0;color:#263a54;font-size:10px;font-weight:700;text-align:right}
+.map-selection-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.map-selection-actions>a:not(.primary-button){align-self:center;color:#1677e8;font-size:10px}
+.map-data-note{margin-top:17px;padding:12px;border:1px solid #e7eef7;border-radius:6px;background:#f8fbff}
+.map-data-note strong{color:#334963;font-size:11px}
+.map-data-note p,.map-verification-note{margin:6px 0 0;color:#79879a;font-size:10px;line-height:1.6}
+@media(max-width:900px){.bengaluru-map-layout{grid-template-columns:1fr}.campus-map-details{min-height:180px}.directory-toolbar{align-items:flex-start;flex-direction:column}.directory-count{white-space:normal}.directory-category-filter{width:100%;justify-content:space-between}.directory-category-filter select{flex:1}}
+@media(max-width:700px){.bengaluru-directory-head,.bengaluru-map-head{align-items:flex-start;flex-direction:column;padding:23px 20px 17px}.bengaluru-directory-head h1,.bengaluru-map-head h1{font-size:23px}.directory-actions{width:100%}.bengaluru-directory-panel{margin:0 20px 25px;padding:14px}.bengaluru-map-layout{padding:0 20px 25px}#bengaluru-map{min-height:380px;height:60vh}.directory-editor{padding:20px}.directory-coordinate-fields{grid-template-columns:1fr}}
+.infrastructure-inventory,.infrastructure-device-readiness{margin-top:22px;padding:18px;border:1px solid var(--line);border-radius:8px;background:#f8fbff}
+.infrastructure-inventory h3,.infrastructure-device-readiness h3{margin:0 0 8px;color:var(--ink);font:700 16px 'Space Grotesk','DM Sans',sans-serif}
+.infrastructure-inventory>p,.infrastructure-device-readiness>p{font-size:12px;line-height:1.6}
+#registered-infrastructure-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+#registered-infrastructure-list section{min-width:0;padding:12px;border:1px solid #e2eaf4;border-radius:7px;background:#fff}
+#registered-infrastructure-list h4{margin:0 0 8px;color:#294260;font-size:12px}
+#registered-infrastructure-list ul{display:grid;gap:7px;margin:0;padding:0;list-style:none}
+#registered-infrastructure-list li{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;color:#52637a;font-size:11px;line-height:1.5}
+#registered-infrastructure-list li small{flex:0 0 auto;padding:2px 6px;border-radius:10px;background:#eef4fb;color:#55708e;font-size:9px}
+#registered-infrastructure-list section>p{margin:0;color:#8390a1;font-size:11px}
+.infrastructure-device-readiness .primary-button{margin-top:5px}
+@media(max-width:700px){#registered-infrastructure-list{grid-template-columns:1fr}}

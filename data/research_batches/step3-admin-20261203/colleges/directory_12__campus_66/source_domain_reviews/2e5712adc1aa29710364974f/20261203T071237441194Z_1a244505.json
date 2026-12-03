@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 66,
+  "college_directory_id": 12,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.cmrit.ac.in/departments/dept-of-civil-engineering-infrastructure/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "b5743786cf2e48f0e5f116773023944d6e55a9a6118b96e57b18240bf380d883",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.cmrit.ac.in",
+  "source_id": "src_e895dfd3015bb248fc9c5281",
+  "source_url": "https://www.cmrit.ac.in/departments/dept-of-civil-engineering-infrastructure/"
+}

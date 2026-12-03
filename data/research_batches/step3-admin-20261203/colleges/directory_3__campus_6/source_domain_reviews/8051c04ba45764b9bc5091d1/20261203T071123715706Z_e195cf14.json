@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-Contact-Us"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "3cba6154a4af60360221b39081dc804b84edd443a35cfd79906fa1292a66dc2c",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bmsce.ac.in",
+  "source_id": "src_14a92482be7e59ec59061890",
+  "source_url": "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-Contact-Us"
+}

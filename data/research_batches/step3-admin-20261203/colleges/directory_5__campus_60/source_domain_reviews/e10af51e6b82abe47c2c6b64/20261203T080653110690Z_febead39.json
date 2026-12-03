@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 60,
+  "college_directory_id": 5,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://pes.edu/wp-content/uploads/2025/09/PROFILE_OF_PES_UNIVERSITY.pdf"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "7589eaf3b0607630c617ebb74d09bc539adf73db5c34f91a0a9573b5b331773a",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "pes.edu",
+  "source_id": "src_8aed3ba359abd444c54335bc",
+  "source_url": "https://pes.edu/wp-content/uploads/2025/09/PROFILE_OF_PES_UNIVERSITY.pdf"
+}

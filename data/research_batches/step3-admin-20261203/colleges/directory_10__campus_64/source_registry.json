@@ -1,0 +1,321 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 64,
+  "college_directory_id": 10,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "MVJ College of Engineering",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 64,
+      "canonical_url": "https://mvjce.edu.in/contact-us/",
+      "classification_evidence": "Official MVJCE contact page identifies MVJ College of Engineering and its Whitefield address.",
+      "college_directory_id": 10,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:07:34.348017Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official MVJCE contact page identifies MVJ College of Engineering and its Whitefield address.",
+          "discovered_at": "2026-12-03T07:07:34.348017Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "MVJ College of Engineering",
+      "last_checked_at": "2026-12-03T08:09:12.642927Z",
+      "last_discovered_at": "2026-12-03T07:07:34.348017Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "bde6fa42a2af5b823fc1e72ee58655d0781fa6172fca8c0dbd8fe5658d2032f8",
+      "metadata_version": "meta_bde6fa42a2af5b823fc1e72e",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official MVJCE contact page identifies MVJ College of Engineering and its Whitefield address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:05.428704Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:33.560984Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:10.422480Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "mvjce.edu.in",
+      "source_id": "src_31449fabb4346bf59b25071f",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://mvjce.edu.in/contact-us/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 64,
+      "canonical_url": "https://mvjce.edu.in/campus-life/facilities/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 10,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:36.165482Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.165482Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "MVJ College of Engineering",
+      "last_checked_at": "2026-12-03T08:09:15.725905Z",
+      "last_discovered_at": "2026-12-03T07:12:36.165482Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:07.086876Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:35.889560Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:12.720978Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "mvjce.edu.in",
+      "source_id": "src_4b4fc60ef58b72ccc3ed22d1",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://mvjce.edu.in/campus-life/facilities/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 64,
+      "canonical_url": "https://mvjce.edu.in/programmes/artificial-intelligence-and-machine-learning/laboratories/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 10,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:36.257796Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.257796Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "MVJ College of Engineering",
+      "last_checked_at": "2026-12-03T08:09:18.816041Z",
+      "last_discovered_at": "2026-12-03T07:12:36.257796Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:09.068195Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:21:38.281241Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:15.794231Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "mvjce.edu.in",
+      "source_id": "src_fe1ce3ee419e661161f0f3c4",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://mvjce.edu.in/programmes/artificial-intelligence-and-machine-learning/laboratories/"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infrastructure-import.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/infrastructure-import-review.css') }}">
+<section class="page-head infrastructure-import-head">
+  <div>
+    <p class="eyebrow">Administrator research workflow</p>
+    <h1>Automated Infrastructure Import</h1>
+    <p class="muted">Find public source leads, collect source documents, and review evidence for the registered Bengaluru colleges.</p>
+  </div>
+  <button class="primary-button" id="create-import-batch" type="button">Start a new collection batch</button>
+</section>
+<section class="infrastructure-trust-note" role="note">
+  Wikidata is used only to find possible leads; it is never import evidence. An Administrator must confirm campus identity and explicitly review each source domain against official college material before collection is enabled. Candidate facts and parent relationships still require separate review. Collection does not verify infrastructure or create sensor/device status.
+</section>
+<section class="import-summary-grid" id="import-summary" aria-live="polite">
+  <article><small>Registered colleges</small><strong id="summary-colleges">Loading</strong></article>
+  <article><small>Current directory snapshot</small><strong id="summary-snapshot">Loading</strong></article>
+  <article><small>Research batches</small><strong id="summary-batches">Loading</strong></article>
+  <article><small>MongoDB source records</small><strong id="summary-sources">Loading</strong></article>
+</section>
+<section class="panel import-batch-panel">
+  <div class="panel-head">
+    <div><p class="eyebrow">Resumable research</p><h2>Batch history</h2><p class="muted">Each batch captures a read-only MongoDB snapshot and keeps its evidence in a separate versioned workspace.</p></div>
+    <label class="import-batch-picker">Current batch<select id="import-batch-select"><option value="">No batch selected</option></select></label>
+  </div>
+  <p id="import-batch-status" class="import-inline-status" aria-live="polite">Loading college directory…</p>
+</section>
+<section class="panel import-college-panel">
+  <div class="panel-head">
+    <div><p class="eyebrow">Read-only MongoDB inventory</p><h2>Registered colleges</h2><p class="muted">Existing demo records are counted separately from admin-registered infrastructure.</p></div>
+    <button class="secondary-button" id="discover-selected" type="button" disabled>Discover source leads for selected</button>
+  </div>
+  <div class="import-table-wrap">
+    <table class="infrastructure-import-table">
+      <thead><tr><th><input id="select-all-colleges" type="checkbox" aria-label="Select all colleges"></th><th>College</th><th>Campus ID</th><th>Campus identity</th><th>Buildings</th><th>Floors</th><th>Rooms</th><th>Equipment</th><th>Research state</th></tr></thead>
+      <tbody id="import-college-rows"><tr><td colspan="9" class="muted">Loading…</td></tr></tbody>
+    </table>
+  </div>
+</section>
+<section class="infrastructure-import-workspace" id="import-workspace" hidden>
+  <section class="panel import-college-detail">
+    <div class="panel-head"><div><p class="eyebrow">Selected directory entry</p><h2 id="selected-college-name">Select a college</h2><p class="muted" id="selected-college-identity"></p></div><span class="status-tag warning" id="selected-identity-status">Identity review required</span></div>
+    <form id="identity-review-form" class="import-review-form">
+      <h3>Campus identity review</h3>
+      <p class="muted">Confirm only that this directory entry refers to the linked physical campus for research. This does not verify buildings.</p>
+      <label>Evidence checked<textarea name="evidence_checked" required placeholder="One source or observation per line"></textarea></label>
+      <label>Review notes<textarea name="notes" required placeholder="Explain the campus identity decision"></textarea></label>
+      <div class="import-actions"><button class="primary-button" type="submit">Confirm campus for research</button><button class="secondary-button" id="reject-identity" type="button">Needs clarification</button></div>
+    </form>
+  </section>
+  <section class="panel import-source-panel">
+    <div class="panel-head"><div><p class="eyebrow">Official source review</p><h2>Source leads and registered sources</h2><p class="muted">Registering a URL does not approve it. Collection stays disabled until an Administrator reviews official college evidence and confirms domain ownership.</p></div><button class="secondary-button" id="discover-one" type="button">Find source leads</button></div>
+    <p id="source-discovery-status" class="import-inline-status" aria-live="polite">No discovery run for this college.</p>
+    <div id="source-suggestions" class="source-suggestion-list"></div>
+    <form id="register-source-form" class="import-register-source">
+      <label>Public HTTPS URL<input name="source_url" type="url" required placeholder="https://college.example.edu/facilities"></label>
+      <label>Source type<select name="source_type_claim"><option value="website">Website</option><option value="pdf">PDF document</option><option value="institutional_report">Institutional report</option><option value="government_disclosure">Government disclosure</option></select></label>
+      <button class="primary-button" type="submit">Register source for collection</button>
+    </form>
+    <div id="registered-sources" class="registered-source-list"><p class="muted">No source registered in this batch.</p></div>
+  </section>
+  <section class="panel import-candidate-panel">
+    <div class="panel-head"><div><p class="eyebrow">Extracted source evidence</p><h2>Candidate observations</h2><p class="muted">Text and tables stay linked to their source and location. Extraction never assigns a MongoDB parent or Verified status.</p></div><button class="secondary-button" id="normalize-candidates" type="button">Refresh candidate observations</button></div>
+    <p id="candidate-status" class="import-inline-status" aria-live="polite">No extracted observations.</p>
+    <div id="candidate-observations" class="candidate-observation-list"></div>
+    <div class="import-approval-actions">
+      <button class="secondary-button" id="run-import-dry-run" type="button" disabled>Validate approved records against MongoDB</button>
+      <p id="import-review-status" class="import-inline-status" aria-live="polite">No approved records are staged.</p>
+      <div id="import-save-controls" hidden><label>Type this exact campus-scoped confirmation<input id="import-confirmation" type="text" autocomplete="off" placeholder="IMPORT campus ID"></label><button class="primary-button" id="save-imported-records" type="button">Save approved records to MongoDB</button></div>
+    </div>
+  </section>
+</section>
+<script src="{{ url_for('static', filename='js/admin-infrastructure-import.js') }}" defer></script>
+{% endblock %}

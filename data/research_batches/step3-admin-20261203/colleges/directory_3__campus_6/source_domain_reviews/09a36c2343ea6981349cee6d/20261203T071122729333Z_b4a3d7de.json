@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "d731e7cb5034f9ff729ece83c565ae054e69c5921314932e147c9a20a9eb06e1",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bmsce.ac.in",
+  "source_id": "src_8d7fc5d2fc23774fa8206a11",
+  "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf"
+}

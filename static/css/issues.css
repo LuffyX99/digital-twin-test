@@ -1,0 +1,28 @@
+.issue-layout{display:grid;grid-template-columns:minmax(260px,.75fr) minmax(0,1.25fr);gap:16px;padding:0 42px 24px}
+.issue-form label,.issue-status-form label{display:block;color:#65706a;font-size:11px;font-weight:600;margin:13px 0 6px}
+.issue-form select,.issue-form textarea,.issue-status-form select{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink);font:13px 'DM Sans';margin-bottom:4px}
+.issue-form textarea{resize:vertical;min-height:110px}
+.issue-form .primary-button{margin-top:14px}
+.issue-item{padding:15px 0;border-bottom:1px solid var(--line)}
+.issue-item:last-child{border-bottom:0}
+.issue-item-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.issue-item-head strong,.issue-item-head small{display:block}
+.issue-item-head strong{font-size:12px}
+.issue-item-head small{font-size:10px;color:var(--muted);margin-top:4px}
+.issue-item p{font-size:12px;line-height:1.55;color:#5e6664;white-space:pre-wrap;overflow-wrap:anywhere}
+.issue-status-form{display:flex;align-items:center;gap:8px;max-width:330px}
+.issue-status-form label{margin:0;white-space:nowrap}
+.issue-status-form select{margin:0}
+.issue-notice{margin:0 42px 14px;padding:11px 14px;border-radius:5px;font-size:12px}
+.issue-notice.success{background:#e5f4e9;color:var(--green)}
+.issue-notice.error{background:#fde7e3;color:var(--red)}
+@media(max-width:900px){.issue-layout{grid-template-columns:1fr;padding:0 22px 24px}}
+@media(max-width:600px){.issue-layout{padding:0 14px 20px}.issue-notice{margin:0 14px 12px}.issue-status-form{align-items:stretch;flex-direction:column}}
+.issue-status-form{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:8px;max-width:620px}
+.issue-status-form label{margin:4px 0 0;white-space:normal}
+.issue-status-form select,.issue-status-form textarea,.issue-status-form input[type=file]{min-width:0;width:100%;margin:0;padding:8px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink);font:11px 'DM Sans'}
+.issue-status-form textarea{min-height:62px;resize:vertical}
+.issue-status-form button{justify-self:start}
+.maintenance-evidence{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;color:#65706a;font-size:10px}
+.maintenance-evidence a{color:#1677e8}
+@media(max-width:600px){.issue-status-form{grid-template-columns:1fr}}

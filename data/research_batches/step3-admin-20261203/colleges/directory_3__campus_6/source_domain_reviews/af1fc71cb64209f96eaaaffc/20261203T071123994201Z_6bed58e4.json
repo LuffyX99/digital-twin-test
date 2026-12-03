@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bmsce.ac.in/home/List-of-Hostels"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "9af112feccdcf29b1b5cd8e82f4cd1a9f86916b8766a2f1dd5e07e95de1afad1",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bmsce.ac.in",
+  "source_id": "src_c9fd59dc0398dda7588d2cc2",
+  "source_url": "https://bmsce.ac.in/home/List-of-Hostels"
+}

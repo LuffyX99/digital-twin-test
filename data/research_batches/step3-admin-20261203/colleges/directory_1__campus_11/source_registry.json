@@ -1,0 +1,1212 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 11,
+  "college_directory_id": 1,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/7b1427e6e96b54e97f5f4496a2fa8da74f11ecb6d2e0e4739084bfb8bb2b0a76.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/contact-us/",
+      "classification_evidence": "Official institute contact page identifies Sir MVIT and its Hunasamaranahalli campus address.",
+      "college_directory_id": 1,
+      "content_sha256": "7b1427e6e96b54e97f5f4496a2fa8da74f11ecb6d2e0e4739084bfb8bb2b0a76",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:07:33.409579Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official institute contact page identifies Sir MVIT and its Hunasamaranahalli campus address.",
+          "discovered_at": "2026-12-03T07:07:33.409579Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:10.813348Z",
+      "last_discovered_at": "2026-12-03T07:07:33.409579Z",
+      "last_final_url": "https://www.sirmvit.edu/contact-us/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "76feaa467f329e612b0787c159b3f4c91d790a1b5a6a3f8801501bc69b8d7a37",
+      "metadata_version": "meta_76feaa467f329e612b0787c1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official institute contact page identifies Sir MVIT and its Hunasamaranahalli campus address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:25.268111Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:09.374837Z",
+          "attempts": 1,
+          "content_sha256": "7b1427e6e96b54e97f5f4496a2fa8da74f11ecb6d2e0e4739084bfb8bb2b0a76",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/contact-us/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_224ef437c697ab30f5ec3e6f",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://www.sirmvit.edu/contact-us/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/52e5d12a1f27a60a29f1476595ce5191d5e1cc19845b0a92922c635f25c8978a.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/biotechnology/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "52e5d12a1f27a60a29f1476595ce5191d5e1cc19845b0a92922c635f25c8978a",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:20.880533Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:20.880533Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:12.304250Z",
+      "last_discovered_at": "2026-12-03T07:11:20.880533Z",
+      "last_final_url": "https://www.sirmvit.edu/biotechnology/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:26.929575Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:11.532166Z",
+          "attempts": 1,
+          "content_sha256": "52e5d12a1f27a60a29f1476595ce5191d5e1cc19845b0a92922c635f25c8978a",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/biotechnology/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_b3a26a64618d2c2abb0139de",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/biotechnology/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/2b8ebbe9564c6a9104bfb43037cafb4741ea188b78fdc78b791aa9d03a58a6f3.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "2b8ebbe9564c6a9104bfb43037cafb4741ea188b78fdc78b791aa9d03a58a6f3",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:20.966887Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:20.966887Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:13.931286Z",
+      "last_discovered_at": "2026-12-03T07:11:20.966887Z",
+      "last_final_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:28.961825Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:12.961298Z",
+          "attempts": 1,
+          "content_sha256": "2b8ebbe9564c6a9104bfb43037cafb4741ea188b78fdc78b791aa9d03a58a6f3",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_7a342506dfd4ffc108ca535c",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/department-of-civil-engineering/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/16bfe168762298aff96b2435beeb5961c5aef1a9d3789e7498f4790f693c1f47.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "16bfe168762298aff96b2435beeb5961c5aef1a9d3789e7498f4790f693c1f47",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.055331Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.055331Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:15.467265Z",
+      "last_discovered_at": "2026-12-03T07:11:21.055331Z",
+      "last_final_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:30.989014Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:14.695497Z",
+          "attempts": 1,
+          "content_sha256": "16bfe168762298aff96b2435beeb5961c5aef1a9d3789e7498f4790f693c1f47",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_4721f704f60e9cd8aed93561",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/b75dc0d538f49443bf5867d133c6536a936f1492805cb1cdf1c647315e66f1e0.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "b75dc0d538f49443bf5867d133c6536a936f1492805cb1cdf1c647315e66f1e0",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.151776Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.151776Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:17.112515Z",
+      "last_discovered_at": "2026-12-03T07:11:21.151776Z",
+      "last_final_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:33.003246Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:16.270663Z",
+          "attempts": 1,
+          "content_sha256": "b75dc0d538f49443bf5867d133c6536a936f1492805cb1cdf1c647315e66f1e0",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_637fe75e2a5688e4bcb31c9d",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/4a642ab93e12d527a7cdcdeb1aea31ce8ea8688a68cec6ff6c67c8bba397bb2e.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "4a642ab93e12d527a7cdcdeb1aea31ce8ea8688a68cec6ff6c67c8bba397bb2e",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.265682Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.265682Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:18.602057Z",
+      "last_discovered_at": "2026-12-03T07:11:21.265682Z",
+      "last_final_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:35.042832Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:17.780382Z",
+          "attempts": 1,
+          "content_sha256": "4a642ab93e12d527a7cdcdeb1aea31ce8ea8688a68cec6ff6c67c8bba397bb2e",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_169abe149418e32a1e6fe269",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/2d1098c18e5e12007e9dc81831d4ea73212f607106d4548781d0ddb985853a4a.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/facilities/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "2d1098c18e5e12007e9dc81831d4ea73212f607106d4548781d0ddb985853a4a",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.358966Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.358966Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:19.983258Z",
+      "last_discovered_at": "2026-12-03T07:11:21.358966Z",
+      "last_final_url": "https://www.sirmvit.edu/facilities/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:37.073874Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:19.245960Z",
+          "attempts": 1,
+          "content_sha256": "2d1098c18e5e12007e9dc81831d4ea73212f607106d4548781d0ddb985853a4a",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/facilities/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_ee015902e41a8162b88060cc",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/facilities/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/3bf22f6fe1d077df01229450e43de786383247d3b9d09023f6375b1257d17320.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/hostel/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "3bf22f6fe1d077df01229450e43de786383247d3b9d09023f6375b1257d17320",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.451248Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.451248Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:21.574171Z",
+      "last_discovered_at": "2026-12-03T07:11:21.451248Z",
+      "last_final_url": "https://www.sirmvit.edu/hostel/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:39.117951Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:20.604881Z",
+          "attempts": 1,
+          "content_sha256": "3bf22f6fe1d077df01229450e43de786383247d3b9d09023f6375b1257d17320",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/hostel/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_e9113f8954eb0a351ea297e9",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/hostel/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/f611572e0b5a78dff10edaa559aa3dea16515b73403ece8101acb4c0d83d2d4f.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/overview/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "f611572e0b5a78dff10edaa559aa3dea16515b73403ece8101acb4c0d83d2d4f",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.554366Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.554366Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:22.997486Z",
+      "last_discovered_at": "2026-12-03T07:11:21.554366Z",
+      "last_final_url": "https://www.sirmvit.edu/overview/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:41.155737Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:22.218554Z",
+          "attempts": 1,
+          "content_sha256": "f611572e0b5a78dff10edaa559aa3dea16515b73403ece8101acb4c0d83d2d4f",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/overview/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_bfa64bf139df40e6d8ab00e1",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/overview/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/4177b629a6413285b60df2d495c96d2e1fe1b5ccf03710ad51ed6476938c3acb.html",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/transport-facility/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "4177b629a6413285b60df2d495c96d2e1fe1b5ccf03710ad51ed6476938c3acb",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:21.644165Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.644165Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:24.390415Z",
+      "last_discovered_at": "2026-12-03T07:11:21.644165Z",
+      "last_final_url": "https://www.sirmvit.edu/transport-facility/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:43.198200Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:23.662771Z",
+          "attempts": 1,
+          "content_sha256": "4177b629a6413285b60df2d495c96d2e1fe1b5ccf03710ad51ed6476938c3acb",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/transport-facility/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_50af28a15e39343a20d2fb7f",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sirmvit.edu/transport-facility/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/7b8c323d38b10500a7e36b7ef3836bed05d384bda2a7b0f0b25fa55cfbf2a906.pdf",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "7b8c323d38b10500a7e36b7ef3836bed05d384bda2a7b0f0b25fa55cfbf2a906",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:11:21.740405Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.740405Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:25.678253Z",
+      "last_discovered_at": "2026-12-03T07:11:21.740405Z",
+      "last_final_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 06 May 2026 20:58:10 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:45.204260Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:25.052269Z",
+          "attempts": 1,
+          "content_sha256": "7b8c323d38b10500a7e36b7ef3836bed05d384bda2a7b0f0b25fa55cfbf2a906",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_acc397b2ddc01a093caa94f7",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/c830ba3a10603395798e94148c5501bc9b224c4b9d8bf3017d000aff9a5e81b0.pdf",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "c830ba3a10603395798e94148c5501bc9b224c4b9d8bf3017d000aff9a5e81b0",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:11:21.844323Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.844323Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:51.433167Z",
+      "last_discovered_at": "2026-12-03T07:11:21.844323Z",
+      "last_final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 06 May 2026 20:58:52 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:47.261749Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:50.323190Z",
+          "attempts": 1,
+          "content_sha256": "c830ba3a10603395798e94148c5501bc9b224c4b9d8bf3017d000aff9a5e81b0",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_7ede4528605ed5a0e49921ff",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/d55ced4093f334a1254f033aa1a660378440e7d77fd6166d7f4abb8b1f4ff851.pdf",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "d55ced4093f334a1254f033aa1a660378440e7d77fd6166d7f4abb8b1f4ff851",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:11:21.932486Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:21.932486Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:18:53.249772Z",
+      "last_discovered_at": "2026-12-03T07:11:21.932486Z",
+      "last_final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 06 May 2026 20:58:56 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:49.296208Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:18:52.134975Z",
+          "attempts": 1,
+          "content_sha256": "d55ced4093f334a1254f033aa1a660378440e7d77fd6166d7f4abb8b1f4ff851",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_a3f29917af9c934d00ed53f8",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/cf603bca5110ef55eebf8e5ff50196867509dacaa0b2c37a1a33ea15135d1ef9.pdf",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/wp-content/uploads/2025/06/AQAR-2023-24.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "cf603bca5110ef55eebf8e5ff50196867509dacaa0b2c37a1a33ea15135d1ef9",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:11:22.028129Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.028129Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:19:14.580854Z",
+      "last_discovered_at": "2026-12-03T07:11:22.028129Z",
+      "last_final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/06/AQAR-2023-24.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 06 May 2026 20:58:56 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:51.328538Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:19:13.540182Z",
+          "attempts": 1,
+          "content_sha256": "cf603bca5110ef55eebf8e5ff50196867509dacaa0b2c37a1a33ea15135d1ef9",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/06/AQAR-2023-24.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_83617945f899e2f1e87aeefa",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/06/AQAR-2023-24.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/6b7343cae191184f982419c6f7cb7962990d20135a0e5d73f5566f72ea2997c6.pdf",
+      "campus_id": 11,
+      "canonical_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 1,
+      "content_sha256": "6b7343cae191184f982419c6f7cb7962990d20135a0e5d73f5566f72ea2997c6",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:11:22.163979Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.163979Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+      "last_checked_at": "2026-12-03T07:19:34.731319Z",
+      "last_discovered_at": "2026-12-03T07:11:22.163979Z",
+      "last_final_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 06 May 2026 20:59:02 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:53.353309Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:19:30.913600Z",
+          "attempts": 1,
+          "content_sha256": "6b7343cae191184f982419c6f7cb7962990d20135a0e5d73f5566f72ea2997c6",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.sirmvit.edu",
+      "source_id": "src_a5f53a0b108b852323719977",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf"
+    }
+  ]
+}

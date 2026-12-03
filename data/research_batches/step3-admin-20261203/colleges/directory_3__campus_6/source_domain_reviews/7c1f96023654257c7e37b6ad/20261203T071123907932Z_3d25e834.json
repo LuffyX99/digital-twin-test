@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bmsce.ac.in/home/Library-Contact"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "a241048eb0e8a9240542ca46d2c0638ae752382e71b3edf8eaae3a1138b11222",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bmsce.ac.in",
+  "source_id": "src_95129f8e95dee12df7cbed41",
+  "source_url": "https://bmsce.ac.in/home/Library-Contact"
+}

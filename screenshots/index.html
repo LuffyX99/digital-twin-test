@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Twin Smart Campus — Screenshot Gallery</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: #0d1b33; color: #e8eef8;
+  }
+  header { max-width: 1280px; margin: 0 auto 28px; }
+  h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -.5px; }
+  header p { margin: 0; color: #9fb0c9; font-size: 14px; }
+  .badge {
+    display: inline-block; margin-bottom: 12px; padding: 4px 10px;
+    border-radius: 999px; background: #123a6b; color: #7fc4ff;
+    font-size: 11px; font-weight: 700; letter-spacing: 1.4px;
+  }
+  .grid {
+    max-width: 1280px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 20px;
+  }
+  figure {
+    margin: 0; background: #12233f; border: 1px solid #23395c;
+    border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.22);
+  }
+  figure img { display: block; width: 100%; height: auto; background: #fff; }
+  figcaption { padding: 12px 14px; font-size: 13px; color: #c4d2e6; }
+  figcaption strong { display: block; color: #fff; font-size: 14px; margin-bottom: 3px; }
+  .tall img { max-height: 900px; object-fit: cover; object-position: top; }
+  footer { max-width: 1280px; margin: 28px auto 0; color: #8ea1bd; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <span class="badge">WORKING PROJECT · ADMIN SESSION</span>
+  <h1>Digital Twin Smart Campus — Main Screens</h1>
+  <p>22 captures from the running application at <code>http://127.0.0.1:5000</code>, taken after the MongoDB college-data enrichment.</p>
+</header>
+<main class="grid">
+  <figure><img src="01-dashboard-overview.png" alt="Dashboard overview"><figcaption><strong>01 · Dashboard overview</strong>Campus picker, Bengaluru directory card, and registered infrastructure counters.</figcaption></figure>
+  <figure><img src="02-dashboard-cards.png" alt="Dashboard cards"><figcaption><strong>02 · Dashboard cards</strong>Buildings 6, floors 18, rooms 54, equipment 108 for B.M.S. College of Engineering.</figcaption></figure>
+  <figure><img src="03-dashboard-demo-sandbox.png" alt="Demo sandbox"><figcaption><strong>03 · Isolated DEMO / SIMULATED sandbox</strong>Simulated telemetry is kept separate and clearly labelled.</figcaption></figure>
+  <figure><img src="04-dashboard-cambridge.png" alt="Cambridge dashboard"><figcaption><strong>04 · Cambridge Institute of Technology</strong>Switching college recalculates the cards from MongoDB.</figcaption></figure>
+  <figure class="tall"><img src="05-college-directory.png" alt="College directory"><figcaption><strong>05 · Bengaluru college directory</strong>All 24 colleges with category, ID, location, buildings, and floors.</figcaption></figure>
+  <figure><img src="05b-college-directory-metrics.png" alt="Directory metrics"><figcaption><strong>05b · Directory metrics columns</strong>Rooms, devices, alerts, maintenance, source, and actions.</figcaption></figure>
+  <figure><img src="06-college-detail-bms.png" alt="College detail"><figcaption><strong>06 · College detail — B.M.S.</strong>University (VTU), established 1946, address, and official website.</figcaption></figure>
+  <figure><img src="06b-college-detail-infrastructure.png" alt="College infrastructure"><figcaption><strong>06b · College infrastructure</strong>Buildings, floors, rooms, equipment, device, alert, and maintenance totals.</figcaption></figure>
+  <figure><img src="07-college-detail-admin-editor.png" alt="Infrastructure editor"><figcaption><strong>07 · Admin infrastructure editor</strong>MongoDB-backed building, floor, room, equipment, and facility forms.</figcaption></figure>
+  <figure><img src="08-bengaluru-map.png" alt="Bengaluru 3D map"><figcaption><strong>08 · Bengaluru 3D map</strong>Selected college, saved coordinates, campus metrics, and source link.</figcaption></figure>
+  <figure><img src="09-admin-buildings.png" alt="Buildings and floors"><figcaption><strong>09 · Buildings &amp; Floors</strong>Admin management for the selected campus.</figcaption></figure>
+  <figure><img src="10-admin-rooms.png" alt="Rooms and classrooms"><figcaption><strong>10 · Rooms &amp; Classrooms</strong>Room directory and creation form.</figcaption></figure>
+  <figure><img src="11-admin-equipment.png" alt="Equipment and devices"><figcaption><strong>11 · Equipment &amp; Devices</strong>Device registry and source-backed equipment form.</figcaption></figure>
+  <figure><img src="12-admin-alerts.png" alt="Alerts and notifications"><figcaption><strong>12 · Alerts &amp; Notifications</strong>Source-labelled notifications; demo alerts stay DEMO / SIMULATED.</figcaption></figure>
+  <figure><img src="13-analytics.png" alt="Analytics"><figcaption><strong>13 · AI predictions &amp; analytics</strong>Model transparency and historical-baseline forecasts.</figcaption></figure>
+  <figure><img src="14-monitoring.png" alt="IoT monitoring"><figcaption><strong>14 · IoT monitoring</strong>Source-labelled readings with building, sensor, and date filters.</figcaption></figure>
+  <figure><img src="15-reports.png" alt="Reports"><figcaption><strong>15 · Reports</strong>Authorized sensor reporting with CSV and PDF exports.</figcaption></figure>
+  <figure><img src="16-campus-3d-model.png" alt="Campus 3D model"><figcaption><strong>16 · Campus 3D Model</strong>Interactive demonstration view with saved campus locations.</figcaption></figure>
+  <figure><img src="17-maintenance.png" alt="Maintenance management"><figcaption><strong>17 · Maintenance management</strong>Issue reporting and the campus maintenance register.</figcaption></figure>
+  <figure><img src="18-login.png" alt="Login page"><figcaption><strong>18 · Login</strong>Role-based sign-in screen.</figcaption></figure>
+  <figure><img src="19-admin-infrastructure-import.png" alt="Infrastructure import"><figcaption><strong>19 · Automated Infrastructure Import</strong>Administrator research workflow and import batches.</figcaption></figure>
+  <figure><img src="20-settings.png" alt="Data integration settings"><figcaption><strong>20 · Data integration settings</strong>Honest connection state for sensors, HTTP, MQTT, and notifications.</figcaption></figure>
+</main>
+<footer>Captured from the live Flask application with the Administrator account. Demo data is labelled DEMO / SIMULATED; connected devices and alerts remain 0 because no authorized real sensor source is connected.</footer>
+</body>
+</html>

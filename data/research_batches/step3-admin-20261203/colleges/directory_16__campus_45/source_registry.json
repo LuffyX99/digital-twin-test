@@ -1,0 +1,230 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 45,
+  "college_directory_id": 16,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Jain University",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/9a9fa11312a9b5c767a1877309944037e9a1b416d0b58dbf415bec0687f5350a.html",
+      "campus_id": 45,
+      "canonical_url": "https://www.jainuniversity.ac.in/contact",
+      "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+      "college_directory_id": 16,
+      "content_sha256": "9a9fa11312a9b5c767a1877309944037e9a1b416d0b58dbf415bec0687f5350a",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:54.336044Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+          "discovered_at": "2026-12-03T08:06:54.336044Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Jain University",
+      "last_checked_at": "2026-12-03T08:07:41.460175Z",
+      "last_discovered_at": "2026-12-03T08:06:54.336044Z",
+      "last_final_url": "https://www.jainuniversity.ac.in/contact",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "04436447189a4dc0359161dc46cb93b15a5f30d4844bfa03c12aa3b4448e6e4f",
+      "metadata_version": "meta_04436447189a4dc0359161dc",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:40.026638Z",
+          "attempts": 1,
+          "content_sha256": "9a9fa11312a9b5c767a1877309944037e9a1b416d0b58dbf415bec0687f5350a",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.jainuniversity.ac.in/contact",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.jainuniversity.ac.in",
+      "source_id": "src_e7137e8073c55c48195fc80b",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.jainuniversity.ac.in/contact"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 45,
+      "canonical_url": "https://sos.jainuniversity.ac.in/contact",
+      "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+      "college_directory_id": 16,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:54.465511Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+          "discovered_at": "2026-12-03T08:06:54.465511Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "dns_failed",
+        "message": "Could not resolve sos.jainuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+        "retryable": true
+      },
+      "institution_name": "Jain University",
+      "last_checked_at": "2026-12-03T08:09:59.604778Z",
+      "last_discovered_at": "2026-12-03T08:06:54.465511Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "04436447189a4dc0359161dc46cb93b15a5f30d4844bfa03c12aa3b4448e6e4f",
+      "metadata_version": "meta_04436447189a4dc0359161dc",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:41.522510Z",
+          "attempts": 3,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "dns_failed",
+            "message": "Could not resolve sos.jainuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+            "retryable": true
+          },
+          "final_url": "https://sos.jainuniversity.ac.in/contact",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:58.055317Z",
+          "attempts": 3,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "dns_failed",
+            "message": "Could not resolve sos.jainuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+            "retryable": true
+          },
+          "final_url": "https://sos.jainuniversity.ac.in/contact",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "failed",
+      "source_domain": "sos.jainuniversity.ac.in",
+      "source_id": "src_a180e7ecff0336546fbd363a",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://sos.jainuniversity.ac.in/contact"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/1d1a0bab6f43913033fca628e4f4c64d2197a1b6db433c4deca1bb484fc32e94.html",
+      "campus_id": 45,
+      "canonical_url": "https://www.jainuniversity.ac.in/about/campus-services-and-facilities",
+      "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+      "college_directory_id": 16,
+      "content_sha256": "1d1a0bab6f43913033fca628e4f4c64d2197a1b6db433c4deca1bb484fc32e94",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:54.618919Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+          "discovered_at": "2026-12-03T08:06:54.618919Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Jain University",
+      "last_checked_at": "2026-12-03T08:07:43.564662Z",
+      "last_discovered_at": "2026-12-03T08:06:54.618919Z",
+      "last_final_url": "https://www.jainuniversity.ac.in/about/campus-services-and-facilities",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "04436447189a4dc0359161dc46cb93b15a5f30d4844bfa03c12aa3b4448e6e4f",
+      "metadata_version": "meta_04436447189a4dc0359161dc",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Jain University; directory-linked campuses.id is 45.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:43.167546Z",
+          "attempts": 1,
+          "content_sha256": "1d1a0bab6f43913033fca628e4f4c64d2197a1b6db433c4deca1bb484fc32e94",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.jainuniversity.ac.in/about/campus-services-and-facilities",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.jainuniversity.ac.in",
+      "source_id": "src_6ba459affc9c0b52462678dc",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.jainuniversity.ac.in/about/campus-services-and-facilities"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="page-head">
+  <div><p class="eyebrow">Campus intelligence</p><h1>{{ page }}</h1><p class="muted">Values are available only from fresh, authorized sensor readings.</p></div>
+  <div class="head-actions">{% if section == 'reports' %}<a class="secondary-button" href="{{ url_for('report_csv') }}">Download CSV ↗</a><a class="primary-button" href="{{ url_for('report_pdf') }}">Download PDF ↗</a>{% endif %}</div>
+</section>
+<section class="metric-grid">
+  <div class="metric-card accent"><div class="metric-top"><span>Buildings tracked</span><b>⌂</b></div><strong>{{ metrics.buildings }}</strong><small><i class="up">● live</i> twin nodes</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Energy load</span><b>◒</b></div><strong>{{ metrics.energy if metrics.energy is not none else 'Data Not Available' }}{% if metrics.energy is not none %}<small class="unit"> kWh</small>{% endif %}</strong><small>authorized sensor data</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Temperature</span><b>◒</b></div><strong>{{ metrics.temperature if metrics.temperature is not none else 'Data Not Available' }}{% if metrics.temperature is not none %}<small class="unit">°C</small>{% endif %}</strong><small>authorized sensor data</small></div>
+  <div class="metric-card"><div class="metric-top"><span>Alerts</span><b class="alert-icon">!</b></div><strong>{{ metrics.alerts }}</strong><small>{{ metrics.critical_alerts }} critical</small></div>
+</section>
+{% if section == 'maintenance' %}
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">Predictive maintenance</p><h2>Equipment health</h2></div><span class="muted">{{ predictions[0].model_source if predictions else 'No equipment data' }}</span></div><div class="table-wrap"><table><thead><tr><th>Equipment</th><th>Building</th><th>Age</th><th>Operating hours</th><th>Prediction</th><th>Failure risk</th></tr></thead><tbody>{% for item in predictions %}<tr><td><strong>{{ item.name }}</strong><small>{{ item.equipment_type }}</small></td><td>{{ item.building_name }}</td><td>{{ item.age_years }} yrs</td><td>{{ item.operating_hours|round|int }}</td><td><span class="status-tag {{ 'critical' if item.prediction == 'High Failure Risk' else 'warning' if item.prediction == 'Maintenance Required' else 'good' }}">{{ item.prediction }}</span></td><td>{{ item.probability }}%</td></tr>{% else %}<tr><td colspan="6" class="empty-state">No equipment assessments are available.</td></tr>{% endfor %}</tbody></table></div></section>
+{% elif section == 'alerts' %}
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">Role-scoped event history · date/time in UTC</p><h2>Smart alerts &amp; device activity</h2></div><span class="muted">{{ alerts|length }} recent events</span></div>
+  <div class="table-wrap"><table><thead><tr><th>Alert / activity</th><th>Building</th><th>Classroom / device</th><th>Severity</th><th>Status</th><th>Recorded at</th></tr></thead><tbody>
+  {% for alert in alerts %}<tr><td><strong>{{ alert.message }}</strong><small>{{ alert.alert_type }} · {{ alert.data_source or 'Campus event' }}</small></td><td>{{ alert.building_name }}</td><td>{{ alert.room_name or alert.device_name or 'Campus-wide' }}{% if alert.device_name %} · {{ alert.device_name }}{% endif %}</td><td><span class="status-tag {{ 'critical' if alert.severity == 'Critical' else 'warning' if alert.severity == 'Warning' else 'good' }}">{{ alert.severity }}</span></td><td><span class="status-tag {{ 'good' if alert.status in ['Resolved', 'Event'] else 'warning' }}">{{ alert.status }}</span></td><td>{{ alert.created_at|replace('T', ' ') }}</td></tr>
+  {% else %}<tr><td colspan="6" class="empty-state">No notifications are available for your role.</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% else %}
+<section class="dashboard-grid"><div class="panel chart-panel"><div class="panel-head"><div><p class="eyebrow">Authorized sensor history</p><h2>{{ page }} over time</h2></div></div><div id="energy-chart" class="chart">{% if not chart %}<div class="empty-state">Data Not Available — no authorized history is connected.</div>{% endif %}</div></div><div class="panel"><div class="panel-head"><div><p class="eyebrow">Building comparison</p><h2>Verified building status</h2></div></div>{% for building in buildings[:6] %}<div class="bar-row"><div><strong>{{ building.name }}</strong><span>{{ building.status or 'Unknown' }}</span></div><div class="bar"><i style="width:0%"></i></div></div>{% else %}<div class="empty-state">Information Not Available — no verified buildings.</div>{% endfor %}</div></section>{% if chart %}<script>document.addEventListener('DOMContentLoaded', () => renderEnergyChart({{ chart|tojson }}), { once: true });</script>{% endif %}
+{% endif %}
+{% endblock %}

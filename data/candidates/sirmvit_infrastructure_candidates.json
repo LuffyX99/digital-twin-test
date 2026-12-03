@@ -1,0 +1,3641 @@
+{
+  "format": "sirmvit_research_candidates_v1",
+  "purpose": "Research-only source evidence; not importer input, import approval, verification, or a MongoDB record set.",
+  "institution": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT), Bengaluru",
+  "college_directory_id_reference": 1,
+  "campus_id_reference": 11,
+  "database_context": "smart_campus; IDs identify target institution/campus per the research report and are not candidate parent assignments.",
+  "research_report": "docs/sirmvit_infrastructure_research.md",
+  "candidate_review_document": "docs/sirmvit_candidate_review.md",
+  "review_status_values": [
+    "Needs Review",
+    "Parent Relationship Unconfirmed",
+    "Source Conflict",
+    "Candidate for Import"
+  ],
+  "identifier_policy": "candidate_ref is file-local only. No MongoDB/application building, floor, room, equipment or asset IDs and no inferred aliases/parents are assigned.",
+  "counting_notes": [
+    "Building/location observations are labels, not ten distinct-building claims.",
+    "Classroom source block labels are schedule context, not application parents.",
+    "The research report says 56 labs/spaces, but its listed department counts total 57 if Survey Stores is retained; this dataset preserves Survey Stores and records the discrepancy.",
+    "Equipment/software rows are listings, not device counts; software and grouped rows are separately classified.",
+    "Aggregate facilities are not expanded into devices."
+  ],
+  "source_level_conflicts": [
+    {
+      "topic": "Lab/space candidate count",
+      "review_status": "Source Conflict",
+      "evidence": [
+        {
+          "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+          "source_section": "Annexure 30, departmental laboratory/space schedule",
+          "source_page": "PDF text lines 11747?11820",
+          "description": "The research report summary says 56; the explicit source schedule contains 57 nonblank named observations after excluding the blank Maths row, ETE classroom rows, and EEE Department Library/Faradays Seminar Hall. Survey Stores is one of the 57 named entries."
+        }
+      ],
+      "review_note": "Keep all 57 source entries pending a count-convention correction."
+    },
+    {
+      "topic": "Annexure 29 classroom count",
+      "review_status": "Source Conflict",
+      "evidence": [
+        {
+          "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+          "source_section": "Annexure 29, Classroom Details",
+          "source_page": "PDF text lines 11669?11745",
+          "description": "Annexure numbers named room rows 1?70. NEW BLOCK rowspan says 22 but 21 named NEW BLOCK rows are shown; final row has blank room and desk cells with 2261 in the last cell."
+        }
+      ],
+      "review_note": "70 identifiable room-code/desk observations are retained. The unlabelled row is not invented as a room; the report?s stated 71 requires correction/reconciliation."
+    },
+    {
+      "topic": "Campus area, aggregate counts, library/hostel figures, names and room codes",
+      "review_status": "Source Conflict",
+      "evidence": [
+        {
+          "source_url": "https://www.sirmvit.edu/overview/",
+          "source_section": "Overview and facilities",
+          "source_page": "Web sections",
+          "description": "See research report ??5, 10, 12."
+        },
+        {
+          "source_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf",
+          "source_section": "Criterion 4, infrastructure and learning resources",
+          "source_page": "PDF pp. 51 onward",
+          "description": "SSR reports area and aggregate infrastructure claims that differ from later reports."
+        },
+        {
+          "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf",
+          "source_section": "Criteria 4.1 / 4.2.1",
+          "source_page": "PDF pp. 22?26",
+          "description": "AQAR reports library floors/area and combined MBA/BT/MCA location."
+        },
+        {
+          "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+          "source_section": "Annexures 29?34",
+          "source_page": "Annexures",
+          "description": "Room/lab/equipment schedules have scope and formatting limitations."
+        }
+      ],
+      "review_note": "Conflicts remain unresolved; see the review document."
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_ref": "building_or_location_label:001",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "SCIENCE BLOCK",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "Annexure 29; source lines 11669?11745; printed page not stated",
+      "evidence_description": "Schedule label for 14 numbered classroom rows.",
+      "review_status": "Candidate for Import",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:002",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "ME BLOCK",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "Annexure 29; source lines 11669?11745; printed page not stated",
+      "evidence_description": "Schedule label for 12 numbered classroom rows.",
+      "review_status": "Candidate for Import",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:003",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "EE BLOCK",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "Annexure 29; source lines 11669?11745; printed page not stated",
+      "evidence_description": "Schedule label for 12 rows; not automatically Electrical Engineering Block.",
+      "review_status": "Needs Review",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:004",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "MCA BLOCK",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "Annexure 29; source lines 11669?11745; printed page not stated",
+      "evidence_description": "Schedule label for 11 classroom rows.",
+      "review_status": "Candidate for Import",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:005",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "NEW BLOCK",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "Annexure 29; source lines 11669?11745; printed page not stated",
+      "evidence_description": "Schedule label claims 22 rows, but only 21 named rows are numbered 50?70; trailing row is blank with aggregate 2261.",
+      "review_status": "Needs Review",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:006",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "independent spacious block (Library and Information Centre)",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, Library",
+      "source_page": "Web section; no page number",
+      "evidence_description": "Facilities describes the Library and Information Centre in an independent spacious block; no formal unique name.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:007",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "New Library Block",
+      "source_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "source_section": "Department site-visit report",
+      "source_page": "Web section; no page number",
+      "evidence_description": "Civil site visit (24 June 2024) uses this label; alias to independent library block unproven.",
+      "review_status": "Needs Review",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:008",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "Block 5",
+      "source_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "source_section": "Department site-visit report",
+      "source_page": "Web section; no page number",
+      "evidence_description": "Civil site visit (1 February 2024) uses this label; no alias established.",
+      "review_status": "Needs Review",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:009",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "Electrical Engineering Block",
+      "source_url": "https://www.sirmvit.edu/transport-facility/",
+      "source_section": "Transport Facility, Transport Department address",
+      "source_page": "Web section; no page number",
+      "evidence_description": "Transport page names this block; alias to EE BLOCK unproven.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "building_or_location_label:010",
+      "record_type": "building_or_location_label",
+      "published_name_or_description": "MBA/BT/MCA block",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf",
+      "source_section": "Criterion 4.1, English Language Laboratory location",
+      "source_page": "PDF page 26",
+      "evidence_description": "AQAR names this combined English Language Laboratory location; whether one building or multiple is unclear.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Label observation does not establish distinct current building identity, campus membership, or application ID."
+      ]
+    },
+    {
+      "candidate_ref": "floor_observation:001",
+      "record_type": "floor_observation",
+      "published_name_or_description": "Library and Information Centre ? two floors",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/AQAR-report-2022-23.pdf",
+      "source_section": "Criterion 4.2.1, Library and Information Centre",
+      "source_page": "PDF page 24",
+      "evidence_description": "AQAR describes a centrally located library in an independent block, 1,400.8 m? across two floors; floor names and block identity are absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Does not establish two floor entities or alias to New Library Block."
+      ],
+      "floor_extent_as_published": "two floors",
+      "area_sqm": 1400.8
+    },
+    {
+      "candidate_ref": "floor_location_observation:001",
+      "record_type": "floor_location_observation",
+      "published_name_or_description": "Transport Office ? First floor, Electrical Engineering Block",
+      "source_url": "https://www.sirmvit.edu/transport-facility/",
+      "source_section": "Transport Facility, Transport Department address",
+      "source_page": "Web section; no page number",
+      "evidence_description": "Places Transport Office on First floor, Electrical Engineering Block, next to Coffee Shop; this is not a complete building floor count.",
+      "review_status": "Candidate for Import",
+      "parent_relationship": {
+        "parent_name_as_stated": "Electrical Engineering Block",
+        "relationship": "office address explicitly states floor and block; application parent ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Does not prove alias to EE BLOCK."
+      ],
+      "floor_as_published": "First floor"
+    },
+    {
+      "candidate_ref": "classroom:001",
+      "record_type": "classroom",
+      "published_name_or_description": "B102",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B102? under ?SCIENCE BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B102",
+      "desk_count": 32,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:002",
+      "record_type": "classroom",
+      "published_name_or_description": "B103",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B103? under ?SCIENCE BLOCK? with 28 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B103",
+      "desk_count": 28,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:003",
+      "record_type": "classroom",
+      "published_name_or_description": "B104 (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B104 (TUTORIAL)? under ?SCIENCE BLOCK? with 20 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B104 (TUTORIAL)",
+      "desk_count": 20,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:004",
+      "record_type": "classroom",
+      "published_name_or_description": "B105 (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B105 (TUTORIAL)? under ?SCIENCE BLOCK? with 29 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B105 (TUTORIAL)",
+      "desk_count": 29,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:005",
+      "record_type": "classroom",
+      "published_name_or_description": "B106",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B106? under ?SCIENCE BLOCK? with 30 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B106",
+      "desk_count": 30,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:006",
+      "record_type": "classroom",
+      "published_name_or_description": "B107",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B107? under ?SCIENCE BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B107",
+      "desk_count": 34,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:007",
+      "record_type": "classroom",
+      "published_name_or_description": "B110",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B110? under ?SCIENCE BLOCK? with 36 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B110",
+      "desk_count": 36,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:008",
+      "record_type": "classroom",
+      "published_name_or_description": "B202",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B202? under ?SCIENCE BLOCK? with 36 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B202",
+      "desk_count": 36,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:009",
+      "record_type": "classroom",
+      "published_name_or_description": "B203",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B203? under ?SCIENCE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B203",
+      "desk_count": 35,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:010",
+      "record_type": "classroom",
+      "published_name_or_description": "B204",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B204? under ?SCIENCE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B204",
+      "desk_count": 35,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:011",
+      "record_type": "classroom",
+      "published_name_or_description": "B205",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B205? under ?SCIENCE BLOCK? with 33 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B205",
+      "desk_count": 33,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:012",
+      "record_type": "classroom",
+      "published_name_or_description": "B207",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B207? under ?SCIENCE BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B207",
+      "desk_count": 32,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:013",
+      "record_type": "classroom",
+      "published_name_or_description": "B209",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B209? under ?SCIENCE BLOCK? with 37 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B209",
+      "desk_count": 37,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:014",
+      "record_type": "classroom",
+      "published_name_or_description": "B212",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?B212? under ?SCIENCE BLOCK? with 28 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "SCIENCE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "B212",
+      "desk_count": 28,
+      "source_block_label": "SCIENCE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:015",
+      "record_type": "classroom",
+      "published_name_or_description": "M002A",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M002A? under ?ME BLOCK? with 25 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M002A",
+      "desk_count": 25,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:016",
+      "record_type": "classroom",
+      "published_name_or_description": "M003",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M003? under ?ME BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M003",
+      "desk_count": 34,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:017",
+      "record_type": "classroom",
+      "published_name_or_description": "M004",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M004? under ?ME BLOCK? with 42 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M004",
+      "desk_count": 42,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:018",
+      "record_type": "classroom",
+      "published_name_or_description": "M008",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M008? under ?ME BLOCK? with 25 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M008",
+      "desk_count": 25,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:019",
+      "record_type": "classroom",
+      "published_name_or_description": "M010",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M010? under ?ME BLOCK? with 31 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M010",
+      "desk_count": 31,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:020",
+      "record_type": "classroom",
+      "published_name_or_description": "M011",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M011? under ?ME BLOCK? with 12 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M011",
+      "desk_count": 12,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:021",
+      "record_type": "classroom",
+      "published_name_or_description": "M012",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M012? under ?ME BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M012",
+      "desk_count": 34,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:022",
+      "record_type": "classroom",
+      "published_name_or_description": "M104",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M104? under ?ME BLOCK? with 18 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M104",
+      "desk_count": 18,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:023",
+      "record_type": "classroom",
+      "published_name_or_description": "M105",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M105? under ?ME BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M105",
+      "desk_count": 35,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:024",
+      "record_type": "classroom",
+      "published_name_or_description": "M112 (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M112 (TUTORIAL)? under ?ME BLOCK? with 20 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M112 (TUTORIAL)",
+      "desk_count": 20,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:025",
+      "record_type": "classroom",
+      "published_name_or_description": "M203",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M203? under ?ME BLOCK? with 39 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M203",
+      "desk_count": 39,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:026",
+      "record_type": "classroom",
+      "published_name_or_description": "M209",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?M209? under ?ME BLOCK? with 44 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "ME BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "M209",
+      "desk_count": 44,
+      "source_block_label": "ME BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:027",
+      "record_type": "classroom",
+      "published_name_or_description": "E201",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E201? under ?EE BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E201",
+      "desk_count": 32,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:028",
+      "record_type": "classroom",
+      "published_name_or_description": "E202",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E202? under ?EE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E202",
+      "desk_count": 35,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:029",
+      "record_type": "classroom",
+      "published_name_or_description": "E202 A",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E202 A? under ?EE BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E202 A",
+      "desk_count": 32,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:030",
+      "record_type": "classroom",
+      "published_name_or_description": "E203",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E203? under ?EE BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E203",
+      "desk_count": 32,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:031",
+      "record_type": "classroom",
+      "published_name_or_description": "E209",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E209? under ?EE BLOCK? with 25 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E209",
+      "desk_count": 25,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:032",
+      "record_type": "classroom",
+      "published_name_or_description": "E210",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E210? under ?EE BLOCK? with 30 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E210",
+      "desk_count": 30,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:033",
+      "record_type": "classroom",
+      "published_name_or_description": "E211",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E211? under ?EE BLOCK? with 37 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E211",
+      "desk_count": 37,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:034",
+      "record_type": "classroom",
+      "published_name_or_description": "E302 (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E302 (TUTORIAL)? under ?EE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E302 (TUTORIAL)",
+      "desk_count": 35,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:035",
+      "record_type": "classroom",
+      "published_name_or_description": "E303",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E303? under ?EE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E303",
+      "desk_count": 35,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:036",
+      "record_type": "classroom",
+      "published_name_or_description": "E304",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E304? under ?EE BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E304",
+      "desk_count": 34,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:037",
+      "record_type": "classroom",
+      "published_name_or_description": "E305",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E305? under ?EE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E305",
+      "desk_count": 35,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:038",
+      "record_type": "classroom",
+      "published_name_or_description": "E309",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?E309? under ?EE BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "EE BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "E309",
+      "desk_count": 35,
+      "source_block_label": "EE BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:039",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 004",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 004? under ?MCA BLOCK? with 31 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 004",
+      "desk_count": 31,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:040",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 005 (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 005 (TUTORIAL)? under ?MCA BLOCK? with 28 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 005 (TUTORIAL)",
+      "desk_count": 28,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:041",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 006",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 006? under ?MCA BLOCK? with 30 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 006",
+      "desk_count": 30,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:042",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 012",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 012? under ?MCA BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 012",
+      "desk_count": 34,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:043",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 014",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 014? under ?MCA BLOCK? with 31 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 014",
+      "desk_count": 31,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:044",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA101",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA101? under ?MCA BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA101",
+      "desk_count": 32,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:045",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA102",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA102? under ?MCA BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA102",
+      "desk_count": 35,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:046",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA117",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA117? under ?MCA BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA117",
+      "desk_count": 32,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:047",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 201",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 201? under ?MCA BLOCK? with 29 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 201",
+      "desk_count": 29,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:048",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 202",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 202? under ?MCA BLOCK? with 30 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 202",
+      "desk_count": 30,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:049",
+      "record_type": "classroom",
+      "published_name_or_description": "MCA 209 (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?MCA 209 (TUTORIAL)? under ?MCA BLOCK? with 10 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "MCA BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "MCA 209 (TUTORIAL)",
+      "desk_count": 10,
+      "source_block_label": "MCA BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:050",
+      "record_type": "classroom",
+      "published_name_or_description": "NB003B (TUTORIAL)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB003B (TUTORIAL)? under ?NEW BLOCK? with 37 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB003B (TUTORIAL)",
+      "desk_count": 37,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:051",
+      "record_type": "classroom",
+      "published_name_or_description": "NB005",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB005? under ?NEW BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB005",
+      "desk_count": 34,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:052",
+      "record_type": "classroom",
+      "published_name_or_description": "NB006",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB006? under ?NEW BLOCK? with 40 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB006",
+      "desk_count": 40,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:053",
+      "record_type": "classroom",
+      "published_name_or_description": "NB017",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB017? under ?NEW BLOCK? with 37 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB017",
+      "desk_count": 37,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:054",
+      "record_type": "classroom",
+      "published_name_or_description": "NB104",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB104? under ?NEW BLOCK? with 40 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB104",
+      "desk_count": 40,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:055",
+      "record_type": "classroom",
+      "published_name_or_description": "NB105",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB105? under ?NEW BLOCK? with 36 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB105",
+      "desk_count": 36,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:056",
+      "record_type": "classroom",
+      "published_name_or_description": "NB106",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB106? under ?NEW BLOCK? with 38 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB106",
+      "desk_count": 38,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:057",
+      "record_type": "classroom",
+      "published_name_or_description": "NB217",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB217? under ?NEW BLOCK? with 36 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB217",
+      "desk_count": 36,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:058",
+      "record_type": "classroom",
+      "published_name_or_description": "NB218",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB218? under ?NEW BLOCK? with 36 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB218",
+      "desk_count": 36,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:059",
+      "record_type": "classroom",
+      "published_name_or_description": "NB315",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB315? under ?NEW BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB315",
+      "desk_count": 32,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:060",
+      "record_type": "classroom",
+      "published_name_or_description": "NB319",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB319? under ?NEW BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB319",
+      "desk_count": 32,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:061",
+      "record_type": "classroom",
+      "published_name_or_description": "NB304",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB304? under ?NEW BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB304",
+      "desk_count": 34,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:062",
+      "record_type": "classroom",
+      "published_name_or_description": "NB304 A",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB304 A? under ?NEW BLOCK? with 29 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB304 A",
+      "desk_count": 29,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:063",
+      "record_type": "classroom",
+      "published_name_or_description": "NB316",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB316? under ?NEW BLOCK? with 32 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB316",
+      "desk_count": 32,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:064",
+      "record_type": "classroom",
+      "published_name_or_description": "NB320",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB320? under ?NEW BLOCK? with 35 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB320",
+      "desk_count": 35,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:065",
+      "record_type": "classroom",
+      "published_name_or_description": "NB412",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB412? under ?NEW BLOCK? with 38 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB412",
+      "desk_count": 38,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:066",
+      "record_type": "classroom",
+      "published_name_or_description": "NB413",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB413? under ?NEW BLOCK? with 37 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB413",
+      "desk_count": 37,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:067",
+      "record_type": "classroom",
+      "published_name_or_description": "NB415",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB415? under ?NEW BLOCK? with 30 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB415",
+      "desk_count": 30,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:068",
+      "record_type": "classroom",
+      "published_name_or_description": "NB416",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB416? under ?NEW BLOCK? with 34 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB416",
+      "desk_count": 34,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:069",
+      "record_type": "classroom",
+      "published_name_or_description": "NB418",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB418? under ?NEW BLOCK? with 33 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB418",
+      "desk_count": 33,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "classroom:070",
+      "record_type": "classroom",
+      "published_name_or_description": "NB419",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Annexure 29, Classroom Details",
+      "source_page": "PDF text lines 11669?11745; printed page not stated",
+      "evidence_description": "Annexure 29 numbered row lists room ?NB419? under ?NEW BLOCK? with 38 desks; not an exam-seat count, and code digits are not interpreted as floor.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": {
+        "parent_name_as_stated": "NEW BLOCK",
+        "relationship": "schedule explicitly groups code under this label; physical building identity/application ID unresolved"
+      },
+      "uncertainty_or_conflict_notes": [
+        "Do not infer floor from code.",
+        "Formatting/reuse conflicts require Facilities register before normalization."
+      ],
+      "room_code_as_published": "NB419",
+      "desk_count": 38,
+      "source_block_label": "NEW BLOCK"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:001",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Chemistry Lab 1",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Chemistry | Chemistry Lab 1 | 11.5 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Chemistry",
+      "area_sqm": 11.5,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:002",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Survey Stores",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Survey Stores | 77.5 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row.",
+        "A named space, not necessarily a laboratory."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 77.5,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:003",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Engineering Geology Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Engineering Geology Lab | 86.5 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 86.5,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:004",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Hydraulic Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Hydraulic Lab | 595.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 595.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:005",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Computer Aided Design Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Computer Aided Design Lab | 111.9 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 111.9,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:006",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Geotechnical Engg. Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Geotechnical Engg. Lab | 190.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 190.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:007",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Concrete Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Concrete Lab; area cell is blank.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": null,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:008",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Highway Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Highway Lab | 188.2 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 188.2,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:009",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Environmental Engg. Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Civil | Environmental Engg. Lab | 110.2 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Civil",
+      "area_sqm": 110.2,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:010",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Electrical Machines Lab-E002",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Electrical Machines Lab-E002 | 308.5 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 308.5,
+      "room_code_as_published": "E002"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:011",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-DSP Lab-E001",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-DSP Lab-E001 | 69.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 69.6,
+      "room_code_as_published": "E001"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:012",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Electronics Lab-E101",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Electronics Lab-E101 | 82.8 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 82.8,
+      "room_code_as_published": "E101"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:013",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Relay & HV Lab-E007",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Relay & HV Lab-E007 | 121.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 121.6,
+      "room_code_as_published": "E007"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:014",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Control System Lab-E108",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Control System Lab-E108 | 104.1 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 104.1,
+      "room_code_as_published": "E108"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:015",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Basic Electrical Engineering Lab- E104",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Basic Electrical Engineering Lab- E104 | 76.8 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 76.8,
+      "room_code_as_published": "E104"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:016",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Basic Electrical Engineering Lab- E103",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Basic Electrical Engineering Lab- E103 | 76.8 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 76.8,
+      "room_code_as_published": "E103"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:017",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Power System Simulation Lab-E006",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Power System Simulation Lab-E006 | 105.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 105.6,
+      "room_code_as_published": "E006"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:018",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Power Electronics Lab-E102",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Power Electronics Lab-E102 | 99.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 99.6,
+      "room_code_as_published": "E102"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:019",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE- Microcontroller Lab-E109",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE- Microcontroller Lab-E109 | 71.9 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 71.9,
+      "room_code_as_published": "E109"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:020",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-Project Lab-E311",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-Project Lab-E311 | 79.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 79.6,
+      "room_code_as_published": "E311"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:021",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-I-Lab-E312",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-I-Lab-E312 | 77.2 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 77.2,
+      "room_code_as_published": "E312"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:022",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "EEE-R&D Lab-E008",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: EEE | EEE-R&D Lab-E008 | 79.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "EEE",
+      "area_sqm": 79.6,
+      "room_code_as_published": "E008"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:023",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Bioinformatics Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Bioinformatics Lab | 79.7 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 79.7,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:024",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Fermentation Technology Lab/ Biokinetics Lab/ Bioprocess engg lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Fermentation Technology Lab/ Biokinetics Lab/ Bioprocess engg lab | 126.5 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 126.5,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:025",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Process Control Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Process Control Lab | 56.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 56.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:026",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Unit Operation Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Unit Operation Lab | 51.5 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 51.5,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:027",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Biochemistry and Enzyme Technology lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Biochemistry and Enzyme Technology lab | 108.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 108.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:028",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Micro Biology Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Micro Biology Lab | 79.9 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 79.9,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:029",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Cell culture Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Cell culture Lab | 34.8 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 34.8,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:030",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Genetic Engineering and Plant Biotechnology Lab/ Molecular biology lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: BT | Genetic Engineering and Plant Biotechnology Lab/ Molecular biology lab | 109.1 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "BT",
+      "area_sqm": 109.1,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:031",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "NB206 - Communication Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ETE | NB206 - Communication Lab | 138.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ETE",
+      "area_sqm": 138.0,
+      "room_code_as_published": "NB206"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:032",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "NB207 - Microwave Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ETE | NB207 - Microwave Lab | 138.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ETE",
+      "area_sqm": 138.0,
+      "room_code_as_published": "NB207"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:033",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "NB-308 - Labview Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ETE | NB-308 - Labview Lab | 67.6 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ETE",
+      "area_sqm": 67.6,
+      "room_code_as_published": "NB-308"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:034",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Physics Lab 1 (B-112)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Physics | Physics Lab 1 (B-112) | 111.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Physics",
+      "area_sqm": 111.0,
+      "room_code_as_published": "B-112"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:035",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Physics Lab 2 (B-114)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Physics | Physics Lab 2 (B-114) | 138.8 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Physics",
+      "area_sqm": 138.8,
+      "room_code_as_published": "B-114"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:036",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Basic Workshop (Welding/Fitting/Sheet metal works)",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Basic Workshop (Welding/Fitting/Sheet metal works) | 358.9 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 358.9,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:037",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Material Science Metallographic and Material Testing Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Material Science Metallographic and Material Testing Lab | 180.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 180.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:038",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Machine Shop",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Machine Shop | 366.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 366.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:039",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Energy Conversion Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Energy Conversion Lab | 370.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 370.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:040",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Heat and Mass Transfer Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Heat and Mass Transfer Lab | 370.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 370.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:041",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Design Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Design Lab | 86.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 86.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:042",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Computer Aided Modelling and Analysis Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Computer Aided Modelling and Analysis Lab | 88.3 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 88.3,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:043",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Computer Integrated Manufacturing and Automation Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Computer Integrated Manufacturing and Automation Lab | 88.3 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 88.3,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:044",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Foundry and Forging Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Foundry and Forging Lab | 344.2 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 344.2,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:045",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Metrology and Measurement Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Metrology and Measurement Lab | 80.9 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 80.9,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:046",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Computer Aided Engineering drawing",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Computer Aided Engineering drawing | 181.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 181.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:047",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Computer Aided Machine Drawing",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: Mech | Computer Aided Machine Drawing | 81.9 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "Mech",
+      "area_sqm": 81.9,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:048",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "IoT Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ECE | IoT Lab | 105.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ECE",
+      "area_sqm": 105.0,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:049",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "CN / Wireless CommunicationLab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ECE | CN / Wireless CommunicationLab | 147.7 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ECE",
+      "area_sqm": 147.7,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:050",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Analog & Digital Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ECE | Analog & Digital Lab | 137.95 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ECE",
+      "area_sqm": 137.95,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:051",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "IPCC Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ECE | IPCC Lab | 137.95 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ECE",
+      "area_sqm": 137.95,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:052",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "VLSI Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ECE | VLSI Lab | 147.7 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ECE",
+      "area_sqm": 147.7,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:053",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Skill Lab",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ECE | Skill Lab | 97.8 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ECE",
+      "area_sqm": 97.8,
+      "room_code_as_published": null
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:054",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Lab No 007A",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ISE | Lab No 007A | 32.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ISE",
+      "area_sqm": 32.0,
+      "room_code_as_published": "007A"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:055",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Lab No 007B",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ISE | Lab No 007B | 32.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ISE",
+      "area_sqm": 32.0,
+      "room_code_as_published": "007B"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:056",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Lab No 011",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ISE | Lab No 011 | 32.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ISE",
+      "area_sqm": 32.0,
+      "room_code_as_published": "011"
+    },
+    {
+      "candidate_ref": "laboratory_or_named_space:057",
+      "record_type": "laboratory_or_named_space",
+      "published_name_or_description": "Lab No 010",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, Annexure 30 ? departmental laboratory/space schedule",
+      "source_page": "PDF text lines 11747?11820; printed page not stated",
+      "evidence_description": "Annexure 30 source row: ISE | Lab No 010 | 16.0 m?.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Department is source context only, not a physical building/floor/room parent.",
+        "Slash-combined functions remain one source row."
+      ],
+      "department_as_stated": "ISE",
+      "area_sqm": 16.0,
+      "room_code_as_published": "010"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:001",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "20-system computer configuration",
+      "source_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+      "source_section": "Research Centre, research systems/server list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "One source-listed group of 20 systems with a configuration description; not 20 separate asset IDs.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical computing systems",
+      "location_as_stated": "CSE Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:002",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "I SPACE SCSI storage server",
+      "source_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+      "source_section": "Research Centre, research systems/server list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Named server/storage configuration; no unit count, serial, room or current status.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical server/storage",
+      "location_as_stated": "CSE Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:003",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "I SPACE cloud-optimized server",
+      "source_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+      "source_section": "Research Centre, research systems/server list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Named server configuration; no unit count, serial, room or current status.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical server",
+      "location_as_stated": "CSE Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:004",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Blade server",
+      "source_url": "https://www.sirmvit.edu/department-of-computer-science-engineering-research-centre-details/",
+      "source_section": "Research Centre, research systems/server list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Named type; no unit count, serial, room or current status.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical server",
+      "location_as_stated": "CSE Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:005",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Spectrum Analyzer",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "No model, quantity, asset tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:006",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Digital Oscilloscope",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "No model, quantity, asset tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:007",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Microwave Klystron Testbench",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "No model, quantity, asset tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:008",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Antenna Setup",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "No model, quantity, asset tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment/setup",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:009",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "OFT Kit",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "No model, quantity, asset tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment kit",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:010",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Microstrip Testbench",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "No model, quantity, asset tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment/setup",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "software_listing:001",
+      "record_type": "software_listing",
+      "published_name_or_description": "Matlab",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Software listing, not a physical asset; no license count/current deployment stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Software listing, not physical equipment."
+      ],
+      "equipment_classification": "Software",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "software_listing:002",
+      "record_type": "software_listing",
+      "published_name_or_description": "Cadence",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Software listing, not a physical asset; no license count/current deployment stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Software listing, not physical equipment."
+      ],
+      "equipment_classification": "Software",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:011",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Rasberry Pi 4 Kit",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source spelling retained; no quantity, tag or location stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment kit",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:012",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "ARM Cortex M3",
+      "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/",
+      "source_section": "Department facilities/equipment/software list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Name is listed; exact kit/model/quantity and location unstated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical/embedded development platform (classification provisional)",
+      "location_as_stated": "ECE department"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:013",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Computerized UTM",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "60 Ton capacity is stated; no asset tag or room.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:014",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Computerized Diesel Engine Test Rig",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Single Cylinder, 4 Stroke is stated; no asset tag or room.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:015",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Metallurgical Microscope",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Upright, 1000X is stated; no asset tag or room.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:016",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Wear and Friction Monitor",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Model TR201LE is stated; no asset tag or room.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:017",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Vacuum pump",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "HVV make, model E06 is stated; no asset tag or room.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "software_listing:003",
+      "record_type": "software_listing",
+      "published_name_or_description": "ANSYS Software",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "V13 is stated; software, not physical equipment.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Software listing, not physical equipment."
+      ],
+      "equipment_classification": "Software",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:018",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Metal Melting Furnaces",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Electric Furnace description; number of units and asset tags unstated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Source row is a group/configuration/facility, not separately identified assets."
+      ],
+      "equipment_classification": "Physical equipment / grouped facility item",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:019",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Vickers hardness testing machine (VGST Sponsored)",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Macro hardness description; no asset tag or room.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:020",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "spray casting unit",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source says developed at department by research scholar; no asset tag/status.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment/research setup",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:021",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Stir casting unit",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source says developed at department by research scholar; no asset tag/status.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment/research setup",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:022",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "well-equipped foundry and forging lab",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Facility phrase, not an individual equipment asset.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Source row is a group/configuration/facility, not separately identified assets."
+      ],
+      "equipment_classification": "Facility/workshop observation",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:023",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Stir welding unit",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source says developed at Machine shop from sponsored fund; no asset tag.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical equipment/research setup",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:024",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "well-equipped machine shop and material testing labs",
+      "source_url": "https://www.sirmvit.edu/department-of-mechanical-engineering-research-centre-details/",
+      "source_section": "Research Centre equipment/facilities table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Facility-level phrase, not individual equipment assets.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Source row is a group/configuration/facility, not separately identified assets."
+      ],
+      "equipment_classification": "Facility/workshop observation",
+      "location_as_stated": "Mechanical Research Centre"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:025",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Compression Testing Machine; CBR Apparatus; Marshall Stability Apparatus",
+      "source_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "source_section": "Research facilities/equipment list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "One grouped source row with three named equipment types; units/quantities/IDs unavailable.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Source row is a group/configuration/facility, not separately identified assets."
+      ],
+      "equipment_classification": "Grouped physical equipment types",
+      "location_as_stated": "Civil Engineering"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:026",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "UV-VIS-Spectrometer; COD Apparatus; Turbidity Meter; Muffle Furnace; High Volume Sampler for Particulate Matter Measurement in the Air",
+      "source_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "source_section": "Research facilities/equipment list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "One grouped source row with five named types; units/quantities/IDs unavailable.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Source row is a group/configuration/facility, not separately identified assets."
+      ],
+      "equipment_classification": "Grouped physical equipment types",
+      "location_as_stated": "Civil Engineering"
+    },
+    {
+      "candidate_ref": "software_listing:004",
+      "record_type": "software_listing",
+      "published_name_or_description": "E-Tabs",
+      "source_url": "https://www.sirmvit.edu/department-of-civil-engineering/",
+      "source_section": "Research facilities/equipment list",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Software listing; not physical equipment; no license count/current deployment stated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established.",
+        "Software listing, not physical equipment."
+      ],
+      "equipment_classification": "Software",
+      "location_as_stated": "Civil Engineering"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:027",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Lenovo Desktop ThinkCentre M93P ? BT/BIF/R&D/PC/01",
+      "source_url": "https://www.sirmvit.edu/biotechnology/",
+      "source_section": "Bioinformatics R&D Lab equipment table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source publishes the model and code BT/BIF/R&D/PC/01; copied as source text, not a project asset ID; serial/status/location absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical computer",
+      "location_as_stated": "Biotechnology"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:028",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Lenovo Desktop ThinkCentre M93P ? BT/BIF/R&D/PC/02",
+      "source_url": "https://www.sirmvit.edu/biotechnology/",
+      "source_section": "Bioinformatics R&D Lab equipment table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source publishes the model and code BT/BIF/R&D/PC/02; copied as source text, not a project asset ID; serial/status/location absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical computer",
+      "location_as_stated": "Biotechnology"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:029",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Lenovo Desktop ThinkCentre M93P ? BT/BIF/R&D/PC/03",
+      "source_url": "https://www.sirmvit.edu/biotechnology/",
+      "source_section": "Bioinformatics R&D Lab equipment table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source publishes the model and code BT/BIF/R&D/PC/03; copied as source text, not a project asset ID; serial/status/location absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical computer",
+      "location_as_stated": "Biotechnology"
+    },
+    {
+      "candidate_ref": "equipment_or_equipment_group:030",
+      "record_type": "equipment_or_equipment_group",
+      "published_name_or_description": "Lenovo Desktop ThinkCentre M93P ? BT/BIF/R&D/PC/04",
+      "source_url": "https://www.sirmvit.edu/biotechnology/",
+      "source_section": "Bioinformatics R&D Lab equipment table",
+      "source_page": "Web section/table; no page number",
+      "evidence_description": "Source publishes the model and code BT/BIF/R&D/PC/04; copied as source text, not a project asset ID; serial/status/location absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "No building/floor/room application parent or current verified asset identity is established."
+      ],
+      "equipment_classification": "Physical computer",
+      "location_as_stated": "Biotechnology"
+    },
+    {
+      "candidate_ref": "facility_claim:001",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Campus area ? approximately 133 acres",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, campus description",
+      "source_page": "Web section",
+      "evidence_description": "Overview describes campus as approximately 133 acres / 53.8 hectares.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "SSR states 136 acres; area boundary/scope unresolved."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:002",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Campus area ? 136 acres",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf",
+      "source_section": "Criterion 4.1.1, physical facilities",
+      "source_page": "PDF p. 51 onward",
+      "evidence_description": "SSR reports campus area of 136 acres.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Overview and AQAR report 133 acres; no reconciliation."
+      ]
+    },
+    {
+      "candidate_ref": "facility:001",
+      "record_type": "facility",
+      "published_name_or_description": "Campus sports grounds and facilities",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, facilities",
+      "source_page": "Web section",
+      "evidence_description": "Overview describes sports grounds/courts, indoor sports and gym facilities; no detailed building hierarchy.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Area descriptions vary by source/unit; no parent map."
+      ]
+    },
+    {
+      "candidate_ref": "facility:002",
+      "record_type": "facility",
+      "published_name_or_description": "Library and Information Centre services",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, Library and Information Centre",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page describes the Library and Information Centre and services; the exact building alias is unresolved.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Area differs from AQAR 2022?23."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:003",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Library area ? 1,700 m?",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, Library and Information Centre",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page reports library area as 1,700 m?.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "AQAR 2022?23 reports 1,400.8 m? across two floors; scope/currentness unresolved."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:004",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Hostels ? facilities-page aggregate counts/capacities",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, Hostels",
+      "source_page": "Web section",
+      "evidence_description": "Reports four men?s hostels/about 640 residents and three women?s hostels/580.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Hostel page/Annexure 32 reports five men?s units and differing capacity; year and scope unresolved."
+      ]
+    },
+    {
+      "candidate_ref": "facility:003",
+      "record_type": "facility",
+      "published_name_or_description": "Hostel units and shared amenities",
+      "source_url": "https://www.sirmvit.edu/hostel/",
+      "source_section": "Hostel page, men?s Units I?V and ladies? Units I?III",
+      "source_page": "Web sections",
+      "evidence_description": "Lists men?s Units I?V, women?s Units I?III, capacities and shared amenities; no plans or room map.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Counts/capacities and campus boundary conflict across official sources."
+      ]
+    },
+    {
+      "candidate_ref": "facility:004",
+      "record_type": "facility",
+      "published_name_or_description": "Cafeteria",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, campus facilities",
+      "source_page": "Web section",
+      "evidence_description": "Overview lists a cafeteria; no building, room or capacity given.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:005",
+      "record_type": "facility",
+      "published_name_or_description": "HDFC ATM",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, campus services",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page lists an HDFC ATM; precise location/current status absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:006",
+      "record_type": "facility",
+      "published_name_or_description": "Browsing / internet centre",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, campus services",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page lists browsing/internet centre; room/current inventory absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:007",
+      "record_type": "facility",
+      "published_name_or_description": "Health-care access via Krishnadevaraya College of Dental Sciences & Hospital",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, health care",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page describes health-care access; not proof the separate institution is within the engineering campus.",
+      "review_status": "Needs Review",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Campus-boundary membership is unknown."
+      ]
+    },
+    {
+      "candidate_ref": "facility:008",
+      "record_type": "facility",
+      "published_name_or_description": "Staff quarters",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, campus facilities",
+      "source_page": "Web section",
+      "evidence_description": "Overview lists staff quarters; count, building identity and boundary absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:009",
+      "record_type": "facility",
+      "published_name_or_description": "Guest house",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, campus facilities",
+      "source_page": "Web section",
+      "evidence_description": "Overview lists a guest house; count, building identity and location absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:010",
+      "record_type": "facility",
+      "published_name_or_description": "College transport service",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, campus facilities",
+      "source_page": "Web section",
+      "evidence_description": "Overview lists college transport; no fleet inventory supplied.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:011",
+      "record_type": "facility",
+      "published_name_or_description": "Research and Development centres",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, R&D centres",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page lists R&D centres; no full centre/building register.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "facility:012",
+      "record_type": "facility",
+      "published_name_or_description": "Seminar halls and auditorium",
+      "source_url": "https://www.sirmvit.edu/facilities/",
+      "source_section": "Facilities, campus services",
+      "source_page": "Web section",
+      "evidence_description": "Facilities page lists seminar halls/auditorium; exact parent and capacity inventory absent.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "utility_observation:001",
+      "record_type": "utility_observation",
+      "published_name_or_description": "Dedicated HT BESCOM connection and captive power generation",
+      "source_url": "https://www.sirmvit.edu/overview/",
+      "source_section": "Overview, power facilities",
+      "source_page": "Web section",
+      "evidence_description": "States dedicated HT connection from BESCOM and captive power-generating units; ratings/count/locations unstated.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "utility_observation:002",
+      "record_type": "utility_observation",
+      "published_name_or_description": "Campus-wide Wi-Fi and 500 Mbps internet",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/06/AQAR-2023-24.pdf",
+      "source_section": "Criterion 4.1.1?4.1.3",
+      "source_page": "PDF pp. 30?32",
+      "evidence_description": "AQAR reports campus-wide Wi-Fi and 500 Mbps internet; no AP counts/location/assets.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    },
+    {
+      "candidate_ref": "utility_observation:003",
+      "record_type": "utility_observation",
+      "published_name_or_description": "Solar plant ? 10 kW on rooftop of ?new block?",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf",
+      "source_section": "Geotagged solar infrastructure report",
+      "source_page": "Page not specified in report",
+      "evidence_description": "Reports a 10 kW plant on ?new block? rooftop, with output used by an electronics laboratory there; building alias unresolved.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Do not equate with NEW BLOCK or another label."
+      ]
+    },
+    {
+      "candidate_ref": "utility_observation:004",
+      "record_type": "utility_observation",
+      "published_name_or_description": "Solar water heaters ? aggregate reported total 153 kW",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf",
+      "source_section": "Geotagged solar infrastructure report",
+      "source_page": "Page not specified in report",
+      "evidence_description": "Reports capacities by named hostel/unit locations and an aggregate 153 kW; no individual asset IDs.",
+      "review_status": "Source Conflict",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Hostel identities/campus boundary and unit mapping unresolved."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:005",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Online examination facility ? 500 nodes / 1 Gbps",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, online examination facility",
+      "source_page": "Section 18.15; page not stated",
+      "evidence_description": "Disclosure states aggregate online examination facility capacity of 500 nodes/1 Gbps; not 500 individual device records.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Do not expand into device records or assign a building/room."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:006",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Barrier-free provisions ? ramps, lifts and toilet sidebars",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, barrier-free environment",
+      "source_page": "Section 18.15; page not stated",
+      "evidence_description": "Disclosure describes ramps, lifts and toilet sidebars; building counts/current condition not given.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Aggregate provision only; not mapped building/equipment records."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:007",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Fire/safety certificate reference",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2026/03/Corrected-Mandatory-Disclosure_compressed.pdf",
+      "source_section": "Section 18.15, fire and safety certificate",
+      "source_page": "Section 18.15; page not stated",
+      "evidence_description": "Disclosure references a certificate attachment; contents, validity and building coverage were not established by research report.",
+      "review_status": "Needs Review",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": [
+        "Reference does not verify certificate or safety status."
+      ]
+    },
+    {
+      "candidate_ref": "facility_claim:008",
+      "record_type": "facility_claim",
+      "published_name_or_description": "Safe drinking water, washrooms and sanitary-waste facilities",
+      "source_url": "https://www.sirmvit.edu/wp-content/uploads/2023/11/SSR.pdf",
+      "source_section": "Criterion 4, infrastructure and learning resources",
+      "source_page": "PDF p. 51 onward",
+      "evidence_description": "SSR describes safe drinking water, washrooms and sanitary-waste disposal; no quantities, parents or operational status.",
+      "review_status": "Parent Relationship Unconfirmed",
+      "parent_relationship": null,
+      "uncertainty_or_conflict_notes": []
+    }
+  ],
+  "candidate_totals_by_record_type": {
+    "building_or_location_label": 10,
+    "classroom": 70,
+    "equipment_or_equipment_group": 30,
+    "facility": 12,
+    "facility_claim": 8,
+    "floor_location_observation": 1,
+    "floor_observation": 1,
+    "laboratory_or_named_space": 57,
+    "software_listing": 4,
+    "utility_observation": 4
+  },
+  "review_status_totals": {
+    "Needs Review": 6,
+    "Parent Relationship Unconfirmed": 179,
+    "Source Conflict": 8,
+    "Candidate for Import": 4
+  }
+}

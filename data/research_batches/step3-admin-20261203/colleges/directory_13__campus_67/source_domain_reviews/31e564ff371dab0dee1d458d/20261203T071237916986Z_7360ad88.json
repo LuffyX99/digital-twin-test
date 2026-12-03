@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 67,
+  "college_directory_id": 13,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://drait.edu.in/home/Electrical-and-Electronics-Engineering-Facilities"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "42c89671a30f710459873ba4c672de2ba26e4dc0b77726aca619172c6716ac37",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "drait.edu.in",
+  "source_id": "src_031883853587dd99a0ea7820",
+  "source_url": "https://drait.edu.in/home/Electrical-and-Electronics-Engineering-Facilities"
+}

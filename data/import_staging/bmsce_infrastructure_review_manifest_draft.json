@@ -1,0 +1,13 @@
+{
+  "format": "infrastructure_import_review_manifest_draft_v1",
+  "manifest_status": "pending_human_review",
+  "records": [],
+  "pending_manifest_requirements": [
+    "No proposed records are currently staged; no manifest entries are approved. Any future staged records require matching independent human review.",
+    "A human reviewer must set review_status to approved only after reviewing the exact source claim and its currentness.",
+    "The reviewer must provide their real identity, reviewer_independent: true, an actual timezone-qualified reviewed_at timestamp, verification_method (official_documentation or campus_verified), and a substantive review_note.",
+    "Do not copy candidate review labels into review_status. Candidate for Import is not approval.",
+    "Do not infer missing parent refs or IDs, create reviewer identities, claim independence, or fabricate review timestamps."
+  ],
+  "blocked_reason": "No infrastructure records are currently staged. The removed candidates remain unverified in the separate research files; any future staged records require independent human review and explicit approval."
+}

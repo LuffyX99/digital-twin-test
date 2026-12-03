@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 60,
+  "college_directory_id": 5,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://pes.edu/infrastructure/"
+  ],
+  "review_note": "Source is on the official institutional domain or government regulator domain. Use only source-stated campus facts; no inferred physical parent links.",
+  "review_sha256": "891ef5aa0e4e928a35f370b5bf9c852c7bf4b3ed50b732aa0f00a977b28eda9a",
+  "reviewed_at": "2026-12-03T08:12:40.649496Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "pes.edu",
+  "source_id": "src_992d92a14ef016704a894bd4",
+  "source_url": "https://pes.edu/infrastructure/"
+}

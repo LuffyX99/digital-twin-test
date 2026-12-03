@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 62,
+  "college_directory_id": 7,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://website.dsce.edu.in/"
+  ],
+  "review_note": "Official DSCE website identifies Dayananda Sagar College of Engineering and its Kumaraswamy Layout address.",
+  "review_sha256": "d074d1568aaeaeb64a22f0b29cc4c4877093f19f42954f046ede56d318a5ba97",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "website.dsce.edu.in",
+  "source_id": "src_8a62af5e9eb0cc5f2346bef7",
+  "source_url": "https://website.dsce.edu.in/"
+}

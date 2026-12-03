@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 64,
+  "college_directory_id": 10,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://mvjce.edu.in/campus-life/facilities/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "535de7d1b6e534b74e7a3ea7bd3aac899e400d149f33c339d83c2982c5930f17",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "mvjce.edu.in",
+  "source_id": "src_4b4fc60ef58b72ccc3ed22d1",
+  "source_url": "https://mvjce.edu.in/campus-life/facilities/"
+}

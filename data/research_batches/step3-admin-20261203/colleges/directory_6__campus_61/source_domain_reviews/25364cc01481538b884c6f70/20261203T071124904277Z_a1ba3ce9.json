@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 61,
+  "college_directory_id": 6,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bit-bangalore.edu.in/bit-library/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "2af1125be76ba8b3a8fc4d97fa43e8d75a38a066ffeff9ccb7d494121a062139",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bit-bangalore.edu.in",
+  "source_id": "src_414e99b8bc0ab3a5bab916c4",
+  "source_url": "https://bit-bangalore.edu.in/bit-library/"
+}

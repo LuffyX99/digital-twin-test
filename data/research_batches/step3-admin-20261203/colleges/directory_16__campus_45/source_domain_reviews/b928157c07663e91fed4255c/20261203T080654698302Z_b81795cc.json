@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 45,
+  "college_directory_id": 16,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.jainuniversity.ac.in/about/campus-services-and-facilities"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "68818205bfda3f66ce0b6e266f473a9d4ac902d21e50dfc61a03394810933828",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.jainuniversity.ac.in",
+  "source_id": "src_6ba459affc9c0b52462678dc",
+  "source_url": "https://www.jainuniversity.ac.in/about/campus-services-and-facilities"
+}

@@ -1,0 +1,355 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 9,
+  "college_directory_id": 8,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Nitte Meenakshi Institute of Technology",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f.html",
+      "campus_id": 9,
+      "canonical_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php",
+      "classification_evidence": "Official NMIT contact page identifies the institute and Yelahanka Bengaluru campus.",
+      "college_directory_id": 8,
+      "content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:07:34.201122Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official NMIT contact page identifies the institute and Yelahanka Bengaluru campus.",
+          "discovered_at": "2026-12-03T07:07:34.201122Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Nitte Meenakshi Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:56.767830Z",
+      "last_discovered_at": "2026-12-03T07:07:34.201122Z",
+      "last_final_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "bdf73a5a692dce7d51539a46c95fd442972ac9f01bcfcac12f28debcba74b6ae",
+      "metadata_version": "meta_bdf73a5a692dce7d51539a46",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official NMIT contact page identifies the institute and Yelahanka Bengaluru campus.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:57.697944Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:56.009093Z",
+          "attempts": 1,
+          "content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nitte.edu.in",
+      "source_id": "src_0779f65f3e2d34da09bb8188",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/cfd2adf3b73472593e751d56c515dcddb65aa4ad268513f02e0e0c77af4cef6e.html",
+      "campus_id": 9,
+      "canonical_url": "https://nitte.edu.in/nmit/amenities.php",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 8,
+      "content_sha256": "cfd2adf3b73472593e751d56c515dcddb65aa4ad268513f02e0e0c77af4cef6e",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:35.796320Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:35.796320Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Nitte Meenakshi Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:57.483592Z",
+      "last_discovered_at": "2026-12-03T07:12:35.796320Z",
+      "last_final_url": "https://nitte.edu.in/nmit/amenities.php",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:59.332993Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:57.066627Z",
+          "attempts": 1,
+          "content_sha256": "cfd2adf3b73472593e751d56c515dcddb65aa4ad268513f02e0e0c77af4cef6e",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://nitte.edu.in/nmit/amenities.php",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nitte.edu.in",
+      "source_id": "src_042619e5b71ce90d2b120a69",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://nitte.edu.in/nmit/amenities.php"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 9,
+      "canonical_url": "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 8,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:12:35.904994Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:35.904994Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "response_too_large",
+        "message": "Response Content-Length exceeds 12582912 bytes.",
+        "retryable": false
+      },
+      "institution_name": "Nitte Meenakshi Institute of Technology",
+      "last_checked_at": "2026-12-03T08:09:10.351147Z",
+      "last_discovered_at": "2026-12-03T07:12:35.904994Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:01.370229Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:57.769924Z",
+          "attempts": 1,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "response_too_large",
+            "message": "Response Content-Length exceeds 12582912 bytes.",
+            "retryable": false
+          },
+          "final_url": "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:09.234166Z",
+          "attempts": 1,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "response_too_large",
+            "message": "Response Content-Length exceeds 12582912 bytes.",
+            "retryable": false
+          },
+          "final_url": "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "failed",
+      "source_domain": "nitte.edu.in",
+      "source_id": "src_c05796dbe630feef4a062cdd",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/9603a716e0c14df35151cd60fdc0c4cdde090760dc56cc3b10498e08635467ac.pdf",
+      "campus_id": 9,
+      "canonical_url": "https://nitte.edu.in/nmit/img/pdf/naac/Self-Study-Report-2018-2019.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 8,
+      "content_sha256": "9603a716e0c14df35151cd60fdc0c4cdde090760dc56cc3b10498e08635467ac",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:12:36.009884Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:36.009884Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Nitte Meenakshi Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:59.136902Z",
+      "last_discovered_at": "2026-12-03T07:12:36.009884Z",
+      "last_final_url": "https://nitte.edu.in/nmit/img/pdf/naac/Self-Study-Report-2018-2019.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Thu, 07 Nov 2024 10:48:00 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:03.398954Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:58.148854Z",
+          "attempts": 1,
+          "content_sha256": "9603a716e0c14df35151cd60fdc0c4cdde090760dc56cc3b10498e08635467ac",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://nitte.edu.in/nmit/img/pdf/naac/Self-Study-Report-2018-2019.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nitte.edu.in",
+      "source_id": "src_5d433a8d843484415976b973",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://nitte.edu.in/nmit/img/pdf/naac/Self-Study-Report-2018-2019.pdf"
+    }
+  ]
+}

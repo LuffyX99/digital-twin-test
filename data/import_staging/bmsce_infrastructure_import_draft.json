@@ -1,0 +1,70 @@
+{
+  "format": "infrastructure_import_draft_v1",
+  "draft_status": "empty_no_records_staged",
+  "do_not_run_until_records_and_reviews_are_complete": true,
+  "campus_id": 6,
+  "campus_identity_scope": "The live campus record is Verified for institution identity only. This does not verify infrastructure.",
+  "reference_policy": "ref values are file-local handles copied from exact source names/location phrases. They are not MongoDB IDs, asset IDs, room numbers, or claims of independent identity. Human reviewer must confirm them before approval.",
+  "records": [],
+  "staging_summary": {
+    "draft_record_counts": {
+      "building": 0,
+      "floor": 0,
+      "room": 0,
+      "equipment": 0
+    },
+    "approved_for_import_counts": {
+      "building": 0,
+      "floor": 0,
+      "room": 0,
+      "equipment": 0
+    },
+    "all_11_draft_records_require_independent_human_review": false,
+    "candidate_observations_withheld": {
+      "building_name_observations": 17,
+      "floor_facts": 15,
+      "room_code_groups": 17,
+      "published_room_codes": 155,
+      "laboratory_observations": 75,
+      "equipment_and_utility_observations": 61,
+      "ambiguous_staff_or_location_codes": 10
+    },
+    "source_files": [
+      "data/candidates/bmsce_infrastructure_candidates.json",
+      "docs/bmsce_candidate_review.md",
+      "docs/bmsce_infrastructure_research.md"
+    ],
+    "withholding_reasons": [
+      "The original source files are research-only. This staging draft contains only source-derived building/floor observations; each remains Unverified and pending human review, so it is not accepted by the importer.",
+      "The draft refs are file-local source-name/location handles, not MongoDB IDs or asserted real-world asset identifiers; a human must confirm them before approval.",
+      "Room codes are grouped by department; no individual room records have complete building/floor relationships, room names, and room types.",
+      "Most laboratory and equipment observations do not identify a complete parent chain. Aggregate utility capacities are not individual assets.",
+      "Some block aliases and hostel identity, campus boundary, capacities, and floors remain unresolved. Workshop Block floor evidence conflicts with existing records.",
+      "A source mention and Candidate for Import label do not constitute individual infrastructure verification or human import approval."
+    ],
+    "explicit_non_mappings": [
+      "Do not map generic Academic Block to any Platinum Jubilee name.",
+      "Do not equate MCA Block with PG Block.",
+      "Do not map hostel records to campus 6 until the campus boundary and unit identity are confirmed.",
+      "Do not interpret ambiguous ECE staff/location codes as rooms.",
+      "Do not create individual equipment assets from aggregate/shared utility capacities."
+    ],
+    "withheld_candidate_observations": {
+      "additional_building_name_observations": 17,
+      "additional_floor_facts": 15,
+      "room_code_groups": 17,
+      "published_room_codes": 155,
+      "laboratory_observations": 75,
+      "equipment_and_utility_observations": 61,
+      "ambiguous_staff_or_location_codes": 10
+    },
+    "withheld_note": "These are observations/groups, not asserted unique importer record counts. The original candidate file retains each source URL, section/page and evidence description.",
+    "required_next_review": [
+      "Before any future staging, a human reviewer must confirm each selected candidate’s exact source claim, source currentness, category, campus membership, and record granularity.",
+      "Facilities or the relevant department must confirm floor conventions and every building/floor relationship before any future manifest entry is approved.",
+      "Resolve whether B.S. Narayan Platinum Jubilee Block, Platinum Jubilee Academic Block, Platinum Jubilee Block, and generic Academic Block are aliases or distinct entities; none is merged in this draft.",
+      "Resolve hostel campus boundary/name/capacity/floor conflicts and Workshop Block floor conflicts before staging any affected rows.",
+      "The separate manifest must be completed by a real independent reviewer. No verification or approval is asserted in this draft."
+    ]
+  }
+}

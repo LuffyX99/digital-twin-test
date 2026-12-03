@@ -1,0 +1,492 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 72,
+  "college_directory_id": 20,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "NMKRV College for Women",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/d3cf5b75c58822f659484cce4f045787e8d335613b918811f96be9cdffa06d73.html",
+      "campus_id": 72,
+      "canonical_url": "https://nmkrv.edu.in/about-us/",
+      "classification_evidence": "Official NMKRV page identifies NMKRV College and its Bengaluru context.",
+      "college_directory_id": 20,
+      "content_sha256": "d3cf5b75c58822f659484cce4f045787e8d335613b918811f96be9cdffa06d73",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:07:35.171400Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official NMKRV page identifies NMKRV College and its Bengaluru context.",
+          "discovered_at": "2026-12-03T07:07:35.171400Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "NMKRV College for Women",
+      "last_checked_at": "2026-12-03T07:22:48.333272Z",
+      "last_discovered_at": "2026-12-03T07:07:35.171400Z",
+      "last_final_url": "https://nmkrv.edu.in/about-us/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "793f193623e1f6b5f840b720700a9c1c030bbea128754447d1a4fc095ca85da6",
+      "metadata_version": "meta_793f193623e1f6b5f840b720",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official NMKRV page identifies NMKRV College and its Bengaluru context.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:06.254354Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:44.337720Z",
+          "attempts": 1,
+          "content_sha256": "d3cf5b75c58822f659484cce4f045787e8d335613b918811f96be9cdffa06d73",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://nmkrv.edu.in/about-us/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nmkrv.edu.in",
+      "source_id": "src_e3b83cb3bb7d06044cef2b36",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://nmkrv.edu.in/about-us/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/97b86eae6e2ac1d96a913f5d03bcde647438220695f47f93ce9f35cf872613ec.html",
+      "campus_id": 72,
+      "canonical_url": "https://nmkrv.edu.in/infrastructure/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 20,
+      "content_sha256": "97b86eae6e2ac1d96a913f5d03bcde647438220695f47f93ce9f35cf872613ec",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:38.850095Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:38.850095Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "NMKRV College for Women",
+      "last_checked_at": "2026-12-03T07:22:50.725264Z",
+      "last_discovered_at": "2026-12-03T07:12:38.850095Z",
+      "last_final_url": "https://nmkrv.edu.in/infrastructure/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:07.906964Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:48.887651Z",
+          "attempts": 1,
+          "content_sha256": "97b86eae6e2ac1d96a913f5d03bcde647438220695f47f93ce9f35cf872613ec",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://nmkrv.edu.in/infrastructure/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nmkrv.edu.in",
+      "source_id": "src_956278210ebb1ba064f95c0f",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://nmkrv.edu.in/infrastructure/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/494c43b64265a48e019b4103a3634624bfe703a565473bf39ee0c59294d79b5c.html",
+      "campus_id": 72,
+      "canonical_url": "https://nmkrv.edu.in/library/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 20,
+      "content_sha256": "494c43b64265a48e019b4103a3634624bfe703a565473bf39ee0c59294d79b5c",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:12:38.932065Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:38.932065Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "NMKRV College for Women",
+      "last_checked_at": "2026-12-03T07:22:53.300566Z",
+      "last_discovered_at": "2026-12-03T07:12:38.932065Z",
+      "last_final_url": "https://nmkrv.edu.in/library/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7cd4afe54f30dd85eb33729089386906688a03318877b414ab976ef91bb28618",
+      "metadata_version": "meta_7cd4afe54f30dd85eb337290",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:09.939718Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:51.265555Z",
+          "attempts": 1,
+          "content_sha256": "494c43b64265a48e019b4103a3634624bfe703a565473bf39ee0c59294d79b5c",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://nmkrv.edu.in/library/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nmkrv.edu.in",
+      "source_id": "src_ed55099086417f23a71ec50d",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://nmkrv.edu.in/library/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/abb8088c2c984191a4ebaa1af9300da4a3916ffa28a6f63e14b021d2aed1c9fe.pdf",
+      "campus_id": 72,
+      "canonical_url": "https://nmkrv.edu.in/wp-content/uploads/2023/08/Infrastructure-Facilities.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 20,
+      "content_sha256": "abb8088c2c984191a4ebaa1af9300da4a3916ffa28a6f63e14b021d2aed1c9fe",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:12:39.021865Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:39.021865Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "NMKRV College for Women",
+      "last_checked_at": "2026-12-03T07:22:55.107224Z",
+      "last_discovered_at": "2026-12-03T07:12:39.021865Z",
+      "last_final_url": "https://nmkrv.edu.in/wp-content/uploads/2023/08/Infrastructure-Facilities.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 09 Aug 2023 21:12:04 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:11.949358Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:53.921742Z",
+          "attempts": 1,
+          "content_sha256": "abb8088c2c984191a4ebaa1af9300da4a3916ffa28a6f63e14b021d2aed1c9fe",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://nmkrv.edu.in/wp-content/uploads/2023/08/Infrastructure-Facilities.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nmkrv.edu.in",
+      "source_id": "src_9424f429b4d3b6453446e4ae",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://nmkrv.edu.in/wp-content/uploads/2023/08/Infrastructure-Facilities.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/103c64fbd040f8e6c5174238bf5bd2c650c771cf0d0ba2b3ac95fe5988b9d246.pdf",
+      "campus_id": 72,
+      "canonical_url": "https://nmkrv.edu.in/wp-content/uploads/2023/09/KACOGN10412-NMKRV-COLLEGE-FOR-WOMEN.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 20,
+      "content_sha256": "103c64fbd040f8e6c5174238bf5bd2c650c771cf0d0ba2b3ac95fe5988b9d246",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:12:39.106069Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:39.106069Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "NMKRV College for Women",
+      "last_checked_at": "2026-12-03T07:22:58.300925Z",
+      "last_discovered_at": "2026-12-03T07:12:39.106069Z",
+      "last_final_url": "https://nmkrv.edu.in/wp-content/uploads/2023/09/KACOGN10412-NMKRV-COLLEGE-FOR-WOMEN.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Mon, 11 Sep 2023 20:22:28 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:14.001547Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:57.589959Z",
+          "attempts": 1,
+          "content_sha256": "103c64fbd040f8e6c5174238bf5bd2c650c771cf0d0ba2b3ac95fe5988b9d246",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://nmkrv.edu.in/wp-content/uploads/2023/09/KACOGN10412-NMKRV-COLLEGE-FOR-WOMEN.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nmkrv.edu.in",
+      "source_id": "src_13e3334597f3cc16539c8ced",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://nmkrv.edu.in/wp-content/uploads/2023/09/KACOGN10412-NMKRV-COLLEGE-FOR-WOMEN.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/bcd6e2f1d4cb1838fa08d376c4381aeee3fc335b62a61331f402534044a52e69.pdf",
+      "campus_id": 72,
+      "canonical_url": "https://nmkrv.edu.in/wp-content/uploads/2026/03/mandatory-disclosure-final-1-1-1.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 20,
+      "content_sha256": "bcd6e2f1d4cb1838fa08d376c4381aeee3fc335b62a61331f402534044a52e69",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T07:12:39.203949Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:12:39.203949Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "NMKRV College for Women",
+      "last_checked_at": "2026-12-03T07:23:37.490273Z",
+      "last_discovered_at": "2026-12-03T07:12:39.203949Z",
+      "last_final_url": "https://nmkrv.edu.in/wp-content/uploads/2026/03/mandatory-disclosure-final-1-1-1.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 11 Mar 2026 12:05:07 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "2c859584af3a4f84708093d894a2361b65ee08c6f77a79355942c88bc749fb93",
+      "metadata_version": "meta_2c859584af3a4f84708093d8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:17:16.012126Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:23:36.923064Z",
+          "attempts": 1,
+          "content_sha256": "bcd6e2f1d4cb1838fa08d376c4381aeee3fc335b62a61331f402534044a52e69",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://nmkrv.edu.in/wp-content/uploads/2026/03/mandatory-disclosure-final-1-1-1.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "nmkrv.edu.in",
+      "source_id": "src_c7aeb439325429f8f951cfaa",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://nmkrv.edu.in/wp-content/uploads/2026/03/mandatory-disclosure-final-1-1-1.pdf"
+    }
+  ]
+}

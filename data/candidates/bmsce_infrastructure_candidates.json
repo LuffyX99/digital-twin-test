@@ -1,0 +1,2649 @@
+{
+  "format": "bmsce_research_candidates_v1",
+  "purpose": "Research-only candidate evidence. This is not an infrastructure-import file.",
+  "institution": "B.M.S. College of Engineering (BMSCE), Bengaluru",
+  "research_report": "docs/bmsce_infrastructure_research.md",
+  "review_status_values": [
+    "Needs Review",
+    "Parent Relationship Unconfirmed",
+    "Source Conflict",
+    "Candidate for Import"
+  ],
+  "identifier_policy": "No MongoDB/application IDs, importer refs, floor IDs, room IDs, equipment IDs, asset tags, generated names, or inferred parent relationships are assigned. Array position is not an identifier.",
+  "candidate_scope_note": "Room codes are grouped by the department rows in the cited official schedule. Laboratory entries are a 75-entry source-supported subset transcribed from the report?s cited schedule; this file is not a complete copy of the schedule?s 150 laboratory rows.",
+  "source_level_conflicts": [
+    {
+      "topic": "Institution-wide laboratory count",
+      "review_status": "Source Conflict",
+      "evidence": [
+        {
+          "source_url": "https://bmsce.ac.in/assets/files/NACC/NACC_Cycle_3/Self%20Study%20Report-NAAC%20Cycle-III.pdf",
+          "source_section": "Executive Summary, institutional profile",
+          "source_page": "PDF page 7",
+          "description": "Reports 138 laboratories and 116 classrooms."
+        },
+        {
+          "source_url": "https://bmsce.ac.in/assets/files/NACC/NACC_Cycle_3/Self%20Study%20Report-NAAC%20Cycle-III.pdf",
+          "source_section": "Criterion 4.1.1, physical facilities",
+          "source_page": "PDF page 66",
+          "description": "Reports 137 laboratories and 116 classrooms. The difference from the Executive Summary is unresolved; the counts are not reconciled here."
+        },
+        {
+          "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+          "source_section": "Department laboratory and facility schedule",
+          "source_page": "PDF pages 9-18",
+          "description": "The published schedule contains 150 laboratory rows. This row count is retained separately and is not assumed to be directly comparable to the institution-wide totals."
+        }
+      ],
+      "review_note": "Confirm reporting period and counting convention with BMSCE before using any of these as a reconciled total."
+    }
+  ],
+  "buildings": [
+    {
+      "source_name": "B.S. Narayan Platinum Jubilee Block",
+      "review_status": "Needs Review",
+      "review_note": "Official name is documented. Sources also use Platinum Jubilee Academic Block and Platinum Jubilee Block; do not assume these names or MongoDB's generic Academic Block are aliases without review.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/aqar/aqar_2019-20.pdf",
+        "source_section": "Annual Quality Assurance Report, infrastructure augmentation / inauguration of BS Narayan Platinum Jubilee Block",
+        "source_page": "PDF page 5 (also repeated on PDF page 53)",
+        "description": "States the block was inaugurated on 14 October 2019 and houses departments, classrooms, a Language Laboratory, a floor for the central library, two seminar halls, meeting rooms and two parking basements."
+      }
+    },
+    {
+      "source_name": "Platinum Jubilee Academic Block",
+      "review_status": "Needs Review",
+      "review_note": "Source-specific name observation. Relationship to the similarly named B.S. Narayan Platinum Jubilee Block and generic MongoDB Academic Block is unconfirmed.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Library-Contact",
+        "source_section": "Library contact address",
+        "source_page": "Web page section; no page number",
+        "description": "Places B.S. Narayan Memorial Knowledge Resource Centre at Platinum Jubilee Academic Block, 1st Floor."
+      }
+    },
+    {
+      "source_name": "Platinum Jubilee Block",
+      "review_status": "Needs Review",
+      "review_note": "Source-specific name observation. Do not merge with other block-name candidates until BMSCE confirms aliases.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-Contact-Us",
+        "source_section": "Department address",
+        "source_page": "Web page section; no page number",
+        "description": "Identifies the ECE department address as 3rd Floor, Platinum Jubilee Block."
+      }
+    },
+    {
+      "source_name": "PG Block",
+      "review_status": "Candidate for Import",
+      "review_note": "The block name and usage are repeatedly documented. This status means source-backed candidate for human review only; it is not authorization to import or verification of any existing record.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets and RO system locations",
+        "source_page": "PDF page 83",
+        "description": "Names PG Block and states a centralized 250 LPH RO system serves Ground Floor through 7th Floor; a figure caption also locates an RO system on the 7th floor."
+      }
+    },
+    {
+      "source_name": "New Building Block",
+      "review_status": "Candidate for Import",
+      "review_note": "Official source names the block; its identity relative to other academic blocks and its total floor count remain unconfirmed.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-Contact-Us",
+        "source_section": "CSE department address",
+        "source_page": "Web page section; no page number",
+        "description": "Places the CSE department at IV Floor, New Building Block."
+      }
+    },
+    {
+      "source_name": "New Academic Block",
+      "review_status": "Candidate for Import",
+      "review_note": "Official source names the block; no alias or relationship to another block is inferred.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Mathematics-Department-Contact-Us",
+        "source_section": "Mathematics department address",
+        "source_page": "Web page section; no page number",
+        "description": "Places the Mathematics Department at II Floor, New Academic Block."
+      }
+    },
+    {
+      "source_name": "Workshop Block",
+      "review_status": "Source Conflict",
+      "review_note": "Building name is source-backed, but documented Ground, 2nd and 4th floor locations conflict with/incompletely match the current admin-registered Ground and First Floor records. Do not infer the complete floor count.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets and RO system locations; associated figure captions",
+        "source_page": "PDF page 83",
+        "description": "Names Workshop Block and places RO outlets at Ground Floor, 2nd Floor and 4th Floor (Architecture)."
+      }
+    },
+    {
+      "source_name": "Main Hostel Unit-I (Main Hostel)",
+      "review_status": "Source Conflict",
+      "review_note": "Unit name and floor configuration are documented, but the hostel pages conflict about campus/off-campus location. MongoDB also lists Third Floor while the cited description says basement, Ground and two upper floors.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "HOSTEL UNIT-I: MAIN HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Describes the male Main Hostel as built in 1977, with 39,000 sq ft, a small basement, Ground plus two floors, and 150 single rooms."
+      },
+      "additional_evidence": [
+        {
+          "source_url": "https://bmsce.ac.in/home/List-of-Hostels",
+          "source_section": "Girls/Boys Hostel Details for First Year 2026-27 and Hostel Unit table",
+          "source_page": "Web page sections; no page number",
+          "description": "The page notes first-year hostels are outside campus and lists hostel units. For Main Hostel Phase I it reports 36 rooms / 72 seats, conflicting with the 76 occupants stated in About BMSET Hostels."
+        }
+      ]
+    },
+    {
+      "source_name": "Girls Hostel Block Unit-II",
+      "review_status": "Source Conflict",
+      "review_note": "About BMSET Hostels calls this Girls Hostel Block Unit-II, while List of Hostels calls Unit-II International Hostel Unit-II; equivalence is unconfirmed. Both cite 125 rooms, but the latter reports 250 seats. Location remains unresolved, and MongoDB's floor set omits the cited basement and fifth floor.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "GIRLS HOSTEL BLOCK UNIT-II",
+        "source_page": "Web page section; no page number",
+        "description": "Describes Ground plus five floors, a basement, and 125 furnished rooms."
+      },
+      "additional_evidence": [
+        {
+          "source_url": "https://bmsce.ac.in/home/List-of-Hostels",
+          "source_section": "Girls/Boys Hostel Details for First Year 2026-27 and Hostel Unit table",
+          "source_page": "Web page sections; no page number",
+          "description": "The page's first-year hostel note says the listed hostels are outside campus. Its hostel table names Unit-II International Hostel Unit-II and reports 125 twin rooms / 250 seats; About BMSET Hostels instead labels Unit-II Girls Hostel Block Unit-II. The sources do not establish that these labels refer to the same unit."
+        }
+      ]
+    },
+    {
+      "source_name": "Hostel Unit-III: Boys Hostel",
+      "review_status": "Source Conflict",
+      "review_note": "Unit identity and floors are documented, but hostel location conflicts remain and MongoDB's floor set omits the cited basement and fifth upper floor.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-III: BOYS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Describes basement, Ground and five upper floors; three wings and 24 rooms per upper floor; capacity stated as 288 boys."
+      },
+      "additional_evidence": [
+        {
+          "source_url": "https://bmsce.ac.in/home/List-of-Hostels",
+          "source_section": "Girls/Boys Hostel Details for First Year 2026-27 and Hostel Unit table",
+          "source_page": "Web page sections; no page number",
+          "description": "The page notes first-year hostels are outside campus and lists hostel units. For Main Hostel Phase I it reports 36 rooms / 72 seats, conflicting with the 76 occupants stated in About BMSET Hostels."
+        }
+      ]
+    },
+    {
+      "source_name": "Hostel Unit-IV: Girls Hostel",
+      "review_status": "Source Conflict",
+      "review_note": "About BMSET Hostels reports capacity for 117 students; List of Hostels reports 41 triple rooms / 123 seats. This capacity conflict and the location question remain unresolved. MongoDB includes an unsupported Fourth Floor and lacks the cited basement.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-IV: GIRLS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Describes basement, Ground and three upper floors and accommodation for 117 students."
+      },
+      "additional_evidence": [
+        {
+          "source_url": "https://bmsce.ac.in/home/List-of-Hostels",
+          "source_section": "Girls/Boys Hostel Details for First Year 2026-27 and Hostel Unit table",
+          "source_page": "Web page sections; no page number",
+          "description": "The page's first-year hostel note says the listed hostels are outside campus. Its hostel table reports Unit-IV as 41 triple rooms / 123 seats, differing from About BMSET Hostels' 117-student capacity."
+        }
+      ]
+    },
+    {
+      "source_name": "Main Hostel (Phase-I) (Girls Hostel)",
+      "review_status": "Source Conflict",
+      "review_note": "S3 states 76 occupants while the current hostel list states 36 rooms/72 seats. Location is also unresolved across official hostel pages.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel (Phase-1) (GIRLS HOSTEL)",
+        "source_page": "Web page section; no page number",
+        "description": "Describes basement, Ground and three upper floors; 76 girls; 10 rooms per floor; solar water heating and other facilities."
+      },
+      "additional_evidence": [
+        {
+          "source_url": "https://bmsce.ac.in/home/List-of-Hostels",
+          "source_section": "Girls/Boys Hostel Details for First Year 2026-27 and Hostel Unit table",
+          "source_page": "Web page sections; no page number",
+          "description": "The page notes first-year hostels are outside campus and lists hostel units. For Main Hostel Phase I it reports 36 rooms / 72 seats, conflicting with the 76 occupants stated in About BMSET Hostels."
+        }
+      ]
+    },
+    {
+      "source_name": "Main Hostel Dining Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "The dining block and relationship to the hostel complex are stated, but its campus-boundary mapping and floor plan are not established by the reviewed materials.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel Dining Block",
+        "source_page": "Web page section; no page number",
+        "description": "Names the block, separate boys' and girls' dining halls, centralized kitchens, basement stores, and first-floor committee/office/chambers."
+      }
+    },
+    {
+      "source_name": "Multi-Purpose Hall",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Source says this hall is part of the hostel complex, but no floor or exact parent building is given and hostel campus location is disputed.",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Multi-Purpose Hall",
+        "source_page": "Web page section; no page number",
+        "description": "Describes a 100 ft x 43 ft hall, approximate 200-person capacity, stage, green room, furniture and audio systems."
+      }
+    },
+    {
+      "source_name": "Science Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Named as an RO service location, but no building plan, address or link to an existing MongoDB building is provided.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 5",
+        "source_page": "PDF page 83",
+        "description": "Lists one 25 LPH RO outlet at Science Block, 1st Floor."
+      }
+    },
+    {
+      "source_name": "Sports Complex",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Named as an RO service location; no map or link to the simulated MongoDB Sports Ground record is supported.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, items 3 and 8",
+        "source_page": "PDF page 83",
+        "description": "Lists RO outlets at Sports Complex Ground Floor."
+      }
+    },
+    {
+      "source_name": "Old Library Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Named in a utility inventory; no link to the central library or the current MongoDB Central Library demo building is established.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 9",
+        "source_page": "PDF page 83",
+        "description": "Lists one 40 LPH RO outlet at Old Library Block."
+      }
+    },
+    {
+      "source_name": "Lab Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Named in a shared centralized RO system location; no map or parent hierarchy is given.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 11",
+        "source_page": "PDF page 83",
+        "description": "Names Lab Block as one of the locations served by one 250 LPH centralized RO system shared with Telecom Block and Class Room Block."
+      }
+    },
+    {
+      "source_name": "Telecom Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Named in a shared centralized RO system location; no map or parent hierarchy is given.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 11 and figure caption",
+        "source_page": "PDF page 83",
+        "description": "Names Telecom Block as a location served by a 250 LPH centralized RO system; figure caption also labels a Telecom Block centralized RO system."
+      }
+    },
+    {
+      "source_name": "Class Room Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "review_note": "Named in a shared centralized RO system location; no map or parent hierarchy is given.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 11",
+        "source_page": "PDF page 83",
+        "description": "Names Class Room Block as one of the locations served by one 250 LPH centralized RO system shared with Lab Block and Telecom Block."
+      }
+    }
+  ],
+  "floor_facts": [
+    {
+      "block_name_as_stated": "Platinum Jubilee Block",
+      "floor_or_extent_as_stated": "Ground Floor",
+      "use_or_fact": "Admissions office location",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/",
+        "source_section": "Admissions address",
+        "source_page": "Home page section",
+        "description": "Admissions address places the office at Ground Floor, Platinum Jubilee Block."
+      }
+    },
+    {
+      "block_name_as_stated": "Platinum Jubilee Academic Block",
+      "floor_or_extent_as_stated": "1st Floor",
+      "use_or_fact": "B.S. Narayan Memorial Knowledge Resource Centre",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Library-Contact",
+        "source_section": "Library contact address",
+        "source_page": "Web page section",
+        "description": "Gives the Knowledge Resource Centre address as Platinum Jubilee Academic Block, 1st Floor."
+      }
+    },
+    {
+      "block_name_as_stated": "Platinum Jubilee Block",
+      "floor_or_extent_as_stated": "3rd Floor",
+      "use_or_fact": "ECE department address",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-Contact-Us",
+        "source_section": "Department address",
+        "source_page": "Web page section",
+        "description": "Places ECE at 3rd Floor, Platinum Jubilee Block."
+      }
+    },
+    {
+      "block_name_as_stated": "B.S. Narayan Platinum Jubilee Block",
+      "floor_or_extent_as_stated": "two basements",
+      "use_or_fact": "Parking",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/aqar/aqar_2019-20.pdf",
+        "source_section": "Block description after inauguration",
+        "source_page": "AQAR report text; page not stated in research report",
+        "description": "Says the block has two basements for two-wheeler and four-wheeler parking; does not label individual basement levels."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "Ground Floor through 7th Floor",
+      "use_or_fact": "Extent served by a centralized 250 LPH RO system",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 10",
+        "source_page": "PDF page 83",
+        "description": "Official table states one centralized system for PG Block (Ground Floor to 7th Floor). This is a source-stated extent, not an independently verified complete floor plan."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "2nd Floor",
+      "use_or_fact": "Electronics and Instrumentation Engineering department address",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-Contact-Us",
+        "source_section": "Department address",
+        "source_page": "Web page section",
+        "description": "Places the department at PG Block, 2nd Floor."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "4th Floor",
+      "use_or_fact": "Medical Electronics department address",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Medical-Electronics-Engineering-Contact-Us",
+        "source_section": "Department address",
+        "source_page": "Web page section",
+        "description": "Places Medical Electronics department at 4th Floor, PG Block."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "4th Floor",
+      "use_or_fact": "Counselling Center",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Counselling-Center",
+        "source_section": "Counselling Center location description",
+        "source_page": "Web page section",
+        "description": "States that the center is in PG Block 4th floor."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "IV Floor",
+      "use_or_fact": "e-Governance Office",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/e-Governance-Contact-Us",
+        "source_section": "Office address",
+        "source_page": "Web page section",
+        "description": "Places e-Governance Office at PG Block, IV Floor."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "5th Floor",
+      "use_or_fact": "CIIE address",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/CIIIE-Contact",
+        "source_section": "Contact Information",
+        "source_page": "Web page section",
+        "description": "Places CIIE in PG Block, 5th Floor."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "6th Floor",
+      "use_or_fact": "Functional Nanomaterials Lab",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "List of Laboratories, Chemistry row 145",
+        "source_page": "PDF page 17",
+        "description": "Lists PG Block Sixth Floor - Functional Nanomaterials Lab, area 24 sq m."
+      }
+    },
+    {
+      "block_name_as_stated": "PG Block",
+      "floor_or_extent_as_stated": "4th Floor",
+      "use_or_fact": "CCP Lab / document verification center",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/img/Slider/Admission_document_and_process_flow.pdf",
+        "source_section": "General instructions and venue table",
+        "source_page": "PDF page 2",
+        "description": "Names CCP Lab / verification center at 4th Floor, PG Block."
+      }
+    },
+    {
+      "block_name_as_stated": "New Building Block",
+      "floor_or_extent_as_stated": "IV Floor",
+      "use_or_fact": "CSE department address",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-Contact-Us",
+        "source_section": "CSE department address",
+        "source_page": "Web page section",
+        "description": "Places CSE at IV Floor, New Building Block."
+      }
+    },
+    {
+      "block_name_as_stated": "New Academic Block",
+      "floor_or_extent_as_stated": "II Floor",
+      "use_or_fact": "Mathematics department address",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Mathematics-Department-Contact-Us",
+        "source_section": "Mathematics department address",
+        "source_page": "Web page section",
+        "description": "Places Mathematics at II Floor, New Academic Block."
+      }
+    },
+    {
+      "block_name_as_stated": "Workshop Block",
+      "floor_or_extent_as_stated": "Ground Floor",
+      "use_or_fact": "Three 25 LPH RO outlets",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 4",
+        "source_page": "PDF page 83",
+        "description": "Lists three 25 LPH outlets at Workshop Block GF. MongoDB's admin-registered floor rows include Ground and First only."
+      }
+    },
+    {
+      "block_name_as_stated": "Workshop Block",
+      "floor_or_extent_as_stated": "2nd Floor",
+      "use_or_fact": "RO outlet identified in figure caption",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Figure caption accompanying drinking-water outlet table",
+        "source_page": "PDF page 83",
+        "description": "Caption identifies Workshop Block 2nd Floor; MongoDB has no corresponding floor entry under its Workshop Block record."
+      }
+    },
+    {
+      "block_name_as_stated": "Workshop Block",
+      "floor_or_extent_as_stated": "4th Floor (Architecture)",
+      "use_or_fact": "One 40 LPH RO outlet",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 6",
+        "source_page": "PDF page 83",
+        "description": "Lists one 40 LPH outlet at Workshop Block, 4th Floor (Architecture); MongoDB has no corresponding floor entry under its Workshop Block record."
+      }
+    },
+    {
+      "block_name_as_stated": "Main Hostel Unit-I (Main Hostel)",
+      "floor_or_extent_as_stated": "small basement; Ground plus two floors",
+      "use_or_fact": "Published floor configuration",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "HOSTEL UNIT-I: MAIN HOSTEL",
+        "source_page": "Web page section",
+        "description": "States a small basement and Ground plus two floors; existing DB instead has Ground through Third and lacks a basement entry."
+      }
+    },
+    {
+      "block_name_as_stated": "Girls Hostel Block Unit-II",
+      "floor_or_extent_as_stated": "basement; Ground plus five floors",
+      "use_or_fact": "Published floor configuration",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "GIRLS HOSTEL BLOCK UNIT-II",
+        "source_page": "Web page section",
+        "description": "States Ground plus five floors and a basement; DB has Ground through Fourth only."
+      }
+    },
+    {
+      "block_name_as_stated": "Hostel Unit-III: Boys Hostel",
+      "floor_or_extent_as_stated": "basement; Ground plus five upper floors",
+      "use_or_fact": "Published floor configuration",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-III: BOYS HOSTEL",
+        "source_page": "Web page section",
+        "description": "States basement, Ground and five upper floors; DB has Ground through Fourth only."
+      }
+    },
+    {
+      "block_name_as_stated": "Hostel Unit-IV: Girls Hostel",
+      "floor_or_extent_as_stated": "basement; Ground plus three upper floors",
+      "use_or_fact": "Published floor configuration",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-IV: GIRLS HOSTEL",
+        "source_page": "Web page section",
+        "description": "States basement, Ground and three upper floors; DB has Ground through Fourth and no basement entry."
+      }
+    },
+    {
+      "block_name_as_stated": "Main Hostel (Phase-I) (Girls Hostel)",
+      "floor_or_extent_as_stated": "basement; Ground plus three upper floors",
+      "use_or_fact": "Published floor configuration",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel (Phase-1) (GIRLS HOSTEL)",
+        "source_page": "Web page section",
+        "description": "States basement, Ground and three upper floors. The hostel list conflicts on reported capacity; no MongoDB exact parent mapping is asserted."
+      }
+    },
+    {
+      "block_name_as_stated": "Main Hostel Dining Block",
+      "floor_or_extent_as_stated": "Basement and First Floor",
+      "use_or_fact": "Basement stores; first-floor board/office/chambers",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel Dining Block",
+        "source_page": "Web page section",
+        "description": "Places stores in basement and listed administrative rooms on first floor; does not specify total floors."
+      }
+    }
+  ],
+  "room_code_groups": [
+    {
+      "department": "Master of Computer Applications (MCA)",
+      "codes": [
+        "CA1",
+        "CA2",
+        "CA3"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 9",
+        "description": "Official schedule rows 1-3 list these MCA classroom room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Electronics & Communication Engineering",
+      "codes": [
+        "C301",
+        "C302",
+        "C303",
+        "C304",
+        "C305",
+        "C306",
+        "C307",
+        "T-301 (PG CR)",
+        "T-302 (PG CR)",
+        "T-303 (PG CR)"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 9",
+        "description": "Official schedule rows 4-13 list these classroom codes; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Computer Science & Engineering",
+      "codes": [
+        "CSE-UG-CR 401",
+        "CSE-UG-CR 402",
+        "CSE-UG-CR 403",
+        "CSE-UG-CR 404",
+        "CSE-UG-CR 405",
+        "CSE-UG-CR 406",
+        "CSE-UG-CR 407",
+        "CSE-UG-CR 408",
+        "CSE-PG-CR 2",
+        "CSE-PG-CR 1"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 9",
+        "description": "Official schedule rows 14-23 list these CSE room numbers; this table does not link them to the New Building Block address."
+      }
+    },
+    {
+      "department": "Electronics & Instrumentation Technology",
+      "codes": [
+        "EIE-CR1",
+        "EIE-CR2",
+        "EIE-CR3"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 9",
+        "description": "Official schedule rows 24-26 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Chemical Engineering",
+      "codes": [
+        "CR 3001",
+        "CR 3002",
+        "CR 3004"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 9",
+        "description": "Official schedule rows 27-29 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Information Science & Engineering",
+      "codes": [
+        "UG-CR 501",
+        "UG-CR 502",
+        "UG-CR 503",
+        "UG-CR 504",
+        "UG-CR 505",
+        "UG-CR 506",
+        "UG-CR 507",
+        "UG-CR 508",
+        "PG-CR1",
+        "PG-CR2"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF pages 9-10",
+        "description": "Official schedule rows 30-39 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Electrical & Electronics Engineering",
+      "codes": [
+        "EEECR-6008",
+        "EEECR-6006",
+        "EEECR-5005",
+        "EEEPGCR-02",
+        "EEEPGCR-01"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 10",
+        "description": "Official schedule rows 40-44 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Telecommunication Engineering",
+      "codes": [
+        "CR-604",
+        "CR-605",
+        "CR-606",
+        "CR-607"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 10",
+        "description": "Official schedule rows 45-48 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Master of Business Administration (MBA)",
+      "codes": [
+        "CR-1",
+        "CR-2",
+        "CR-3",
+        "CR-4",
+        "CR-5"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 10",
+        "description": "Official schedule rows 49-53 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Civil Engineering",
+      "codes": [
+        "CV7002",
+        "CV7003",
+        "CV7010",
+        "CV7011",
+        "CV7103",
+        "CV6002",
+        "CV6003",
+        "CV7101",
+        "CV7102"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 10",
+        "description": "Official schedule rows 54-62 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Industrial Engineering & Management",
+      "codes": [
+        "CR1",
+        "CR2",
+        "LH"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 10",
+        "description": "Official schedule rows 63-65 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Medical Electronics",
+      "codes": [
+        "ML601",
+        "ML602",
+        "ML603",
+        "C-6004"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 10",
+        "description": "Official schedule rows 66-69 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Mechanical Engineering",
+      "codes": [
+        "CR3",
+        "CR4",
+        "CR5",
+        "CR6",
+        "ML1",
+        "ML2",
+        "ME-6001",
+        "ME-6002",
+        "DH-1"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 11",
+        "description": "Official schedule rows 70-78 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Aerospace Engineering (source spelling: Aesospace)",
+      "codes": [
+        "AERC1",
+        "AERC2",
+        "AERC3",
+        "AERCR7"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 11",
+        "description": "Official schedule rows 79-82 list these room numbers; department heading is transcribed as printed, including its spelling. No building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Bio-Technology",
+      "codes": [
+        "BTCR001",
+        "BTCR002",
+        "BTCR003",
+        "BTCR004"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 11",
+        "description": "Official schedule rows 83-86 list these room numbers; no building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Basic Science",
+      "codes": [
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "210",
+        "211",
+        "212",
+        "213",
+        "214",
+        "215",
+        "216",
+        "217",
+        "218",
+        "219",
+        "220",
+        "CR-101",
+        "CR-102",
+        "CR-103",
+        "CR-104",
+        "CR-105",
+        "CR-106",
+        "C-001",
+        "C-002",
+        "C-003",
+        "C-004",
+        "C-101",
+        "C-102",
+        "C-103",
+        "C-104",
+        "C-105",
+        "C-106",
+        "C-107",
+        "C-201",
+        "C-202",
+        "C-203",
+        "C-204",
+        "C-205",
+        "C-206",
+        "C-207",
+        "C-301",
+        "C-302",
+        "C-303",
+        "C-304",
+        "C-305",
+        "C-306",
+        "C-307",
+        "C-401",
+        "C-402",
+        "C-403",
+        "C-404",
+        "C-405",
+        "C-406",
+        "C-407",
+        "C-501",
+        "C-502",
+        "C-503",
+        "C-504",
+        "C-505",
+        "C-506",
+        "C-507"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF pages 11-13",
+        "description": "Official schedule rows 87-106 and 111-155 list these room numbers. No building/floor parent is supplied."
+      }
+    },
+    {
+      "department": "Artificial Intelligence & ML",
+      "codes": [
+        "MEL CR-1",
+        "MEL CR-2",
+        "MEL CR-3",
+        "MEL Tutorial Room"
+      ],
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Class Rooms",
+        "source_page": "PDF page 11",
+        "description": "Official schedule rows 107-110 list these room labels; no building/floor parent is supplied."
+      }
+    }
+  ],
+  "laboratories": [
+    {
+      "name": "Material Testing Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 153,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Material Testing Laboratory, listed area 153 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Survey Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 82.4,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Survey Laboratory, listed area 82.4 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Geology Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 92.7,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Geology Laboratory, listed area 92.7 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Fluid Mechanics Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 330.8,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Fluid Mechanics Laboratory, listed area 330.8 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CAD Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 86,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? CAD Laboratory, listed area 86 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Computational Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 28.5,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Computational Laboratory, listed area 28.5 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Concrete Materials Testing Laboratory (PG)",
+      "department": "Civil Engineering",
+      "area_sqm": 225.0,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Concrete Materials Testing Laboratory (PG), listed area 225.0 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Environmental Lab, PG-Advanced Environment lab, PG-Micro",
+      "department": "Civil Engineering",
+      "area_sqm": 171.5,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Environmental Lab, PG-Advanced Environment lab, PG-Micro, listed area 171.5 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Geo Technical Engineering Lab",
+      "department": "Civil Engineering",
+      "area_sqm": 394.3,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Geo Technical Engineering Lab, listed area 394.3 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Highway Engineering Lab, PG Advanced Pavement Lab, PG:",
+      "department": "Civil Engineering",
+      "area_sqm": 146.3,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Highway Engineering Lab, PG Advanced Pavement Lab, PG:, listed area 146.3 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "GIS Laboratory",
+      "department": "Civil Engineering",
+      "area_sqm": 55.1,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? GIS Laboratory, listed area 55.1 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Structural Loading Frame",
+      "department": "Civil Engineering",
+      "area_sqm": 120,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Structural Loading Frame, listed area 120 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Structural Dynamics Lab",
+      "department": "Civil Engineering",
+      "area_sqm": 153,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Structural Dynamics Lab, listed area 153 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Water Research Lab",
+      "department": "Civil Engineering",
+      "area_sqm": 25,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Civil Engineering ? Water Research Lab, listed area 25 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "F & F Lab - Sand Testing",
+      "department": "Mechanical Engineering",
+      "area_sqm": 90,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? F & F Lab - Sand Testing, listed area 90 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "F & F Lab - Moulding",
+      "department": "Mechanical Engineering",
+      "area_sqm": 60,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? F & F Lab - Moulding, listed area 60 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "F & F Lab - Smithy",
+      "department": "Mechanical Engineering",
+      "area_sqm": 60,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? F & F Lab - Smithy, listed area 60 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "IC Engine Lab [Energy Conversion Lab]",
+      "department": "Mechanical Engineering",
+      "area_sqm": 210,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? IC Engine Lab [Energy Conversion Lab], listed area 210 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CADCAM Lab (PG)",
+      "department": "Mechanical Engineering",
+      "area_sqm": 20,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? CADCAM Lab (PG), listed area 20 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Design Lab (UG/PG)",
+      "department": "Mechanical Engineering",
+      "area_sqm": 210,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 14",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Design Lab (UG/PG), listed area 210 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Heat & Mass Transfer Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 150,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Heat & Mass Transfer Lab, listed area 150 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Fluid Machinery Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 28,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Fluid Machinery Lab, listed area 28 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Machine Shop",
+      "department": "Mechanical Engineering",
+      "area_sqm": 780,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Machine Shop, listed area 780 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Metrology and Measurements Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 60,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Metrology and Measurements Lab, listed area 60 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "EME Lab (Basic Workshop), P.T Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 21,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? EME Lab (Basic Workshop), P.T Lab, listed area 21 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Material Testing Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 21,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Material Testing Lab, listed area 21 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Thermoacoustic Lab (R&D)",
+      "department": "Mechanical Engineering",
+      "area_sqm": 30,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Thermoacoustic Lab (R&D), listed area 30 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "MMC Lab (R&D)",
+      "department": "Mechanical Engineering",
+      "area_sqm": 20,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? MMC Lab (R&D), listed area 20 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CAD/CAM Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 21,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? CAD/CAM Lab, listed area 21 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "EVI-1 & 2 Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 21,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? EVI-1 & 2 Lab, listed area 21 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "EVI-3 Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 100,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? EVI-3 Lab, listed area 100 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Centre of Excellence",
+      "department": "Mechanical Engineering",
+      "area_sqm": 120,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Centre of Excellence, listed area 120 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "SEM and X-RD Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 23,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? SEM and X-RD Lab, listed area 23 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "C N C Lab",
+      "department": "Mechanical Engineering",
+      "area_sqm": 60,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? C N C Lab, listed area 60 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Centre for Flexible Material Research (Volvo)",
+      "department": "Mechanical Engineering",
+      "area_sqm": 120,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? Centre for Flexible Material Research (Volvo), listed area 120 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "3D Experimental Lab (Dassault Systems)",
+      "department": "Mechanical Engineering",
+      "area_sqm": 60,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Mechanical Engineering ? 3D Experimental Lab (Dassault Systems), listed area 60 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Analog Electronics Lab / Power Electronics Lab / PG",
+      "department": "Electrical Engineering",
+      "area_sqm": 14,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Analog Electronics Lab / Power Electronics Lab / PG, listed area 14 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Controls & Measurement Laboratory / Linear Integrated Circuits",
+      "department": "Electrical Engineering",
+      "area_sqm": 14,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Controls & Measurement Laboratory / Linear Integrated Circuits, listed area 14 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Machines Lab I & II / Logic Design Lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 39,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Machines Lab I & II / Logic Design Lab, listed area 39 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Relay & High voltage Lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 25,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Relay & High voltage Lab, listed area 25 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Micro-Controller Lab / Power Systems Simulation lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 84,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Micro-Controller Lab / Power Systems Simulation lab, listed area 84 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Research Lab / R&D",
+      "department": "Electrical Engineering",
+      "area_sqm": 56,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Research Lab / R&D, listed area 56 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Renewable Energy Lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 50,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Renewable Energy Lab, listed area 50 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Dielectric Lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 13,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Dielectric Lab, listed area 13 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Basic Electrical Engineering Lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 111,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Basic Electrical Engineering Lab, listed area 111 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Power Semiconductor Devices Lab",
+      "department": "Electrical Engineering",
+      "area_sqm": 55,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electrical Engineering ? Power Semiconductor Devices Lab, listed area 55 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Integrated Electronics Lab (L-305)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 110,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? Integrated Electronics Lab (L-305), listed area 110 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Digital Communication Lab (L-306)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 11,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? Digital Communication Lab (L-306), listed area 11 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "DSP LAB / ARM LAB / HDL Lab (L-304)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 92,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? DSP LAB / ARM LAB / HDL Lab (L-304), listed area 92 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Communication Lab (L-306)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 110,
+      "review_status": "Source Conflict",
+      "evidence_note": "The same official schedule also lists Digital Communication Lab (L-306) at 11 sq m; retain both source rows for human reconciliation.",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Number of Computer Centers with capacity of each",
+        "source_page": "PDF page 18",
+        "description": "Official computer-center table row 1: Electronics & Communication Engineering ? Communication Lab (L-306), listed area 110 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate. The same PDF separately lists Digital Communication Lab (L-306) at 11 sq m on PDF page 15; the two published entries are retained for reconciliation."
+      }
+    },
+    {
+      "name": "PG LAB (M.Tech in ELECTRONICS) (L-309)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 45,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? PG LAB (M.Tech in ELECTRONICS) (L-309), listed area 45 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "ADC LAB (M.Tech in DC) (L-302)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 54,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? ADC LAB (M.Tech in DC) (L-302), listed area 54 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "VLSI LAB (M.Tech in VLSI) (L-301)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 55,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? VLSI LAB (M.Tech in VLSI) (L-301), listed area 55 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "COE LAB (M.Tech in VLSI) (L-303)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 55,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? COE LAB (M.Tech in VLSI) (L-303), listed area 55 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "RF-wireless & adv commun. lab (Research lab) (L-307)",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 53,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? RF-wireless & adv commun. lab (Research lab) (L-307), listed area 53 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "THIN FILM FABRICATION LAB, MATERIAL PROCESSING LAB",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 65,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? THIN FILM FABRICATION LAB, MATERIAL PROCESSING LAB, listed area 65 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Nano Sensor Design & Fabrication Lab",
+      "department": "Electronics & Communication Engineering",
+      "area_sqm": 65,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 15",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Electronics & Communication Engineering ? Nano Sensor Design & Fabrication Lab, listed area 65 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Industrial Engineering Lab.",
+      "department": "Industrial Engineering & Management",
+      "area_sqm": 100,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Industrial Engineering & Management ? Industrial Engineering Lab., listed area 100 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Lean Manufacturing Lab.",
+      "department": "Industrial Engineering & Management",
+      "area_sqm": 300,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Industrial Engineering & Management ? Lean Manufacturing Lab., listed area 300 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Human Factors Engineering Lab. / Ergonomics Lab.",
+      "department": "Industrial Engineering & Management",
+      "area_sqm": 300,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Industrial Engineering & Management ? Human Factors Engineering Lab. / Ergonomics Lab., listed area 300 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CIM/Robotics Lab.",
+      "department": "Industrial Engineering & Management",
+      "area_sqm": 210,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Industrial Engineering & Management ? CIM/Robotics Lab., listed area 210 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "ADM/ERP/SCM/FPT lab",
+      "department": "Industrial Engineering & Management",
+      "area_sqm": 150,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Industrial Engineering & Management ? ADM/ERP/SCM/FPT lab, listed area 150 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CSE-UG-LAB1",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 157,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? CSE-UG-LAB1, listed area 157 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CSE-UG-LAB2",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 142,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? CSE-UG-LAB2, listed area 142 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CSE-UG-LAB3",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 45,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? CSE-UG-LAB3, listed area 45 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "B.S. Narayan Computational Lab",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 94,
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? B.S. Narayan Computational Lab, listed area 94 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CSE-PG-LAB1",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 46,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? CSE-PG-LAB1, listed area 46 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "CSE-PG-LAB2",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 45,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? CSE-PG-LAB2, listed area 45 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Student Projects and Innovations Lab",
+      "department": "Computer Science & Engineering",
+      "area_sqm": 38,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 16",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Computer Science & Engineering ? Student Projects and Innovations Lab, listed area 38 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Functional Nanomaterials Lab",
+      "department": "Chemistry",
+      "area_sqm": 24,
+      "review_status": "Candidate for Import",
+      "parent_name_as_stated": "PG Block, Sixth Floor",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 17",
+        "description": "Official laboratory schedule row; page and department identify the source table entry: Chemistry ? Functional Nanomaterials Lab, listed area 24 sq m. The schedule does not establish a parent building/floor unless separately stated in this candidate."
+      }
+    },
+    {
+      "name": "Robotics Lab",
+      "department": "Propel",
+      "area_sqm": 90,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 17",
+        "description": "Official laboratory schedule row for Propel lists Robotics Lab, area 90 sq m. The schedule does not provide a building/floor/room parent."
+      }
+    },
+    {
+      "name": "3D Printing Lab",
+      "department": "Propel",
+      "area_sqm": 40,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 17",
+        "description": "Official laboratory schedule row for Propel lists 3D Printing Lab, area 40 sq m. The schedule does not provide a building/floor/room parent."
+      }
+    },
+    {
+      "name": "Aerospace Lab",
+      "department": "Propel",
+      "area_sqm": 45,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 17",
+        "description": "Official laboratory schedule row for Propel lists Aerospace Lab, area 45 sq m. The schedule does not provide a building/floor/room parent."
+      }
+    },
+    {
+      "name": "SAE Bullz Racing",
+      "department": "Propel",
+      "area_sqm": 130,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 17",
+        "description": "Official laboratory schedule row for Propel lists SAE Bullz Racing, area 130 sq m. The schedule does not provide a building/floor/room parent."
+      }
+    },
+    {
+      "name": "Structural Integrity Studies",
+      "department": "Propel",
+      "area_sqm": 120,
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+        "source_section": "Information of infrastructure and other resources available > Number of Laboratories and size of each > List of Laboratories",
+        "source_page": "PDF page 17",
+        "description": "Official laboratory schedule row for Propel lists Structural Integrity Studies, area 120 sq m. The schedule does not provide a building/floor/room parent."
+      }
+    }
+  ],
+  "equipment": [
+    {
+      "equipment_name_or_type": "Creality Ender3 V3 SE",
+      "equipment_type": "3D printer",
+      "quantity": null,
+      "location_as_stated": "Propel Lab II (3D Printing)",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – II (3 D PRINTING)",
+        "source_page": "Web page section",
+        "description": "Page says the lab currently features this printer model; unit count, asset tags, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Makerbot Replicator Z18",
+      "equipment_type": "3D printer",
+      "quantity": null,
+      "location_as_stated": "Propel Lab II (3D Printing)",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – II (3 D PRINTING)",
+        "source_page": "Web page section",
+        "description": "Page says the lab currently features this printer model; unit count, asset tags, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Adventure FlashForge 3",
+      "equipment_type": "3D printer",
+      "quantity": null,
+      "location_as_stated": "Propel Lab II (3D Printing)",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – II (3 D PRINTING)",
+        "source_page": "Web page section",
+        "description": "Page says the lab currently features this printer model; unit count, asset tags, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Wol3D I Maker",
+      "equipment_type": "3D printer",
+      "quantity": null,
+      "location_as_stated": "Propel Lab II (3D Printing)",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – II (3 D PRINTING)",
+        "source_page": "Web page section",
+        "description": "Page says the lab currently features this printer model; unit count, asset tags, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "X-Smart",
+      "equipment_type": "3D printer",
+      "quantity": null,
+      "location_as_stated": "Propel Lab II (3D Printing)",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – II (3 D PRINTING)",
+        "source_page": "Web page section",
+        "description": "Page says the lab currently features this printer model; unit count, asset tags, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "3-axis laser cutting and engraving machine",
+      "equipment_type": "Laser machine",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "CNC Milling Machine",
+      "equipment_type": "Milling machine",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Fat Shark Attitude SD Goggles with MIG v5 Head Tracking",
+      "equipment_type": "Goggles / head-tracking equipment",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Grupuner MZ-24 12 Channel Transmitter",
+      "equipment_type": "Radio transmitter",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Turnigy HD Wi-Fi Camera",
+      "equipment_type": "Camera",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Dremel 4000",
+      "equipment_type": "Rotary tool",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Stanley 53 Set tool box",
+      "equipment_type": "Tool kit",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Turnigy Thrust Measuring Stand",
+      "equipment_type": "Thrust measuring stand",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Sky Surfer trainer plane",
+      "equipment_type": "Trainer aircraft",
+      "quantity": 2,
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Facility list explicitly says two Sky Surfer trainer planes; unique asset tags and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Apple Work station",
+      "equipment_type": "Workstation",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Bosch GLM 80 Laser Rangefinder",
+      "equipment_type": "Laser rangefinder",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named in the Aerospace Lab facility list; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Air compressor for laser machine",
+      "equipment_type": "Air compressor",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named as support equipment for the laser machine; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Water chiller for laser machine",
+      "equipment_type": "Water chiller",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named as support equipment for the laser machine; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Oxygen cylinder for laser machine",
+      "equipment_type": "Oxygen cylinder",
+      "location_as_stated": "Aerospace Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Innovative-Labs",
+        "source_section": "PROPEL LAB – III (AEROSPACE LAB), Facility",
+        "source_page": "Web page section",
+        "description": "Named as support equipment for the laser machine; quantity, asset ID and exact room/building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "HPLC (Shimadzu)",
+      "equipment_type": "High-performance liquid chromatograph",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "FPLC (Bio-Rad)",
+      "equipment_type": "Fast protein liquid chromatography system",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Fluorescence spectrophotometer (Perkin Elmer)",
+      "equipment_type": "Fluorescence spectrophotometer",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Ultrasonicator (Sonics)",
+      "equipment_type": "Ultrasonicator",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Lyophilizer (ScanVac)",
+      "equipment_type": "Lyophilizer",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "IEF (Bio-Rad)",
+      "equipment_type": "Isoelectric focusing equipment",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Spectrophotometer (Thermo Scientific)",
+      "equipment_type": "Spectrophotometer",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Gel doc (Bio-Rad)",
+      "equipment_type": "Gel documentation system",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this equipment as a major R&D lab instrument; no asset tag, room, count or building/floor is stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "PCR (Eppendorf)",
+      "equipment_type": "PCR system",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists a PCR system; count, asset tag, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "PCR (Applied Biosystems)",
+      "equipment_type": "PCR system",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists a PCR system; count, asset tag, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "CO2 Incubator (Eppendorf)",
+      "equipment_type": "CO2 incubator",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this incubator; count, asset tag, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Deep freezer (-85 C) (New Brunswick)",
+      "equipment_type": "Deep freezer",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists a -85 C deep freezer; count, asset tag, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Nikon Inverted fluorescence microscope",
+      "equipment_type": "Inverted fluorescence microscope",
+      "location_as_stated": "Biotechnology R&D Lab",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+        "source_section": "R&D lab description",
+        "source_page": "Web page section",
+        "description": "Department page lists this microscope; count, asset tag, room and building/floor are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 10,
+      "location_as_stated": "Trust Office",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 1",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 10 LPH outlet. No asset tag or exact room is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 2,
+      "capacity_lph": 10,
+      "location_as_stated": "Placement and Training",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 2",
+        "source_page": "PDF page 83",
+        "description": "Official table lists two 10 LPH outlets. No asset tags or room-level locations are given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 10,
+      "location_as_stated": "Sports Complex Ground Floor",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 3",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 10 LPH outlet. No asset tag or room is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 3,
+      "capacity_lph": 25,
+      "location_as_stated": "Workshop Block Ground Floor",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 4",
+        "source_page": "PDF page 83",
+        "description": "Official table lists three 25 LPH outlets; floor-parent conflict with the partial admin-registered floor list remains."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 25,
+      "location_as_stated": "Science Block, 1st Floor",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 5",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 25 LPH outlet. No room or asset tag is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 40,
+      "location_as_stated": "Workshop Block, 4th Floor (Architecture)",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 6",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 40 LPH outlet; floor-parent conflict with the partial admin-registered floor list remains."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 40,
+      "location_as_stated": "Accounts Section",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 7",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 40 LPH outlet. No building, room or asset tag is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 40,
+      "location_as_stated": "Sports Complex Ground Floor",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 8",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 40 LPH outlet. No room or asset tag is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO outlet",
+      "equipment_type": "Water purification outlet",
+      "quantity": 1,
+      "capacity_lph": 40,
+      "location_as_stated": "Old Library Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 9",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 40 LPH outlet. No room or asset tag is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "Centralized RO system",
+      "equipment_type": "Water purification system",
+      "quantity": 1,
+      "capacity_lph": 250,
+      "location_as_stated": "PG Block, Ground Floor through 7th Floor",
+      "review_status": "Candidate for Import",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 10",
+        "source_page": "PDF page 83",
+        "description": "Official table lists one 250 LPH centralized system for this extent; no system asset tag or individual floor outlet inventory is given."
+      }
+    },
+    {
+      "equipment_name_or_type": "Centralized RO system",
+      "equipment_type": "Water purification system",
+      "quantity": 1,
+      "capacity_lph": 250,
+      "location_as_stated": "Lab Block, Telecom Block and Class Room Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+        "source_section": "Drinking water outlets, item 11 and figure caption",
+        "source_page": "PDF page 83",
+        "description": "Official table reports one shared 250 LPH system serving the listed blocks; figure caption identifies a Telecom Block centralized system. Do not duplicate as one unit per block."
+      }
+    },
+    {
+      "equipment_name_or_type": "Electricity supply",
+      "equipment_type": "Campus power supply capacity",
+      "capacity_kva": 1850,
+      "location_as_stated": "Campus-wide",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/aqar/AQAR%202023-24.pdf",
+        "source_section": "4.4.2, maintenance/utilization of physical and academic support facilities",
+        "source_page": "PDF page 37",
+        "description": "Reports 1,850 kVA electricity supply; this is an aggregate capacity, not an individual equipment asset."
+      }
+    },
+    {
+      "equipment_name_or_type": "DG sets",
+      "equipment_type": "Diesel generator capacity",
+      "capacity_kva_total": 2015,
+      "location_as_stated": "Campus-wide",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/aqar/AQAR%202023-24.pdf",
+        "source_section": "4.4.2, maintenance/utilization of physical and academic support facilities",
+        "source_page": "PDF page 37",
+        "description": "Reports 2,015 kVA DG set capacity in aggregate; the number, models, asset IDs and locations of individual sets are not given."
+      }
+    },
+    {
+      "equipment_name_or_type": "UPS systems",
+      "equipment_type": "Uninterruptible power supply capacity",
+      "capacity_kva_total": 725,
+      "location_as_stated": "Campus-wide",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/assets/files/aqar/AQAR%202023-24.pdf",
+        "source_section": "4.4.2, maintenance/utilization of physical and academic support facilities",
+        "source_page": "PDF page 37",
+        "description": "Reports 725 kVA UPS capacity in aggregate; the number, models, asset IDs and locations of individual units are not given."
+      }
+    },
+    {
+      "equipment_name_or_type": "Water heaters",
+      "equipment_type": "Water heating system",
+      "location_as_stated": "Hostel Unit-I: Main Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "HOSTEL UNIT-I: MAIN HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source says water heaters have capacity 3,000 liters per day. Unit/location mapping to campus boundary remains disputed."
+      },
+      "capacity_liters_per_day": 3000
+    },
+    {
+      "equipment_name_or_type": "Solar water heaters",
+      "equipment_type": "Solar water heating system",
+      "location_as_stated": "Girls Hostel Block Unit-II",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "GIRLS HOSTEL BLOCK UNIT-II",
+        "source_page": "Web page section; no page number",
+        "description": "Source states solar water heaters have 6,000 liters capacity; no individual unit count/model or asset tag is given."
+      },
+      "capacity_liters": 6000
+    },
+    {
+      "equipment_name_or_type": "Lifts",
+      "equipment_type": "Passenger lifts",
+      "location_as_stated": "Girls Hostel Block Unit-II",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "GIRLS HOSTEL BLOCK UNIT-II",
+        "source_page": "Web page section; no page number",
+        "description": "Source states two lifts, each carrying 8 passengers; no asset tags or exact room/shaft identifiers are given."
+      },
+      "quantity": 2,
+      "capacity_passengers_each": 8
+    },
+    {
+      "equipment_name_or_type": "Solar heaters",
+      "equipment_type": "Solar water heating system",
+      "location_as_stated": "Hostel Unit-III: Boys Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-III: BOYS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source states 7,500 liters capacity and says installed on the terrace; no individual unit count/model or asset tag is given."
+      },
+      "capacity_liters": 7500
+    },
+    {
+      "equipment_name_or_type": "Lifts",
+      "equipment_type": "Passenger lifts",
+      "location_as_stated": "Hostel Unit-III: Boys Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-III: BOYS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source states two lifts, each for 9 passengers, with 7 stops; no asset tags are given."
+      },
+      "quantity": 2,
+      "capacity_passengers_each": 9,
+      "stops_each": 7
+    },
+    {
+      "equipment_name_or_type": "Fire-fighting services",
+      "equipment_type": "Fire protection system",
+      "location_as_stated": "Hostel Unit-III: Boys Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-III: BOYS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source says fire-fighting services are installed; equipment count, type, asset tags and floor positions are not given."
+      }
+    },
+    {
+      "equipment_name_or_type": "Solar water heater",
+      "equipment_type": "Solar water heating system",
+      "location_as_stated": "Hostel Unit-IV: Girls Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-IV: GIRLS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source states 5,000 liters capacity; no individual unit count/model or asset tag is given."
+      },
+      "capacity_liters": 5000
+    },
+    {
+      "equipment_name_or_type": "Lifts",
+      "equipment_type": "Passenger lifts",
+      "location_as_stated": "Hostel Unit-IV: Girls Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-IV: GIRLS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source states two lifts, each for 5 passengers, with 5 stops; no asset tags are given."
+      },
+      "quantity": 2,
+      "capacity_passengers_each": 5,
+      "stops_each": 5
+    },
+    {
+      "equipment_name_or_type": "Washing machines",
+      "equipment_type": "Laundry equipment",
+      "location_as_stated": "Hostel Unit-IV: Girls Hostel",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Hostel Unit-IV: GIRLS HOSTEL",
+        "source_page": "Web page section; no page number",
+        "description": "Source says washing machines are provided in all wings; quantity, make/model and asset tags are not given."
+      }
+    },
+    {
+      "equipment_name_or_type": "Solar water heating system",
+      "equipment_type": "Solar water heating system",
+      "location_as_stated": "Main Hostel Phase-I (Girls Hostel)",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel (Phase-1) (GIRLS HOSTEL)",
+        "source_page": "Web page section; no page number",
+        "description": "Source states 3,000 LPD capacity; quantity/model and asset tags are not given."
+      },
+      "capacity_liters_per_day": 3000
+    },
+    {
+      "equipment_name_or_type": "CCTV surveillance system",
+      "equipment_type": "Video surveillance",
+      "location_as_stated": "Main Hostel Phase-I (Girls Hostel)",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel (Phase-1) (GIRLS HOSTEL)",
+        "source_page": "Web page section; no page number",
+        "description": "Source states the hostels are under CCTV surveillance; camera count, device models, room/floor locations and asset tags are not given."
+      }
+    },
+    {
+      "equipment_name_or_type": "RO drinking water system",
+      "equipment_type": "Water purification system",
+      "location_as_stated": "Main Hostel Phase-I (Girls Hostel)",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel (Phase-1) (GIRLS HOSTEL)",
+        "source_page": "Web page section; no page number",
+        "description": "Source lists an RO drinking water system; capacity, count, asset tags and exact locations are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Power back-up",
+      "equipment_type": "Backup power system",
+      "location_as_stated": "Main Hostel Phase-I (Girls Hostel)",
+      "review_status": "Source Conflict",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel (Phase-1) (GIRLS HOSTEL)",
+        "source_page": "Web page section; no page number",
+        "description": "Source lists power back-up; capacity, count, model, asset tags and exact locations are not stated."
+      }
+    },
+    {
+      "equipment_name_or_type": "Centralized modern kitchens",
+      "equipment_type": "Kitchen infrastructure",
+      "location_as_stated": "Main Hostel Dining Block",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Main Hostel Dining Block",
+        "source_page": "Web page section; no page number",
+        "description": "Source describes separate vegetarian and non-vegetarian centralized modern kitchens; equipment inventory is not provided."
+      }
+    },
+    {
+      "equipment_name_or_type": "Audio systems",
+      "equipment_type": "Audio equipment",
+      "location_as_stated": "Multi-Purpose Hall",
+      "review_status": "Parent Relationship Unconfirmed",
+      "evidence": {
+        "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+        "source_section": "Multi-Purpose Hall",
+        "source_page": "Web page section; no page number",
+        "description": "Source states the hall is equipped with audio systems; count, make/model and asset tags are not stated."
+      }
+    }
+  ],
+  "ambiguous_location_code_groups": [
+    {
+      "department": "Electronics & Communication Engineering staff/contact roster",
+      "codes": [
+        "S-301",
+        "S-302",
+        "S-303",
+        "S-304",
+        "S-305",
+        "S-306",
+        "S-307",
+        "S-308",
+        "S-310",
+        "S-311"
+      ],
+      "record_kind": "ambiguous staff-table location labels; not asserted to be room numbers or classrooms",
+      "review_status": "Needs Review",
+      "evidence": {
+        "source_url": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-Contact-Us",
+        "source_section": "Other Contact Details / staff table",
+        "source_page": "Web page section; no page number",
+        "description": "The staff table associates these S-codes with listed staff. The page does not state whether the codes are room numbers, office labels, or another internal designation; S-309 is not added because it was not listed in the report excerpt."
+      }
+    }
+  ]
+}

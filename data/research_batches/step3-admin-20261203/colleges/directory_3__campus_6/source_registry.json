@@ -1,0 +1,2175 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "B.M.S. College of Engineering",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://www.bmsce.ac.in/Contact-us",
+      "classification_evidence": "Official BMSCE contact page identifies B.M.S. College of Engineering and Bull Temple Road, Basavanagudi.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:07:33.675819Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official BMSCE contact page identifies B.M.S. College of Engineering and Bull Temple Road, Basavanagudi.",
+          "discovered_at": "2026-12-03T07:07:33.675819Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:37.239669Z",
+      "last_discovered_at": "2026-12-03T07:07:33.675819Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "f56d581fb2e5a96292f9aaa5c73b4fc414c0d66c2d53247d99796ad8b168e222",
+      "metadata_version": "meta_f56d581fb2e5a96292f9aaa5",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official BMSCE contact page identifies B.M.S. College of Engineering and Bull Temple Road, Basavanagudi.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:01.061878Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:36.552387Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:37.039765Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "www.bmsce.ac.in",
+      "source_id": "src_33de12eb545b037a507ac7cb",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://www.bmsce.ac.in/Contact-us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.456868Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.456868Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:37.523646Z",
+      "last_discovered_at": "2026-12-03T07:11:22.456868Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:02.710408Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:36.877010Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:37.305434Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_a1a471e3e15b0ad0d672a8f9",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.540935Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.540935Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:38.532694Z",
+      "last_discovered_at": "2026-12-03T07:11:22.540935Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:04.391774Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:37.182150Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:37.592460Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_2f7a90f620ebbc3bed4e98b6",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bmsce.ac.in/assets/files/BOG/BOG-73.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.660865Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.660865Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:39.515286Z",
+      "last_discovered_at": "2026-12-03T07:11:22.660865Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:06.356907Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:37.679306Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:38.605122Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_8d7fc5d2fc23774fa8206a11",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bmsce.ac.in/assets/files/MandatoryDisclosure/Mandatory%20Disclosure%20Latest.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/assets/files/NACC/NACC_Cycle_3/Self%20Study%20Report-NAAC%20Cycle-III.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.764655Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.764655Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:40.510861Z",
+      "last_discovered_at": "2026-12-03T07:11:22.764655Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:08.403636Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:38.303309Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:39.579586Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_23c8bb2f8c71ed49711cfbef",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bmsce.ac.in/assets/files/NACC/NACC_Cycle_3/Self%20Study%20Report-NAAC%20Cycle-III.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/assets/files/aqar/AQAR%202023-24.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.866607Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.866607Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:41.515858Z",
+      "last_discovered_at": "2026-12-03T07:11:22.866607Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:10.441216Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:38.697813Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:40.582492Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_5622e1362fa93f229a595785",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bmsce.ac.in/assets/files/aqar/AQAR%202023-24.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/assets/files/aqar/aqar_2019-20.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.000627Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.000627Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:42.512563Z",
+      "last_discovered_at": "2026-12-03T07:11:23.000627Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:12.476183Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:39.226235Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:41.584071Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_81c8f0afb4466daa0029ccf2",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bmsce.ac.in/assets/files/aqar/aqar_2019-20.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/assets/img/Slider/Admission_document_and_process_flow.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.112577Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.112577Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:43.543255Z",
+      "last_discovered_at": "2026-12-03T07:11:23.112577Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:14.498730Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:39.831105Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:42.581258Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_c85ecf416f87997a03686321",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bmsce.ac.in/assets/img/Slider/Admission_document_and_process_flow.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Bio-Technology-Research",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.199731Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.199731Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:44.526413Z",
+      "last_discovered_at": "2026-12-03T07:11:23.199731Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:16.529676Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:40.246327Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:43.611599Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_7fddcb2d0fdc85c7ef57edc3",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Bio-Technology-Research"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/CIIIE-Contact",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.288448Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.288448Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:45.452361Z",
+      "last_discovered_at": "2026-12-03T07:11:23.288448Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:18.589750Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:40.762758Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:44.607218Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_4e5ad07f4c4d6cabf165a0af",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/CIIIE-Contact"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-Contact-Us",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.385033Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.385033Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:46.509164Z",
+      "last_discovered_at": "2026-12-03T07:11:23.385033Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:20.613900Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:41.291456Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:45.522654Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_03b278e044b5dcf85715377b",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Counselling-Center",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.476519Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.476519Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:47.467158Z",
+      "last_discovered_at": "2026-12-03T07:11:23.476519Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:22.638235Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:41.681452Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:46.575710Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_0afc12b8298e6e20c8279952",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Counselling-Center"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-Contact-Us",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.568068Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.568068Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:48.524949Z",
+      "last_discovered_at": "2026-12-03T07:11:23.568068Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:24.648103Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:42.298767Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:47.540680Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_a19c27da95d5f3bdb79b5e41",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-Contact-Us",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.654906Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.654906Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:49.507513Z",
+      "last_discovered_at": "2026-12-03T07:11:23.654906Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:26.659990Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:42.708870Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:48.595694Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_14a92482be7e59ec59061890",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Innovative-Labs",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.750215Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.750215Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:50.519830Z",
+      "last_discovered_at": "2026-12-03T07:11:23.750215Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:28.662580Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:43.220365Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:49.576812Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_58f8f8bb0d8d7657a48c6ee0",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Innovative-Labs"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Library-Contact",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.853855Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.853855Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:51.511912Z",
+      "last_discovered_at": "2026-12-03T07:11:23.853855Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:30.651422Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:43.830218Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:50.593778Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_95129f8e95dee12df7cbed41",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Library-Contact"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/List-of-Hostels",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:23.936517Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:23.936517Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:52.513026Z",
+      "last_discovered_at": "2026-12-03T07:11:23.936517Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:32.698435Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:44.245476Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:51.578173Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_c9fd59dc0398dda7588d2cc2",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/List-of-Hostels"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Mathematics-Department-Contact-Us",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:24.041216Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.041216Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:53.512814Z",
+      "last_discovered_at": "2026-12-03T07:11:24.041216Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:34.702361Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:44.962456Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:52.583977Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_4d49f0c335c996cfb720bf65",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Mathematics-Department-Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/Medical-Electronics-Engineering-Contact-Us",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:24.149620Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.149620Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:54.511079Z",
+      "last_discovered_at": "2026-12-03T07:11:24.149620Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:36.738897Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:45.269461Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:53.592773Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_bddc554ebaee309c559005d7",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/Medical-Electronics-Engineering-Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://bmsce.ac.in/home/e-Governance-Contact-Us",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:24.240502Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.240502Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:55.534513Z",
+      "last_discovered_at": "2026-12-03T07:11:24.240502Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:38.775310Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:45.787717Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:54.582168Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bmsce.ac.in",
+      "source_id": "src_c649ae640a998784325216b0",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://bmsce.ac.in/home/e-Governance-Contact-Us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 6,
+      "canonical_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 3,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:24.328425Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.328425Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+        "retryable": false
+      },
+      "institution_name": "B.M.S. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:55.726698Z",
+      "last_discovered_at": "2026-12-03T07:11:24.328425Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:40.783404Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:46.296181Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:55.606814Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "www.bmsce.ac.in",
+      "source_id": "src_8e02d7060c3b38ed0d988aec",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels"
+    }
+  ]
+}

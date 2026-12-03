@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 72,
+  "college_directory_id": 20,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://nmkrv.edu.in/library/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "b1647e1bf3b05bb16caea5329aba3ebd91cff6aef77796095c15c805f39d8056",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "nmkrv.edu.in",
+  "source_id": "src_ed55099086417f23a71ec50d",
+  "source_url": "https://nmkrv.edu.in/library/"
+}

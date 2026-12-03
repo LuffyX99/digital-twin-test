@@ -1,0 +1,30 @@
+{
+  "thresholds": {
+    "temperature_c": {
+      "warning": 30,
+      "critical": 35
+    },
+    "humidity_percent": {
+      "warning": 70,
+      "critical": 85
+    },
+    "co2_ppm": {
+      "warning": 900,
+      "critical": 1200
+    },
+    "air_quality_aqi": {
+      "warning": 80,
+      "critical": 100
+    },
+    "electricity_kwh": {
+      "warning": 50,
+      "critical": 65
+    },
+    "water_usage_liters": {
+      "warning": 180,
+      "critical": 240
+    },
+    "door_open_seconds": 300,
+    "sensor_offline_seconds": 90
+  }
+}

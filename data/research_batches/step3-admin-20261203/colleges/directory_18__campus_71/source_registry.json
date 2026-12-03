@@ -1,0 +1,276 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 71,
+  "college_directory_id": 18,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "St. Joseph's University",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 71,
+      "canonical_url": "https://www.sju.edu.in/about/contact-us",
+      "classification_evidence": "Official source page checked for St. Joseph's University; directory-linked campuses.id is 71.",
+      "college_directory_id": 18,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:54.826856Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for St. Joseph's University; directory-linked campuses.id is 71.",
+          "discovered_at": "2026-12-03T08:06:54.826856Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "St. Joseph's University",
+      "last_checked_at": "2026-12-03T08:10:03.318286Z",
+      "last_discovered_at": "2026-12-03T08:06:54.826856Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "17a70b482ef3ea64e19f3d04d8dbd8c7558f4d74a3db73ed4c51d6cf0147f41c",
+      "metadata_version": "meta_17a70b482ef3ea64e19f3d04",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for St. Joseph's University; directory-linked campuses.id is 71.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:43.605823Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:10:01.220437Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "www.sju.edu.in",
+      "source_id": "src_61c80efdd0e45c81a36e925e",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.sju.edu.in/about/contact-us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 71,
+      "canonical_url": "https://ftp.sju.edu.in/services/sju-campus-facilities",
+      "classification_evidence": "Official source for directory 18; mapped campus ID 71",
+      "college_directory_id": 18,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:12:41.187762Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source for directory 18; mapped campus ID 71",
+          "discovered_at": "2026-12-03T08:12:41.187762Z",
+          "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "St. Joseph's University",
+      "last_checked_at": "2026-12-03T08:13:33.369392Z",
+      "last_discovered_at": "2026-12-03T08:12:41.187762Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "244d77b519a0cf605eb064a45d6c55da7cd9a24deb51f94c0be35b4198f34b8f",
+      "metadata_version": "meta_244d77b519a0cf605eb064a4",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source for directory 18; mapped campus ID 71",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:12:49.347733Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:13:31.277826Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "ftp.sju.edu.in",
+      "source_id": "src_f524245d802fae94baa8b927",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://ftp.sju.edu.in/services/sju-campus-facilities"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 71,
+      "canonical_url": "https://www.sju.edu.in/assets/documents/Best-pracatices-and-major-highlights-2022-24.pdf",
+      "classification_evidence": "Official source for directory 18; mapped campus ID 71",
+      "college_directory_id": 18,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:12:41.342255Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source for directory 18; mapped campus ID 71",
+          "discovered_at": "2026-12-03T08:12:41.342255Z",
+          "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "St. Joseph's University",
+      "last_checked_at": "2026-12-03T08:13:35.531812Z",
+      "last_discovered_at": "2026-12-03T08:12:41.342255Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "b29ac347a729cf25522dc9da3f3bd5c02f26519ddf15ab5570a4c8df7b9bc4ad",
+      "metadata_version": "meta_b29ac347a729cf25522dc9da",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source for directory 18; mapped campus ID 71",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:12:51.486616Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:13:33.431457Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "www.sju.edu.in",
+      "source_id": "src_0b430d00c1682da215a92d97",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.sju.edu.in/assets/documents/Best-pracatices-and-major-highlights-2022-24.pdf"
+    }
+  ]
+}

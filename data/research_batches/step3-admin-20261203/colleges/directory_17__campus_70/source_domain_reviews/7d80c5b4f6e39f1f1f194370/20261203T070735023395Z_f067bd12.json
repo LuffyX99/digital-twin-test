@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 70,
+  "college_directory_id": 17,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://eng.bangaloreuniversity.ac.in/"
+  ],
+  "review_note": "Official Bangalore University portal, linked by a signed University notification; UGC HEI profile identifies the Jnanabharathi Campus.",
+  "review_sha256": "fc5638f4991bc491cc7b575bd96a94e3a24b89339c9b676a0c231f8bae0944c1",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "eng.bangaloreuniversity.ac.in",
+  "source_id": "src_ef63792075225b76811b70d9",
+  "source_url": "https://eng.bangaloreuniversity.ac.in/"
+}

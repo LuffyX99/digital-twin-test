@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "1598fd10f8b92d8bf61cbc2211cfa261a7a0841657bb208b37fb6ef4798d609b",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in",
+  "source_id": "src_365aa1de205c0270251de415",
+  "source_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+}

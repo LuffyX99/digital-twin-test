@@ -1,0 +1,198 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="admin-page">
+  <div class="dashboard-heading">
+    <div>
+      <p class="dashboard-date">SMART CAMPUS CONTROL CENTER</p>
+      <h1>{{ greeting }}</h1>
+    </div>
+    <div class="dashboard-heading-actions">
+      <label class="dashboard-campus-picker">College
+        <select id="dashboard-campus-picker" aria-label="Select college">
+          {% for campus in campuses %}
+          <option value="{{ campus.id }}" {{ 'selected' if campus.id == campus_id else '' }}>{{ campus.name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <div class="dashboard-live-status">
+        <span id="server-connection-status" class="live-status-pill pending">Checking database…</span>
+        <span id="dashboard-data-source-status" class="live-status-pill">Checking authorized data…</span>
+        <small>Last updated: <span id="dashboard-last-updated">Loading…</span></small>
+      </div>
+    </div>
+  </div>
+  <div class="dashboard-data-notice">
+    <p id="dashboard-data-message" class="dashboard-data-message" role="status" aria-live="polite">Loading registered campus statistics…</p>
+    {% if session.get('role') == 'Administrator' and campus_id %}
+    <a class="dashboard-register-link" href="{{ url_for('campus_detail', campus_id=campus_id) }}#infrastructure-editor">Register infrastructure for this college</a>
+    {% endif %}
+  </div>
+  <p id="dashboard-metrics-error" class="dashboard-metrics-error" role="alert" hidden></p>
+
+  <section class="college-directory-panel panel" aria-labelledby="college-directory-title">
+    <div class="college-directory-copy">
+      <p class="eyebrow">BENGALURU DIRECTORY</p>
+      <h2 id="college-directory-title">Bengaluru Colleges</h2>
+      <p class="muted">Search the Bengaluru directory. College and infrastructure details remain unverified until supported by official sources.</p>
+      <label class="college-directory-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="bengaluru-college-search" type="search" maxlength="100" placeholder="Type a college name..." autocomplete="off" aria-controls="bengaluru-college-results" aria-expanded="false">
+      </label>
+      <div id="bengaluru-college-status" class="college-directory-status" role="status" aria-live="polite">Start typing to find a college.</div>
+      <div id="bengaluru-college-results" class="college-directory-results" role="listbox" aria-label="Bengaluru colleges"></div>
+    </div>
+    <a class="college-count-card" href="{{ url_for('explore_colleges') }}" aria-label="Open the Bengaluru college directory">
+      <span class="stat-icon blue"><b>▦</b></span>
+      <div><small>Colleges in Bengaluru</small><strong>{{ metrics.colleges }}</strong></div>
+    </a>
+  </section>
+
+  {% if session.get('role') != 'Faculty' %}
+  <section class="stat-grid">
+    <article class="stat-card"><span class="stat-icon blue"><b>▦</b></span><div><small>Total Buildings</small><strong data-dashboard-stat="buildings">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon violet"><b>≡</b></span><div><small>Total Floors</small><strong data-dashboard-stat="floors">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon cyan"><b>⌂</b></span><div><small>Total Rooms</small><strong data-dashboard-stat="rooms">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon orange"><b>◫</b></span><div><small>Total Equipment</small><strong data-dashboard-stat="equipment">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon green"><b>⌁</b></span><div><small>Connected Devices</small><strong data-dashboard-stat="connected_devices">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon red"><b>!</b></span><div><small>Active Alerts</small><strong data-dashboard-stat="active_alerts">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon yellow"><b>◷</b></span><div><small>Pending Maintenance</small><strong data-dashboard-stat="pending_maintenance">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon teal"><b>✓</b></span><div><small>Completed Maintenance</small><strong data-dashboard-stat="completed_maintenance">Loading…</strong></div></article>
+  </section>
+  <section class="stat-grid admin-academic-stat-grid" aria-label="Demo academic and occupancy metrics">
+    <article class="stat-card"><span class="stat-icon cyan"><b>♧</b></span><div><small>Total Faculty <em>DEMO</em></small><strong data-admin-stat="faculty">Loading…</strong></div></article>
+    <article class="stat-card"><span class="stat-icon green"><b>◉</b></span><div><small>Campus Occupancy <em>DEMO</em></small><strong data-admin-stat="occupancy">Loading…</strong></div></article>
+  </section>
+
+  <section class="panel demo-simulator-panel">
+    <div>
+      <p class="eyebrow">Isolated sandbox</p>
+      <h2>DEMO / SIMULATED telemetry</h2>
+      <p class="muted">Synthetic readings are stored separately and never presented as physical campus sensor data.</p>
+      <small id="demo-simulator-updated" role="status">Waiting for the first simulated update…</small>
+    </div>
+    <div class="demo-simulator-metrics">
+      <span><small>Demo buildings</small><strong data-demo-stat="buildings">—</strong></span>
+      <span><small>Demo floors</small><strong data-demo-stat="floors">—</strong></span>
+      <span><small>Demo rooms</small><strong data-demo-stat="rooms">—</strong></span>
+      <span><small>Demo connected devices</small><strong data-demo-stat="connected_devices">—</strong></span>
+      <span><small>Demo active alerts</small><strong data-demo-stat="active_alerts">—</strong></span>
+      <span><small>Demo maintenance</small><strong data-demo-stat="pending_maintenance">—</strong></span>
+      <span><small>Demo completed</small><strong data-demo-stat="completed_maintenance">—</strong></span>
+    </div>
+  </section>
+
+  <section class="dashboard-analytics-grid">
+    <article class="panel overview-panel">
+      <div class="panel-head"><div><p class="eyebrow">Device analytics</p><h2>Device Status Overview</h2></div><button class="panel-more" type="button" title="View equipment &amp; devices" data-href="{{ url_for('admin_management_page', section='equipment') }}">•••</button></div>
+      <div class="doughnut-layout"><div class="device-donut" style="--connected:{{ ((metrics.active_devices or 0) * 100 // ((metrics.active_devices or 0) + (metrics.inactive_devices or 0) or 1)) }}%;"><div><strong>{{ metrics.active_devices or 0 }}</strong><small>Connected</small></div></div><div class="device-legend"><span><i class="online"></i>Connected <b>{{ metrics.active_devices or 0 }}</b></span><span><i class="offline"></i>Disconnected <b>{{ metrics.inactive_devices or 0 }}</b></span></div></div>
+    </article>
+    <article class="panel trend-panel">
+      <div class="panel-head"><div><p class="eyebrow">Campus activity</p><h2>Alerts Trend</h2></div><select aria-label="Alert trend period"><option>Last 7 days</option><option>Last 30 days</option></select></div>
+      <div id="alerts-trend-chart" class="mini-chart"></div>
+    </article>
+    <article class="panel events-panel">
+      <div class="panel-head"><div><p class="eyebrow">Recent activity</p><h2>Campus Events</h2></div><a href="{{ url_for('section_page', section='alerts') }}" class="text-link">View All</a></div>
+      <div id="notification-list" class="event-list">
+        {% for alert in notifications %}
+        <div class="event-row"><span class="event-icon {{ 'critical' if alert.severity == 'Critical' else 'warning' }}">!</span><div><strong>{{ alert.message }}</strong><small>{{ alert.building_name or 'Campus-wide' }} · {{ alert.created_at|replace('T', ' ') }}</small></div></div>
+        {% else %}
+        <div class="empty-state">No recent campus events.</div>
+        {% endfor %}
+      </div>
+    </article>
+  </section>
+  {% else %}
+  <section class="stat-grid faculty-stat-grid">
+    <article class="stat-card"><span class="stat-icon blue"><b>◫</b></span><div><small>Assigned Tasks</small><strong id="pending-maintenance-count">{{ metrics.pending_maintenance }}</strong></div></article>
+    <article class="stat-card"><span class="stat-icon red"><b>!</b></span><div><small>Active Alerts</small><strong>{{ metrics.alerts }}</strong></div></article>
+    <article class="stat-card"><span class="stat-icon yellow"><b>♢</b></span><div><small>Notifications</small><strong>{{ notifications|length }}</strong></div></article>
+  </section>
+  {% endif %}
+
+  {% if session.get('role') == 'Faculty' %}
+  <section class="faculty-grid">
+    <article class="panel maintenance-table-panel">
+      <div class="panel-head"><div><p class="eyebrow">Assigned work</p><h2>Maintenance Requests</h2></div><a href="{{ url_for('issues') }}" class="text-link">View All</a></div>
+      <div class="table-wrap"><table><thead><tr><th>Issue</th><th>Building</th><th>Room</th><th>Status</th><th>Action</th></tr></thead><tbody>
+        {% for issue in faculty_issues %}
+        <tr><td><strong>{{ issue.category }}</strong></td><td>{{ issue.building_name }}</td><td>{{ issue.room_name or '—' }}</td><td><span class="status-tag {{ 'good' if issue.status == 'Resolved' else 'warning' if issue.status == 'In Progress' else 'critical' }}">{{ issue.status }}</span></td><td><a class="table-action" href="{{ url_for('issues') }}">View</a></td></tr>
+        {% else %}
+        <tr><td colspan="5" class="empty-state">No maintenance requests.</td></tr>
+        {% endfor %}
+      </tbody></table></div>
+    </article>
+    <article class="panel quick-access-panel"><div class="panel-head"><div><p class="eyebrow">Shortcuts</p><h2>Quick Access</h2></div></div><a class="quick-action" href="{{ url_for('bengaluru_map') }}"><span>⌖</span><div><strong>View 3D Campus</strong><small>Explore registered Bengaluru locations</small></div><b>›</b></a><a class="quick-action" href="{{ url_for('section_page', section='alerts') }}"><span>!</span><div><strong>Check Alerts</strong><small>Review active notifications</small></div><b>›</b></a></article>
+  </section>
+  {% endif %}
+</section>
+
+<script>
+window.DASHBOARD_CAMPUS_ID={{ campus_id|tojson }};
+window.ADMIN_DASHBOARD_CAMPUS_ID={{ campus_id|tojson }};
+document.addEventListener('DOMContentLoaded',()=>{
+  const collegeInput=document.getElementById('bengaluru-college-search');
+  const collegeResults=document.getElementById('bengaluru-college-results');
+  const collegeStatus=document.getElementById('bengaluru-college-status');
+  let collegeRequest;
+  let collegeSearchTimer;
+  if(collegeInput){
+    collegeInput.addEventListener('input',()=>{
+      window.clearTimeout(collegeSearchTimer);
+      if(collegeRequest) collegeRequest.abort();
+      const query=collegeInput.value.trim();
+      collegeResults.replaceChildren();
+      collegeInput.setAttribute('aria-expanded','false');
+      if(!query){
+        collegeStatus.textContent='Start typing to find a college.';
+        return;
+      }
+      collegeStatus.textContent='Searching colleges...';
+      collegeSearchTimer=window.setTimeout(async()=>{
+        collegeRequest=new AbortController();
+        try{
+          const response=await fetch(`/api/directory/bengaluru-colleges?q=${encodeURIComponent(query)}`,{signal:collegeRequest.signal});
+          const data=await response.json();
+          if(!response.ok) throw new Error(data.error||'College search is unavailable.');
+          collegeResults.replaceChildren();
+          if(!data.results.length){
+            collegeStatus.textContent='No matching colleges found in Bengaluru.';
+            return;
+          }
+          data.results.forEach(college=>{
+            const result=document.createElement('a');
+            result.className='college-directory-result';
+            result.href=`/campus/${encodeURIComponent(college.id)}`;
+            const name=document.createElement('strong');
+            name.textContent=college.name;
+            const location=document.createElement('small');
+            location.textContent=`${college.city}, ${college.state}`;
+            result.append(name,location);
+            collegeResults.append(result);
+          });
+          collegeInput.setAttribute('aria-expanded','true');
+          collegeStatus.textContent=`${data.results.length} matching college${data.results.length===1?'':'s'}.`;
+        }catch(error){
+          if(error.name==='AbortError') return;
+          collegeStatus.textContent='Unable to search colleges. Please try again.';
+          console.error(error);
+        }
+      },160);
+    });
+  }
+  const el=document.getElementById('alerts-trend-chart');
+  if(el){
+    const chartData={{ chart|tojson }};
+    window.whenPlotlyReady(Plotly=>{
+      if(!Plotly){
+        el.textContent='Chart unavailable — the chart library could not be loaded.';
+        return;
+      }
+      const labels=chartData.map(p=>p.hour);
+      const values=chartData.map(p=>p.value);
+      Plotly.newPlot(el,[{x:labels,y:values,type:'scatter',mode:'lines+markers',line:{color:'#1677e8',width:3,shape:'spline'},fill:'tozeroy',fillcolor:'rgba(22,119,232,.10)',marker:{size:5,color:'#1677e8'}}],{margin:{t:10,r:10,b:28,l:35},paper_bgcolor:'transparent',plot_bgcolor:'transparent',font:{family:'Inter',size:10,color:'#7c8a9d'},xaxis:{gridcolor:'#edf3fb',zeroline:false},yaxis:{gridcolor:'#edf3fb',zeroline:false}}, {displayModeBar:false,responsive:true});
+    });
+  }
+});
+</script>
+<script defer src="{{ url_for('static', filename='js/admin-dashboard.js') }}"></script>
+{% endblock %}

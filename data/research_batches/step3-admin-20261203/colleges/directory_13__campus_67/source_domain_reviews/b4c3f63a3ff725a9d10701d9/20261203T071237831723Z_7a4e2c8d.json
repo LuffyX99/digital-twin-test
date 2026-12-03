@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 67,
+  "college_directory_id": 13,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://drait.edu.in/home/Institute"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "5ddd1adfcdc623cd7388a06a4dfbf2155b9bd26f2afa9b6d12931a8a8900bb79",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "drait.edu.in",
+  "source_id": "src_0aed4c16f2f298d1597edde2",
+  "source_url": "https://drait.edu.in/home/Institute"
+}

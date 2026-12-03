@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 46,
+  "college_directory_id": 19,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://mccblr.edu.in/wp-content/uploads/2025/04/IQAC-23-24.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "1901929b7d66fd959303b6913c5f140092c70bdcecf9c92c3f78dbc18320cc16",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "mccblr.edu.in",
+  "source_id": "src_7298dfa2e4f3d4c59eb49753",
+  "source_url": "https://mccblr.edu.in/wp-content/uploads/2025/04/IQAC-23-24.pdf"
+}

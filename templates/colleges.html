@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/colleges.css') }}">
+<section class="page-head college-page-head">
+  <div>
+    <p class="eyebrow">Institution discovery</p>
+    <h1>Search for a college</h1>
+    <p class="muted">Search by college, university, location, city or state.</p>
+  </div>
+</section>
+<section class="college-explorer">
+  <form id="college-search-form" class="college-search-form">
+    <label class="college-search">
+      <span aria-hidden="true">⌕</span>
+      <input id="college-search" type="search" maxlength="160" placeholder="e.g. college name, university, city and state" autocomplete="off" required>
+    </label>
+    <button class="primary-button" type="submit">Search</button>
+  </form>
+  <p class="college-source-warning">Search results come from Wikidata, a secondary discovery directory. Matches, descriptions and listed official websites are not independently verified by this application.</p>
+  <div id="college-search-status" class="college-search-status" role="status" aria-live="polite">Enter at least two characters to search.</div>
+  <div id="college-grid" class="college-grid"></div>
+  <div class="college-empty-state" id="college-empty-state" hidden>
+    <strong>No directory matches.</strong>
+    <span>Try another institution name or location. No campus data will be inferred.</span>
+  </div>
+</section>
+<script src="{{ url_for('static', filename='js/colleges.js') }}" defer></script>
+{% endblock %}

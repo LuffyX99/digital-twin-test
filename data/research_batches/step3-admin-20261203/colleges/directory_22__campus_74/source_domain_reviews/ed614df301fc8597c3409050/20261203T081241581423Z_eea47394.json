@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 74,
+  "college_directory_id": 22,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.ncjayanagar.com/wp-content/uploads/2024/05/SSR-NCJ-2024.pdf"
+  ],
+  "review_note": "Source is on the official institutional domain or government regulator domain. Use only source-stated campus facts; no inferred physical parent links.",
+  "review_sha256": "9e0204617e04fa63330d29bbea533ad377641f3084eedc21e198e8d05c6c4d8b",
+  "reviewed_at": "2026-12-03T08:12:40.649496Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.ncjayanagar.com",
+  "source_id": "src_44c5527b92014698a44580fd",
+  "source_url": "https://www.ncjayanagar.com/wp-content/uploads/2024/05/SSR-NCJ-2024.pdf"
+}

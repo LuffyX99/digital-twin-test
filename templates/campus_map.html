@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="{{ url_for('static', filename='css/campus-map.css') }}">
+<style>.college-source-warning{margin:0 42px 18px;background:#fff8e9;border:1px solid #f1dfb8;border-radius:6px;color:#705b2a;padding:13px 15px;font-size:12px;line-height:1.6}@media(max-width:700px){.college-source-warning{margin:0 18px 16px}}</style>
+<section class="page-head campus-page-head">
+  <div><p class="eyebrow">{{ 'Administrator infrastructure view' if selected and selected.registration_view else 'Development simulator' }}</p><h1>Campus Map</h1><p class="muted">{{ 'Registered building records are shown with their verification status. Layout positions are illustrative; this is not a survey map.' if selected and selected.registration_view else 'Interactive demonstration only; this view is not a verified model of a searched college.' }}</p></div>
+  <div class="head-actions"><span class="status-tag warning">● Campus map</span>{% if session.get('role') == 'Administrator' %}<button class="primary-button" onclick="openCampusForm()">＋ Add campus</button>{% endif %}</div>
+</section>
+<section class="panel college-source-warning" role="note">{% if selected and selected.registration_view %}Only registered or verified records are shown. Admin Registered and Partially Registered records are not independently verified. Missing floor labels, rooms, equipment, device readings and physical connectivity are identified as unavailable. Building positions in the 3D preview are illustrative.{% else %}Development simulation only. Seeded campus locations, building names/counts, room layouts, floor counts and sensor readings are not verified college infrastructure. Simulated values are not authorized sensor data and must not be used as evidence about a real institution.{% endif %}</section>
+<section class="campus-toolbar">
+  <div class="campus-search"><span>⌕</span><input id="campus-search" placeholder="Search your college, university or city..." autocomplete="off"><button onclick="searchCampuses()">Search</button></div>
+  <div id="campus-results" class="campus-results"></div>
+</section>
+<section class="campus-layout">
+  <div class="panel map-panel"><div class="panel-head"><div><p class="eyebrow">Location preview</p><h2>Saved campus locations</h2><p class="muted">Coordinates are user-submitted or development data unless independently verified.</p></div><span class="map-live"><i></i> Map</span></div><div id="leaflet-map"></div><div class="map-legend"><span><i class="dot normal"></i> Demo normal</span><span><i class="dot warning"></i> Demo warning</span><span><i class="dot critical"></i> Demo critical</span><span><i class="dot offline"></i> Unavailable</span></div></div>
+  <aside class="campus-sidebar">
+    <div class="panel current-campus"><div class="panel-head"><div><p class="eyebrow">Current campus record</p><h2 id="current-campus-name">{{ selected.campus.name if selected else 'No campus selected' }}</h2></div><span class="status-tag warning">● Building status shown in details</span></div><p id="current-campus-place" class="muted">{{ selected.campus.city if selected else '' }}, {{ selected.campus.state if selected else '' }}</p><small class="updated-label">Not a verified college integration</small></div>
+    <div class="panel selected-campus"><p class="eyebrow">Selected campus record</p><h2 id="selected-name">{{ selected.campus.name if selected else 'Select a campus' }}</h2><p id="selected-location" class="muted">{{ selected.campus.city if selected else 'Search above to begin' }}</p><div class="selected-stats"><div><small>Buildings in view</small><strong id="stat-buildings">{{ selected.metrics.buildings if selected and selected.metrics.buildings else 'Information Not Available' }}</strong></div><div><small>Fresh authorized sensors</small><strong id="stat-sensors">{{ selected.metrics.sensors if selected and selected.metrics.sensors else 'Data Not Available' }}</strong></div><div><small>Sensor alerts</small><strong id="stat-alerts">{{ selected.metrics.alerts if selected and selected.metrics.data_source_status == 'Connected' else 'Data Not Available' }}</strong></div><div><small>Occupancy</small><strong id="stat-occupancy">{{ (selected.metrics.occupancy ~ '%') if selected and selected.metrics.occupancy is not none else 'Data Not Available' }}</strong></div><div><small>Electricity</small><strong id="stat-energy">{{ (selected.metrics.energy ~ ' kWh') if selected and selected.metrics.energy is not none else 'Data Not Available' }}</strong></div><div><small>Water</small><strong id="stat-water">{{ (selected.metrics.water ~ ' L') if selected and selected.metrics.water is not none else 'Data Not Available' }}</strong></div></div><div class="campus-actions"><button class="primary-button" onclick="openDigitalTwin()">Open 3D campus view ↗</button><a class="secondary-button" href="{{ url_for('classrooms') }}">View verified classrooms</a></div></div>
+    <div class="panel filters-panel"><div class="panel-head"><div><p class="eyebrow">Map controls</p><h2>Filter twin nodes</h2></div><button class="clear-filters" onclick="clearMapFilters()">Clear</button></div><strong class="filter-title">Building status</strong><label><input type="checkbox" checked data-filter="Normal"> <i class="filter-dot normal"></i> Normal</label><label><input type="checkbox" checked data-filter="Warning"> <i class="filter-dot warning"></i> Warning</label><label><input type="checkbox" checked data-filter="Critical"> <i class="filter-dot critical"></i> Critical</label><label><input type="checkbox" checked data-filter="Offline"> <i class="filter-dot offline"></i> Offline</label><label><input type="checkbox" checked data-filter="Unknown"> No authorized device status</label><strong class="filter-title">Building type</strong><div class="filter-types"><label><input type="checkbox" checked> Academic</label><label><input type="checkbox" checked> Laboratory</label><label><input type="checkbox" checked> Hostel</label><label><input type="checkbox" checked> Services</label></div></div>
+  </aside>
+</section>
+<section class="campus-twin-section">
+  <div class="section-heading"><div><p class="eyebrow">Interactive 3D campus view</p><h2 id="twin-title">{{ selected.campus.name if selected else 'Campus' }} · 3D demo model</h2><p class="muted">Building geometry and layouts are illustrative, not architectural replicas. Simulated readings are not live institutional data.</p></div><span id="twin-connection" class="status-tag warning">● Development demo</span></div>
+  <div class="twin-workspace">
+    <div class="twin-viewport panel">
+      <div id="campus-3d-stage" class="campus-3d-stage" aria-label="Interactive 3D campus model">
+        <canvas id="campus-3d-canvas"></canvas>
+        <div class="twin-controls">
+          <label class="twin-search"><span>⌕</span><input id="building-search" type="search" placeholder="Find a building..." aria-label="Find a building"></label>
+          <div class="twin-camera-controls"><button type="button" id="zoom-in" aria-label="Zoom in">＋</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="reset-camera">Reset view</button><button type="button" id="fullscreen-campus">Full screen</button></div>
+        </div>
+        <div class="twin-status-legend"><span><i class="dot normal"></i> Normal</span><span><i class="dot warning"></i> Warning</span><span><i class="dot critical"></i> Critical</span><span><i class="dot offline"></i> Unavailable</span></div>
+        <div id="twin-render-error" class="twin-render-error" hidden>3D rendering could not start. Check the browser's WebGL support and reload this page.</div>
+      </div>
+    </div>
+    <aside class="panel twin-info-panel" aria-live="polite">
+      <p class="eyebrow">Selected building</p><h3 id="twin-building-name">Select a building</h3>
+      <span id="twin-verification-status" class="status-tag warning">Information Pending</span>
+      <span id="twin-building-status" class="status-tag warning">● Waiting for data</span>
+      <p id="twin-building-meta" class="muted">Click a building in the campus view.</p>
+      <div class="twin-building-stats">
+        <div><small>Rooms</small><strong id="twin-classrooms">—</strong></div><div><small>Floors</small><strong id="twin-floors">—</strong></div><div><small>Equipment</small><strong id="twin-equipment">—</strong></div>
+        <div><small>Occupancy</small><strong id="twin-occupancy">—</strong></div><div><small>Temperature</small><strong id="twin-temperature">—</strong></div>
+        <div><small>Humidity</small><strong id="twin-humidity">—</strong></div><div><small>Electricity</small><strong id="twin-electricity">—</strong></div>
+        <div><small>Water</small><strong id="twin-water">—</strong></div><div><small>Air quality</small><strong id="twin-air-quality">—</strong></div>
+      </div>
+      <div class="twin-data-meta"><span id="twin-sensor-state">No building selected</span><span id="twin-last-updated">—</span></div>
+      <section class="twin-classroom-panel"><h4>Building infrastructure</h4><div id="twin-infrastructure-list" class="twin-classroom-list"><p class="muted">Select a building to view its registered records.</p></div></section>
+      <section class="twin-classroom-panel"><h4>Classroom telemetry</h4><div id="twin-classroom-list" class="twin-classroom-list"><p class="muted">No authorized classroom sensor data is available.</p></div></section>
+      <section class="twin-alert-panel" aria-live="polite"><h4>Live sensor alerts</h4><div id="twin-alert-list" class="twin-alert-list"><p class="muted">Checking for active alerts…</p></div></section>
+      <a id="twin-building-link" class="primary-button twin-detail-link" href="#">View complete building details ↗</a>
+      <div id="twin-building-list" class="twin-building-list"></div>
+    </aside>
+  </div>
+</section>
+<section class="campus-twin-section twin-overview-section"><div class="section-heading"><div><p class="eyebrow">Campus buildings</p><h2>{{ selected.campus.name if selected else 'Campus' }} · building records</h2><p class="muted">Select a building card to view its saved building details.</p></div><span class="status-tag warning">● Registration status shown per building</span></div><div id="twin-buildings" class="twin-building-grid">{% if selected %}{% for building in selected.buildings %}<button class="twin-building status-{{ building.status|lower }}" data-building-id="{{ building.id }}" data-status="{{ building.status }}" style="--x:{{ building.map_x }};--y:{{ building.map_y }}"><span>{{ building.name[:2] }}</span><strong>{{ building.name }}</strong><small>Development demo · {{ building.health_score if building.health_score is not none else 'Unavailable' }} health</small></button>{% endfor %}{% else %}<div class="empty-state">No verified college infrastructure is available.</div>{% endif %}</div></section>
+<div id="building-drawer" class="building-drawer" aria-hidden="true"><div class="drawer-backdrop" onclick="closeBuildingDrawer()"></div><aside><button class="drawer-close" onclick="closeBuildingDrawer()">×</button><p class="eyebrow">Development demo building</p><h2 id="drawer-name">Building</h2><span id="drawer-status" class="status-tag good">● Unavailable</span><p id="drawer-source" class="muted">Data source: Unavailable Data</p><div class="drawer-stats"><div><small>Temperature</small><strong id="drawer-temp">Unavailable</strong></div><div><small>Humidity</small><strong id="drawer-humidity">Unavailable</strong></div><div><small>CO2</small><strong id="drawer-co2">Unavailable</strong></div><div><small>Occupancy</small><strong id="drawer-occupancy">Unavailable</strong></div><div><small>Energy</small><strong id="drawer-energy">Unavailable</strong></div><div><small>Water</small><strong id="drawer-water">Unavailable</strong></div></div><a id="drawer-link" class="primary-button" href="#">View building details ↗</a></aside></div>
+<div id="campus-form-modal" class="campus-form-modal" aria-hidden="true"><div class="drawer-backdrop" onclick="closeCampusForm()"></div><form class="panel campus-form" onsubmit="addCampus(event)"><button type="button" class="drawer-close" onclick="closeCampusForm()">×</button><p class="eyebrow">Administrator workspace</p><h2>Add campus</h2><div class="form-grid"><label>College name<input name="name" required></label><label>University<input name="university"></label><label>Address<input name="address"></label><label>City<input name="city" required></label><label>State<input name="state" required></label><label>Country<input name="country" value="India" required></label><label>Latitude<input name="latitude" type="number" step="any" required></label><label>Longitude<input name="longitude" type="number" step="any" required></label></div><button class="primary-button" type="submit">Add campus</button></form></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+window.CAMPUS_DATA = {{ campuses|tojson }};
+window.SELECTED_CAMPUS = {{ selected|tojson if selected else 'null' }};
+window.IS_ADMINISTRATOR = {{ (session.get('role') == 'Administrator')|tojson }};
+</script>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="{{ url_for('static', filename='js/digital-twin.js') }}"></script>
+{% endblock %}

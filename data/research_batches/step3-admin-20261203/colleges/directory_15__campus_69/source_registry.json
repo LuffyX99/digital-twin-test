@@ -1,0 +1,253 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 69,
+  "college_directory_id": 15,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Christ University",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 69,
+      "canonical_url": "https://christuniversity.in/admission/application-queries",
+      "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+      "college_directory_id": 15,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:53.873014Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+          "discovered_at": "2026-12-03T08:06:53.873014Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "Christ University",
+      "last_checked_at": "2026-12-03T08:09:55.763733Z",
+      "last_discovered_at": "2026-12-03T08:06:53.873014Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "aee7e34a5354d071beffd16a8e2206db37769405fd0007a91759e85d592a687d",
+      "metadata_version": "meta_aee7e34a5354d071beffd16a",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:34.370628Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:53.632581Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "christuniversity.in",
+      "source_id": "src_13922d7d67b69be2fccbb452",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://christuniversity.in/admission/application-queries"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/a37f5da784c28ab2ef3cd1be67903bc81a412394bf34f9005df224f85983c0bc.html",
+      "campus_id": 69,
+      "canonical_url": "https://library.christuniversity.in/christ_library/campus-central.php",
+      "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+      "college_directory_id": 15,
+      "content_sha256": "a37f5da784c28ab2ef3cd1be67903bc81a412394bf34f9005df224f85983c0bc",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:54.003391Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+          "discovered_at": "2026-12-03T08:06:54.003391Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Christ University",
+      "last_checked_at": "2026-12-03T08:07:37.789740Z",
+      "last_discovered_at": "2026-12-03T08:06:54.003391Z",
+      "last_final_url": "https://library.christuniversity.in/christ_library/campus-central.php",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "aee7e34a5354d071beffd16a8e2206db37769405fd0007a91759e85d592a687d",
+      "metadata_version": "meta_aee7e34a5354d071beffd16a",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:36.638848Z",
+          "attempts": 1,
+          "content_sha256": "a37f5da784c28ab2ef3cd1be67903bc81a412394bf34f9005df224f85983c0bc",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://library.christuniversity.in/christ_library/campus-central.php",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "library.christuniversity.in",
+      "source_id": "src_ca9ed4aee6012586ebd5bf4b",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://library.christuniversity.in/christ_library/campus-central.php"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 69,
+      "canonical_url": "https://bkc.christuniversity.in/uploads/activities/EnergyAuditReport-ChristCentralCampus-2024%20%282%29_20251010084459.pdf",
+      "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+      "college_directory_id": 15,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:54.135724Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+          "discovered_at": "2026-12-03T08:06:54.135724Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "Christ University",
+      "last_checked_at": "2026-12-03T08:09:58.000282Z",
+      "last_discovered_at": "2026-12-03T08:06:54.135724Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "f37320688018e36dd585efaccca38e98580ac89f045bc650b9d1b8f320f249ac",
+      "metadata_version": "meta_f37320688018e36dd585efac",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Christ University; directory-linked campuses.id is 69.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:37.849583Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:55.835629Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "bkc.christuniversity.in",
+      "source_id": "src_b18f21ef7126073ba63725aa",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://bkc.christuniversity.in/uploads/activities/EnergyAuditReport-ChristCentralCampus-2024%20%282%29_20251010084459.pdf"
+    }
+  ]
+}

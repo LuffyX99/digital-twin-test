@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://newhorizoncollegeofengineering.in/"
+  ],
+  "review_note": "Official NHCE website identifies the college and Bellandur campus address.",
+  "review_sha256": "58e717d21873ea6dae474784c89e12dbbd7d4c188841e889072746b95090983d",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "newhorizoncollegeofengineering.in",
+  "source_id": "src_a0474ea471a3ee428b682c5e",
+  "source_url": "https://newhorizoncollegeofengineering.in/"
+}

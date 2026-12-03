@@ -1,0 +1,138 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="academic-dashboard faculty-dashboard">
+  <header class="academic-hero">
+    <div>
+      <p class="eyebrow">FACULTY WORKSPACE · {{ academic_dashboard.summary.data_source }}</p>
+      <h1>{{ greeting }}</h1>
+      <p class="muted">{{ academic_dashboard.profile.department }} · {{ academic_dashboard.profile.title }}</p>
+    </div>
+    <div class="academic-profile-card">
+      <span class="academic-avatar">{{ academic_dashboard.profile.name[:1]|upper }}</span>
+      <div><strong>{{ academic_dashboard.profile.name }}</strong><small>{{ academic_dashboard.profile.department }}</small></div>
+    </div>
+  </header>
+
+  <p class="demo-data-note"><strong>DEMO / SIMULATED academic data.</strong> Synthetic classes and student records are separate from verified campus infrastructure.</p>
+
+  <section class="academic-stat-grid" aria-label="Faculty summary">
+    <article class="academic-stat-card"><small>My Classes</small><strong data-faculty-stat="class_count">{{ academic_dashboard.summary.class_count }}</strong><span>Assigned this semester</span></article>
+    <article class="academic-stat-card"><small>Total Students</small><strong data-faculty-stat="student_count">{{ academic_dashboard.summary.student_count }}</strong><span>Across assigned classes</span></article>
+    <article class="academic-stat-card"><small>Present Today</small><strong data-faculty-stat="present_today">{{ academic_dashboard.summary.present_today }}</strong><span>Attendance records</span></article>
+    <article class="academic-stat-card risk-stat"><small>At Risk Students</small><strong data-faculty-stat="at_risk_count">{{ academic_dashboard.summary.at_risk_count }}</strong><span>Attendance below 75%</span></article>
+  </section>
+
+  <div class="academic-content-grid">
+    <section class="academic-panel wide-panel" id="my-classes">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Teaching schedule</p><h2>My Classes</h2></div><span>{{ academic_dashboard.classes|length }} assigned</span></div>
+      <div class="academic-list">
+        {% for item in academic_dashboard.classes %}
+        <article class="faculty-class-card">
+          <div class="faculty-class-heading">
+            <div><strong>{{ item.course_code }} · {{ item.name }}</strong><small>{{ item.schedule.day }} · {{ item.schedule.start_time }}–{{ item.schedule.end_time }} · {{ item.building_name }}, {{ item.room_name }}</small></div>
+            <div class="faculty-class-score"><strong>{{ item.performance }}%</strong><small>Class performance</small></div>
+          </div>
+          <p class="faculty-class-subtitle">{{ item.student_count }} enrolled students · Semester {{ item.semester }}</p>
+        </article>
+        {% else %}<p class="empty-state">No classes are assigned to this profile.</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="academic-panel wide-panel" id="attendance">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Class management</p><h2>Mark Attendance</h2></div><span>Today only</span></div>
+      {% for class_item in academic_dashboard.classes %}
+      <form class="faculty-action-form attendance-form" data-attendance-form data-class-id="{{ class_item.id }}">
+        <h3>{{ class_item.course_code }} · {{ class_item.name }}</h3>
+        {% for student in class_item.students %}
+        <label class="attendance-row">
+          <span>{{ student.name }} <small>{{ student.student_number }} · {{ student.attendance_percentage }}% attendance</small></span>
+          <select name="student-{{ student.id }}" data-student-id="{{ student.id }}" aria-label="Attendance status for {{ student.name }}">
+            <option>Present</option><option>Absent</option><option>Late</option><option>Excused</option>
+          </select>
+        </label>
+        {% else %}<p class="empty-state">No enrolled students.</p>{% endfor %}
+        {% if class_item.students %}<button class="academic-button" type="submit">Save attendance</button>{% endif %}
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+      {% else %}<p class="empty-state">No classes are available for attendance.</p>{% endfor %}
+    </section>
+
+    <section class="academic-panel" id="student-roster">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Student support</p><h2>At Risk Students</h2></div><span>{{ academic_dashboard.at_risk_students|length }}</span></div>
+      <div class="academic-list">
+        {% for student in academic_dashboard.at_risk_students %}
+        <article class="faculty-risk-card">
+          <div><strong>{{ student.name }}</strong><small>{{ student.course }} · {{ student.attendance_percentage }}% attendance</small></div>
+          <form class="faculty-action-form suggestion-form" data-student-id="{{ student.id }}">
+            <label>Guidance<textarea name="message" rows="2" maxlength="1000" placeholder="Add a supportive suggestion" required></textarea></label>
+            <button class="academic-button secondary" type="submit">Send guidance</button>
+            <p class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+        {% else %}<p class="empty-state">No students are currently below the attendance threshold.</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="academic-panel" id="performance">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Learning outcomes</p><h2>Class Performance Overview</h2></div></div>
+      <div id="faculty-performance-chart" class="academic-chart" role="img" aria-label="Semester-wise class performance chart"></div>
+    </section>
+
+    <section class="academic-panel" id="assignments">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Coursework</p><h2>Assignments</h2></div></div>
+      <form class="faculty-action-form" id="faculty-assignment-form">
+        <label>Class<select name="class_id" required>{% for item in academic_dashboard.classes %}<option value="{{ item.id }}">{{ item.course_code }} · {{ item.name }}</option>{% endfor %}</select></label>
+        <label>Assignment title<input name="title" maxlength="120" required></label>
+        <label>Description<textarea name="description" rows="3" maxlength="2000"></textarea></label>
+        <label>Due date and time<input name="due_at" type="datetime-local" required></label>
+        <button class="academic-button" type="submit">Create assignment</button>
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <div class="academic-list compact-list">
+        {% for item in academic_dashboard.recent_assignments %}
+        <article class="academic-list-row"><div><strong>{{ item.title }}</strong><small>Due {{ item.due_at[:10] }}</small></div></article>
+        {% else %}<p class="empty-state">No assignments have been created.</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="academic-panel" id="announcements">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Communication</p><h2>Send Announcement</h2></div></div>
+      <form class="faculty-action-form" id="faculty-announcement-form">
+        <label>Message<textarea name="message" rows="4" maxlength="1000" placeholder="Share an announcement with students" required></textarea></label>
+        <button class="academic-button" type="submit">Send to students</button>
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="academic-panel">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Recent activity</p><h2>Class Activity</h2></div></div>
+      <div class="academic-list">
+        {% for item in academic_dashboard.recent_attendance %}
+        <article class="academic-list-row"><div><strong>{{ item.status }} · {{ item.student_number }}</strong><small>{{ item.session_date }} · {{ item.data_source or 'Demo academic record' }}</small></div></article>
+        {% else %}<p class="empty-state">No attendance activity recorded.</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="academic-panel">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Campus facilities</p><h2>Campus Overview</h2></div></div>
+      <div class="academic-list">
+        {% for item in academic_dashboard.campus_facilities %}
+        <article class="academic-list-row"><div><strong>{{ item.name }}</strong><small>{{ item.facility_type }} · {{ item.status }}</small></div></article>
+        {% else %}<p class="empty-state">No campus facilities have been linked.</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="academic-panel" id="alerts">
+      <div class="academic-panel-heading"><div><p class="eyebrow">Relevant alerts</p><h2>Campus Notifications</h2></div></div>
+      <div class="academic-list">
+        {% for item in notifications %}
+        <article class="academic-list-row"><div><strong>{{ item.message }}</strong><small>{{ item.created_at|replace('T', ' ') }}</small></div></article>
+        {% else %}<p class="empty-state">No alerts or announcements at this time.</p>{% endfor %}
+      </div>
+    </section>
+  </div>
+  <p id="academic-dashboard-updated" class="academic-updated" role="status">DEMO / SIMULATED · Loaded from the campus database.</p>
+</section>
+<script>window.ACADEMIC_DASHBOARD={{ academic_dashboard|tojson }};</script>
+<script defer src="{{ url_for('static', filename='js/academic-dashboards.js') }}"></script>
+{% endblock %}

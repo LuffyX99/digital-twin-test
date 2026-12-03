@@ -1,0 +1,321 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 5,
+  "college_directory_id": 2,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "R.V. College of Engineering",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 5,
+      "canonical_url": "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf",
+      "classification_evidence": "Official RVCE-hosted AICTE mandatory disclosure identifies R.V. College of Engineering and its RV Vidyaniketan Post address.",
+      "college_directory_id": 2,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:07:33.557339Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official RVCE-hosted AICTE mandatory disclosure identifies R.V. College of Engineering and its RV Vidyaniketan Post address.",
+          "discovered_at": "2026-12-03T07:07:33.557339Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_denied",
+        "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf.",
+        "retryable": false
+      },
+      "institution_name": "R.V. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:36.866528Z",
+      "last_discovered_at": "2026-12-03T07:07:33.557339Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "7d049850398dc890b8e2f436f49c6477e31b3819b2b546ff716d914141c00c02",
+      "metadata_version": "meta_7d049850398dc890b8e2f436",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official RVCE-hosted AICTE mandatory disclosure identifies R.V. College of Engineering and its RV Vidyaniketan Post address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:55.383238Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:35.104989Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:35.911923Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "rvce.edu.in",
+      "source_id": "src_ac1d8c6c9c3afba55ab25324",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 5,
+      "canonical_url": "https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 2,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.269395Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.269395Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_denied",
+        "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf.",
+        "retryable": false
+      },
+      "institution_name": "R.V. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:36.928915Z",
+      "last_discovered_at": "2026-12-03T07:11:22.269395Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:56.997738Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:36.439651Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:36.927787Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "rvce.edu.in",
+      "source_id": "src_ad5de53bbfa08415b5474092",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 5,
+      "canonical_url": "https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 2,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:11:22.365687Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:22.365687Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_denied",
+        "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf.",
+        "retryable": false
+      },
+      "institution_name": "R.V. College of Engineering",
+      "last_checked_at": "2026-12-03T08:08:36.991866Z",
+      "last_discovered_at": "2026-12-03T07:11:22.365687Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "751f1e0f4249616169f3c312720e1e58d584be846507344b0d55c2bba42ac9f7",
+      "metadata_version": "meta_751f1e0f4249616169f3c312",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:14:59.038267Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:36.497576Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:36.990714Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "rvce.edu.in",
+      "source_id": "src_aea9db7aec8040b323b296aa",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf"
+    }
+  ]
+}

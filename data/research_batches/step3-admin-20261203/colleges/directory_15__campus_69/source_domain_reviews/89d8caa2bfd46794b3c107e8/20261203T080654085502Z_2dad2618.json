@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 69,
+  "college_directory_id": 15,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://library.christuniversity.in/christ_library/campus-central.php"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "88c331bda19b9c4a4ba7e0433a3b45995c49ad131caab6c5729e39c514982957",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "library.christuniversity.in",
+  "source_id": "src_ca9ed4aee6012586ebd5bf4b",
+  "source_url": "https://library.christuniversity.in/christ_library/campus-central.php"
+}

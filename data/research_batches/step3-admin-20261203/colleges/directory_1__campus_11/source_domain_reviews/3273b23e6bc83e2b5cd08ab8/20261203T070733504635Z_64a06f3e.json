@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 11,
+  "college_directory_id": 1,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sirmvit.edu/contact-us/"
+  ],
+  "review_note": "Official institute contact page identifies Sir MVIT and its Hunasamaranahalli campus address.",
+  "review_sha256": "cb546c465e7586d09d34a4632ed3e2b60585920677e552052c3215b10e07412b",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sirmvit.edu",
+  "source_id": "src_224ef437c697ab30f5ec3e6f",
+  "source_url": "https://www.sirmvit.edu/contact-us/"
+}

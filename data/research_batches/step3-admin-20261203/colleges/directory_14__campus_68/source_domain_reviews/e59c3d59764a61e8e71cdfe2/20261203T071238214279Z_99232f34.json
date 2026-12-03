@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 68,
+  "college_directory_id": 14,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.iiitb.ac.in/recreation-and-sports"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "da6ec64dbd2b2ab5668dc41c86177fa09504416eba68b71b9407e2fe62ee7c41",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.iiitb.ac.in",
+  "source_id": "src_5112501f132f87293ea33ede",
+  "source_url": "https://www.iiitb.ac.in/recreation-and-sports"
+}

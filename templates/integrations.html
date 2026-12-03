@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <p class="eyebrow">Administrator · source configuration</p>
+    <h1>Data integration</h1>
+    <p class="muted">Connection state reflects configured credentials and verified, fresh sensor records; no readings are generated here.</p>
+  </div>
+</section>
+{% if integration_status.fresh_sensors %}
+<section class="panel" role="status">
+  <strong>Authorized sensor data connected.</strong>
+  {{ integration_status.fresh_sensors }} fresh sensor(s) are reporting.
+</section>
+{% else %}
+<section class="panel college-source-warning" role="status">
+  <strong>LIVE DATA SOURCE NOT CONNECTED.</strong>
+  No fresh readings from an authorized sensor were found. Monitoring values and device states remain unavailable.
+</section>
+{% endif %}
+<section class="metric-grid">
+  <div class="metric-card accent">
+    <div class="metric-top"><span>Sensor connection</span><b>⌁</b></div>
+    <strong>{{ integration_status.sensor_status }}</strong>
+    <small>{{ integration_status.fresh_sensors }} fresh · {{ integration_status.stale_sensors }} stale · {{ integration_status.authorized_sensors }} authorized</small>
+  </div>
+  <div class="metric-card">
+    <div class="metric-top"><span>HTTP ingestion</span><b>↗</b></div>
+    <strong>{{ 'Enabled' if integration_status.ingestion_enabled else 'Not configured' }}</strong>
+    <small>Bearer-token protected</small>
+  </div>
+  <div class="metric-card">
+    <div class="metric-top"><span>MQTT</span><b>⌁</b></div>
+    <strong>{{ integration_status.mqtt.status|title }}</strong>
+    <small>{{ 'Enabled' if integration_status.mqtt.enabled else 'Disabled' }} · host {{ 'configured' if integration_status.mqtt.host_configured else 'not configured' }}</small>
+  </div>
+  <div class="metric-card">
+    <div class="metric-top"><span>Email notifications</span><b>✉</b></div>
+    <strong>{{ integration_status.email.status }}</strong>
+    <small>SMTP settings are read from server environment</small>
+  </div>
+</section>
+<section class="panel">
+  <div class="panel-head">
+    <div><p class="eyebrow">Connection setup</p><h2>Connect an authorized source</h2></div>
+    <span class="muted">Stale after {{ integration_status.stale_after_seconds }} seconds</span>
+  </div>
+  <ol class="integration-steps">
+    <li>Obtain written authorization and a verified college ID, building ID, and room ID. Add official HTTPS source URLs and mark the campus, building, and room as verified before registering sensors.</li>
+    <li>Register each sensor first through the administrator-only <code>POST /api/sensors/register</code> endpoint, using its permanent unique key and verified college, building, room, and sensor type. Registration creates an offline record without inventing a reading.</li>
+    <li>Set a strong <code>SENSOR_INGEST_TOKEN</code> in the server environment. Keep the token secret; never place it in browser code or commit it to the repository.</li>
+    <li>For HTTP ingestion, send authenticated JSON to <code>POST /api/sensors/ingest</code>. Required fields: <code>sensor_key</code>, <code>college_entity_id</code>, <code>building_id</code>, <code>room_id</code>, <code>sensor_type</code>, and numeric <code>value</code>. Unregistered sensors and location mismatches are rejected.</li>
+    <li>For MQTT, configure <code>MQTT_ENABLED=true</code>, <code>MQTT_HOST</code>, optional port/TLS and broker credentials, and a topic matching <code>MQTT_TOPIC</code>. MQTT messages use the same validated JSON payload and authorization policy.</li>
+    <li>Restart Flask after changing environment variables. This page reports connection status; it does not save credentials or create simulated readings.</li>
+  </ol>
+  <div class="panel-head"><div><p class="eyebrow">Other integrations</p><h2>Current source limitations</h2></div></div>
+  <p><strong>College search:</strong> {{ integration_status.college_directory }}</p>
+  <p><strong>Email:</strong> Configure <code>SMTP_HOST</code>, <code>SMTP_PORT</code>, <code>SMTP_FROM</code>, and optional SMTP credentials in the server environment.</p>
+  <p><strong>Actuator control:</strong> No authorized device-control integration is configured. Commands are rejected rather than simulated.</p>
+</section>
+{% endblock %}

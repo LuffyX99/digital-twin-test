@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 72,
+  "college_directory_id": 20,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://nmkrv.edu.in/wp-content/uploads/2023/08/Infrastructure-Facilities.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "752ffff6279dd478e0f98af82751cbdee83a9a5b222a1edc7f0e844a4fb14654",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "nmkrv.edu.in",
+  "source_id": "src_9424f429b4d3b6453446e4ae",
+  "source_url": "https://nmkrv.edu.in/wp-content/uploads/2023/08/Infrastructure-Facilities.pdf"
+}

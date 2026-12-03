@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 69,
+  "college_directory_id": 15,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://christuniversity.in/admission/application-queries"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "040332b38b741bbb610158587e129efa3ea57ecc105403a6dc46e9e7b9558031",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "christuniversity.in",
+  "source_id": "src_13922d7d67b69be2fccbb452",
+  "source_url": "https://christuniversity.in/admission/application-queries"
+}

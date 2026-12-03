@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.bmsce.ac.in/home/About-BMSET-Hostels"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "3874cd253ae04281927d13cc0a1c531a6e335117291f9734d1c318d3fa4472fe",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.bmsce.ac.in",
+  "source_id": "src_8e02d7060c3b38ed0d988aec",
+  "source_url": "https://www.bmsce.ac.in/home/About-BMSET-Hostels"
+}

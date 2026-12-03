@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://information-science-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "b91390a9cae7416223c231ae3416e2dd8d2570cb3e571b4950520a72b6e9efff",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "information-science-engineering.newhorizoncollegeofengineering.in",
+  "source_id": "src_f02eabdfe4d39b12cf75e676",
+  "source_url": "https://information-science-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+}

@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 68,
+  "college_directory_id": 14,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.iiitb.ac.in/includefiles/userfiles/files/SquareOne%20Brochure%20%281%29_compressed%20%281%29.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "d15ebb8958f138989e512f1aaea5a172dc08d5f3b812d8f115252710c6b2f747",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.iiitb.ac.in",
+  "source_id": "src_db9fa0909751a1f3bdaf0e63",
+  "source_url": "https://www.iiitb.ac.in/includefiles/userfiles/files/SquareOne%20Brochure%20%281%29_compressed%20%281%29.pdf"
+}

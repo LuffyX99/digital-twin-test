@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 63,
+  "college_directory_id": 9,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://engg.cambridge.edu.in/cse_infrastructure/"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "22e55b380c4db2c3e5d878a79c431101ee772c0007b09c52bf5246fd814acb71",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "engg.cambridge.edu.in",
+  "source_id": "src_5fde78f0d8bb8b51ce498c92",
+  "source_url": "https://engg.cambridge.edu.in/cse_infrastructure/"
+}

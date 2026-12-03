@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.lock
+.venv/
+.env
+instance/
+database/*.db
+.pytest_cache/
+.vscode/
+.DS_Store
+data/research_batches/**/source_cache/

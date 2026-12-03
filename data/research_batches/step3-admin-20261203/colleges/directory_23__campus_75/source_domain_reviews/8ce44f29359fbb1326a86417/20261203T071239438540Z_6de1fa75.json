@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 75,
+  "college_directory_id": 23,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.mesacs.in/infrastructure/introduction"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "2c99c1281014a6e4ac939596acf0c490f2b4f43bee4a51de0e85ab2ba246e449",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.mesacs.in",
+  "source_id": "src_5ad46e428cdb9410704bc8ed",
+  "source_url": "https://www.mesacs.in/infrastructure/introduction"
+}

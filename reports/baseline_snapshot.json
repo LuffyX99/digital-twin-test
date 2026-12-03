@@ -1,0 +1,302 @@
+{
+  "captured_at_utc": "2026-12-03T06:16:40.820288+00:00",
+  "collections": {
+    "academic_classes": {
+      "campus_id_counts": {
+        "58": 2
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 2
+    },
+    "academic_suggestions": {
+      "campus_id_counts": {
+        "58": 2
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 2
+    },
+    "alerts": {
+      "campus_id_counts": {
+        "58": 5897
+      },
+      "missing_campus_id": 32,
+      "null_campus_id": 0,
+      "total": 5929
+    },
+    "assignment_submissions": {
+      "campus_id_counts": {
+        "58": 4
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 4
+    },
+    "assignments": {
+      "campus_id_counts": {
+        "58": 4
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 4
+    },
+    "attendance": {
+      "campus_id_counts": {
+        "58": 140
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 140
+    },
+    "buildings": {
+      "campus_id_counts": {
+        "1": 10,
+        "10": 10,
+        "2": 10,
+        "3": 10,
+        "35": 1,
+        "4": 10,
+        "5": 10,
+        "58": 3,
+        "6": 20,
+        "61": 1,
+        "7": 10,
+        "8": 10,
+        "9": 10
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 115
+    },
+    "campus_facilities": {
+      "campus_id_counts": {
+        "58": 2
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 2
+    },
+    "campuses": {
+      "campus_id_counts": {},
+      "missing_campus_id": 75,
+      "null_campus_id": 0,
+      "total": 75
+    },
+    "class_enrollments": {
+      "campus_id_counts": {
+        "58": 7
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 7
+    },
+    "college_directory": {
+      "campus_id_counts": {
+        "11": 1,
+        "45": 1,
+        "46": 1,
+        "5": 1,
+        "51": 1,
+        "59": 1,
+        "6": 1,
+        "60": 1,
+        "61": 1,
+        "62": 1,
+        "63": 1,
+        "64": 1,
+        "65": 1,
+        "66": 1,
+        "67": 1,
+        "68": 1,
+        "69": 1,
+        "70": 1,
+        "71": 1,
+        "72": 1,
+        "73": 1,
+        "74": 1,
+        "75": 1,
+        "9": 1
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 24
+    },
+    "counters": {
+      "campus_id_counts": {},
+      "missing_campus_id": 27,
+      "null_campus_id": 0,
+      "total": 27
+    },
+    "data_sources": {
+      "campus_id_counts": {},
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 0
+    },
+    "departments": {
+      "campus_id_counts": {
+        "58": 1
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 1
+    },
+    "energy_consumption": {
+      "campus_id_counts": {},
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 0
+    },
+    "equipment": {
+      "campus_id_counts": {
+        "58": 70
+      },
+      "missing_campus_id": 200,
+      "null_campus_id": 0,
+      "total": 270
+    },
+    "exam_results": {
+      "campus_id_counts": {
+        "58": 32
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 32
+    },
+    "facility_issues": {
+      "campus_id_counts": {},
+      "missing_campus_id": 5,
+      "null_campus_id": 0,
+      "total": 5
+    },
+    "faculty": {
+      "campus_id_counts": {
+        "58": 1
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 1
+    },
+    "floors": {
+      "campus_id_counts": {
+        "58": 5,
+        "6": 36,
+        "61": 1
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 42
+    },
+    "maintenance_events": {
+      "campus_id_counts": {},
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 0
+    },
+    "maintenance_predictions": {
+      "campus_id_counts": {},
+      "missing_campus_id": 160,
+      "null_campus_id": 0,
+      "total": 160
+    },
+    "maintenance_requests": {
+      "campus_id_counts": {
+        "58": 2
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 2
+    },
+    "migrations": {
+      "campus_id_counts": {},
+      "missing_campus_id": 4,
+      "null_campus_id": 0,
+      "total": 4
+    },
+    "project_info": {
+      "campus_id_counts": {},
+      "missing_campus_id": 1,
+      "null_campus_id": 0,
+      "total": 1
+    },
+    "rooms": {
+      "campus_id_counts": {
+        "58": 10,
+        "6": 1
+      },
+      "missing_campus_id": 270,
+      "null_campus_id": 0,
+      "total": 281
+    },
+    "security_devices": {
+      "campus_id_counts": {
+        "58": 3
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 3
+    },
+    "security_events": {
+      "campus_id_counts": {
+        "58": 1
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 1
+    },
+    "security_incidents": {
+      "campus_id_counts": {
+        "58": 1
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 1
+    },
+    "sensor_readings": {
+      "campus_id_counts": {
+        "58": 5000
+      },
+      "missing_campus_id": 619110,
+      "null_campus_id": 0,
+      "total": 624110
+    },
+    "sensors": {
+      "campus_id_counts": {
+        "58": 70
+      },
+      "missing_campus_id": 2700,
+      "null_campus_id": 0,
+      "total": 2770
+    },
+    "students": {
+      "campus_id_counts": {
+        "58": 4
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 4
+    },
+    "timetables": {
+      "campus_id_counts": {
+        "58": 2
+      },
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 2
+    },
+    "users": {
+      "campus_id_counts": {},
+      "missing_campus_id": 6,
+      "null_campus_id": 0,
+      "total": 6
+    },
+    "water_consumption": {
+      "campus_id_counts": {},
+      "missing_campus_id": 0,
+      "null_campus_id": 0,
+      "total": 0
+    }
+  },
+  "database": "smart_campus"
+}

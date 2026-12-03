@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 71,
+  "college_directory_id": 18,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://ftp.sju.edu.in/services/sju-campus-facilities"
+  ],
+  "review_note": "Source is on the official institutional domain or government regulator domain. Use only source-stated campus facts; no inferred physical parent links.",
+  "review_sha256": "3d695bdb89571e218c2602c1031fd74ec88be25c5658d7961684eb8d8bec48a3",
+  "reviewed_at": "2026-12-03T08:12:40.649496Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "ftp.sju.edu.in",
+  "source_id": "src_f524245d802fae94baa8b927",
+  "source_url": "https://ftp.sju.edu.in/services/sju-campus-facilities"
+}

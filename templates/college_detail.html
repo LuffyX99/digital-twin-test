@@ -1,0 +1,161 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/colleges.css') }}">
+
+<section class="page-head college-detail-head">
+  <div>
+    <a class="back-link" href="{{ url_for('dashboard') }}">← Dashboard</a>
+    <p class="eyebrow">Multi-College Digital Twin</p>
+    <h1>{{ college.name }}</h1>
+    <p class="muted">
+      {{ college.address or 'Address not available' }},
+      {{ college.city or '' }},
+      {{ college.state or '' }},
+      {{ college.country or '' }}
+    </p>
+    {% if college.id is defined %}
+    <a class="primary-button" href="{{ url_for('bengaluru_map') }}?college_id={{ college.id }}">View Campus on 3D Map</a>
+    {% endif %}
+  </div>
+</section>
+
+<section class="college-detail">
+  <div class="college-detail-content">
+
+    <section>
+      <p class="eyebrow">Institution Information</p>
+      <h2>{{ college.name }}</h2>
+      <p><strong>University:</strong> {{ college.university or 'Information Not Available' }}</p>
+      <p><strong>City:</strong> {{ college.city or 'Information Not Available' }}</p>
+      <p><strong>State:</strong> {{ college.state or 'Information Not Available' }}</p>
+      <p><strong>Country:</strong> {{ college.country or 'India' }}</p>
+      <p><strong>Established:</strong> {{ college.established_year or 'Information Not Available' }}</p>
+
+      {% if college.website %}
+      <p><strong>Official Website:</strong>
+        <a href="{{ college.website }}" target="_blank" rel="noopener noreferrer">
+          Visit College Website ↗
+        </a>
+      </p>
+      {% endif %}
+    </section>
+
+    <section class="college-infrastructure">
+      <p class="eyebrow">Infrastructure Information</p>
+      <h2>Campus Infrastructure</h2>
+      {% if metrics is defined %}
+      <p>Total buildings: {{ metrics.buildings }}</p>
+      <p>Total floors: {{ metrics.floors }}</p>
+      <p>Total rooms: {{ metrics.rooms }}</p>
+      <p>Total equipment: {{ metrics.equipment }}</p>
+      <p>Connected devices: {{ metrics.connected_devices }}</p>
+      <p>Active alerts: {{ metrics.alerts }}</p>
+      <p>Pending maintenance: {{ metrics.pending_maintenance }}</p>
+      <p>Completed maintenance: {{ metrics.completed_maintenance }}</p>
+      {% else %}
+      <p>Total buildings:
+        {{ college.total_buildings if college.total_buildings is defined else 'Data Not Available' }}
+      </p>
+      {% endif %}
+      <p>Building details:
+        {{ college.building_information or 'Not independently verified' }}
+      </p>
+      <p>3D Digital Twin:
+        {{ 'Available' if verified_buildings else 'Not Connected' }}
+      </p>
+    </section>
+
+    <section class="college-infrastructure">
+      <p class="eyebrow">Real-Time Monitoring</p>
+      <h2>Smart Campus Monitoring</h2>
+      <p>Authorized live sensors: {{ live_sensor_count }}</p>
+      <p class="sensor-unavailable">
+        {% if live_sensor_count > 0 %}
+          Authorized sensor data connected.
+        {% else %}
+          Live Sensor Data Unavailable – No Authorized Sensor Connection.
+        {% endif %}
+      </p>
+      <p>Water leakage, fire, smoke, electricity and equipment monitoring
+        require verified, authorized sensor connections.
+      </p>
+    </section>
+
+    <section class="college-infrastructure">
+      <p class="eyebrow">Data Verification</p>
+      <p>Institution status:
+        {{ college.verification_status or 'Not independently verified' }}
+      </p>
+      <p>College ID: {{ college.college_id or 'Not assigned' }}</p>
+      <p>Data source:
+        {{ college.data_source or college.source or 'Unavailable' }}
+      </p>
+      {% if college.location_source_url %}
+      <p><a href="{{ college.location_source_url }}" target="_blank" rel="noopener noreferrer">View location source ↗</a></p>
+      {% endif %}
+    </section>
+
+    {% if session.get('role') == 'Administrator' %}
+    <section id="infrastructure-editor" class="college-infrastructure infrastructure-editor" data-campus-id="{{ college.id }}">
+      <p class="eyebrow">ADMINISTRATION</p>
+      <h2>Register Campus Infrastructure</h2>
+      <p>These forms save records to MongoDB. Entries are labeled Admin Registered, not presented as independently verified.</p>
+      <p id="infrastructure-editor-status" role="status" aria-live="polite">Loading registered infrastructure…</p>
+      <div class="infrastructure-forms">
+        <form data-infrastructure-form="building">
+          <h3>Add Building</h3>
+          <label>Building name<input name="name" maxlength="120" required></label>
+          <label>Category<input name="category" maxlength="80" placeholder="Optional; leave blank if unavailable"></label>
+          <button class="primary-button" type="submit">Save Building</button>
+        </form>
+        <form data-infrastructure-form="floor">
+          <h3>Add Floor</h3>
+          <label>Building<select name="building_id" data-building-select required></select></label>
+          <label>Floor number<input name="floor_number" type="number" step="1" required></label>
+          <label>Floor label<input name="name" maxlength="80" placeholder="Optional; leave blank if unavailable"></label>
+          <button class="primary-button" type="submit">Save Floor</button>
+        </form>
+        <form data-infrastructure-form="room">
+          <h3>Add Room</h3>
+          <label>Building<select name="building_id" data-building-select required></select></label>
+          <label>Floor<select name="floor_id" data-floor-select></select></label>
+          <label>Room name/number<input name="name" maxlength="100" required></label>
+          <label>Room type<input name="room_type" maxlength="80"></label>
+          <label>Capacity<input name="capacity" type="number" min="1" step="1"></label>
+          <button class="primary-button" type="submit">Save Room</button>
+        </form>
+        <form data-infrastructure-form="equipment">
+          <h3>Register Equipment</h3>
+          <label>Building<select name="building_id" data-building-select required></select></label>
+          <label>Room<select name="room_id" data-room-select></select></label>
+          <label>Equipment name<input name="name" maxlength="120" required></label>
+          <label>Equipment type<input name="equipment_type" maxlength="80" required></label>
+          <button class="primary-button" type="submit">Save Equipment</button>
+        </form>
+        <form data-infrastructure-form="facility">
+          <h3>Register Campus Facility</h3>
+          <label>Facility name<input name="name" maxlength="120" required></label>
+          <label>Facility type<input name="facility_type" maxlength="80" placeholder="Library, sports, dining" required></label>
+          <label>Building (optional)<select name="building_id" data-building-select data-optional-building></select></label>
+          <button class="primary-button" type="submit">Save Facility</button>
+        </form>
+      </div>
+      <section class="infrastructure-inventory" aria-labelledby="registered-infrastructure-heading">
+        <h3 id="registered-infrastructure-heading">Registered infrastructure</h3>
+        <p class="muted">Saved records are shown here after MongoDB confirms the registration. They remain labelled Admin Registered until independently verified.</p>
+        <div id="registered-infrastructure-list" data-infrastructure-list aria-live="polite">Loading records…</div>
+      </section>
+      <section class="infrastructure-device-readiness" aria-labelledby="device-readiness-heading">
+        <h3 id="device-readiness-heading">IoT device readiness</h3>
+        <p><strong>Current state:</strong> No physical sensors or external device source has been connected. Device readings will remain unavailable until an authorized source sends real telemetry.</p>
+        <p>After hardware is available, configure the protected ingestion token and connect sensors to verified building and room records.</p>
+        <a class="primary-button" href="{{ url_for('section_page', section='settings') }}">View IoT integration instructions</a>
+      </section>
+    </section>
+    {% endif %}
+  </div>
+</section>
+{% if session.get('role') == 'Administrator' %}
+<script src="{{ url_for('static', filename='js/campus-infrastructure.js') }}" defer></script>
+{% endif %}
+{% endblock %}

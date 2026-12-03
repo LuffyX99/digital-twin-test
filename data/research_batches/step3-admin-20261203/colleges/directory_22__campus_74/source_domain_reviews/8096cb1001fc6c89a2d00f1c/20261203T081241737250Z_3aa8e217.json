@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 74,
+  "college_directory_id": 22,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.ugc.gov.in/colleges/Autonomous_Colleges_list"
+  ],
+  "review_note": "Source is on the official institutional domain or government regulator domain. Use only source-stated campus facts; no inferred physical parent links.",
+  "review_sha256": "9409b209cd9daa05d41553e5aa6fa79f2e4c4095c70109296eee039034d36f58",
+  "reviewed_at": "2026-12-03T08:12:40.649496Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.ugc.gov.in",
+  "source_id": "src_acbe973ec558fa5cd00ad146",
+  "source_url": "https://www.ugc.gov.in/colleges/Autonomous_Colleges_list"
+}

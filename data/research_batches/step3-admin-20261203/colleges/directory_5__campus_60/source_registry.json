@@ -1,0 +1,436 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 60,
+  "college_directory_id": 5,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "PES University",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 60,
+      "canonical_url": "https://pes.edu/contact/",
+      "classification_evidence": "Official source page checked for PES University; directory-linked campuses.id is 60.",
+      "college_directory_id": 5,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:52.889986Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for PES University; directory-linked campuses.id is 60.",
+          "discovered_at": "2026-12-03T08:06:52.889986Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "PES University",
+      "last_checked_at": "2026-12-03T08:08:57.952508Z",
+      "last_discovered_at": "2026-12-03T08:06:52.889986Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "33e773c281d8f0aa52df30c896e097361a2b982ae838b83f4289fc2fdae02e98",
+      "metadata_version": "meta_33e773c281d8f0aa52df30c8",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for PES University; directory-linked campuses.id is 60.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:22.233651Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:55.775011Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "pes.edu",
+      "source_id": "src_c575935f881ff87709369fa9",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://pes.edu/contact/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 60,
+      "canonical_url": "https://pes.edu/wp-content/uploads/2025/09/PROFILE_OF_PES_UNIVERSITY.pdf",
+      "classification_evidence": "Official source page checked for PES University; directory-linked campuses.id is 60.",
+      "college_directory_id": 5,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:06:53.019679Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for PES University; directory-linked campuses.id is 60.",
+          "discovered_at": "2026-12-03T08:06:53.019679Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "PES University",
+      "last_checked_at": "2026-12-03T08:09:01.186609Z",
+      "last_discovered_at": "2026-12-03T08:06:53.019679Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "b7034e109939a7ca5c72a471fcd3542966117a19e5968145f550527f664ca7b0",
+      "metadata_version": "meta_b7034e109939a7ca5c72a471",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for PES University; directory-linked campuses.id is 60.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:07:24.530510Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:58.027997Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "pes.edu",
+      "source_id": "src_8aed3ba359abd444c54335bc",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://pes.edu/wp-content/uploads/2025/09/PROFILE_OF_PES_UNIVERSITY.pdf"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/f86af8ff4c90d124c50b7f43a4a93a68baaaeddd13d7f1704638aa3e16a6cbd1.html",
+      "campus_id": 60,
+      "canonical_url": "https://arch.pes.edu/",
+      "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+      "college_directory_id": 5,
+      "content_sha256": "f86af8ff4c90d124c50b7f43a4a93a68baaaeddd13d7f1704638aa3e16a6cbd1",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:12:40.708656Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+          "discovered_at": "2026-12-03T08:12:40.708656Z",
+          "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "PES University",
+      "last_checked_at": "2026-12-03T08:13:25.886032Z",
+      "last_discovered_at": "2026-12-03T08:12:40.708656Z",
+      "last_final_url": "https://arch.pes.edu/",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "d30f62e61d67eb6d0794935c3844bb313e58058eb5ecb26a7ea292d844a73fa0",
+      "metadata_version": "meta_d30f62e61d67eb6d0794935c",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:12:42.453377Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:13:23.846987Z",
+          "attempts": 1,
+          "content_sha256": "f86af8ff4c90d124c50b7f43a4a93a68baaaeddd13d7f1704638aa3e16a6cbd1",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://arch.pes.edu/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "arch.pes.edu",
+      "source_id": "src_305c7dc1759963761d8ee1e8",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://arch.pes.edu/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/26eccc0b6e427e18971e627bfd1cfc9a8d7184d7696772fa01fbc0405ebd716f.html",
+      "campus_id": 60,
+      "canonical_url": "https://cs.pes.edu/",
+      "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+      "college_directory_id": 5,
+      "content_sha256": "26eccc0b6e427e18971e627bfd1cfc9a8d7184d7696772fa01fbc0405ebd716f",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:12:40.862658Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+          "discovered_at": "2026-12-03T08:12:40.862658Z",
+          "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "PES University",
+      "last_checked_at": "2026-12-03T08:13:29.031545Z",
+      "last_discovered_at": "2026-12-03T08:12:40.862658Z",
+      "last_final_url": "https://cs.pes.edu/",
+      "last_http_status": 200,
+      "last_modified_date": "Sat, 03 Oct 2026 07:43:35 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "d30f62e61d67eb6d0794935c3844bb313e58058eb5ecb26a7ea292d844a73fa0",
+      "metadata_version": "meta_d30f62e61d67eb6d0794935c",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:12:44.883059Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:13:25.949182Z",
+          "attempts": 1,
+          "content_sha256": "26eccc0b6e427e18971e627bfd1cfc9a8d7184d7696772fa01fbc0405ebd716f",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://cs.pes.edu/",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "cs.pes.edu",
+      "source_id": "src_3fd6270f971f1fdd1fbbe762",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://cs.pes.edu/"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 60,
+      "canonical_url": "https://pes.edu/infrastructure/",
+      "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+      "college_directory_id": 5,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T08:12:41.016310Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+          "discovered_at": "2026-12-03T08:12:41.016310Z",
+          "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_infrastructure_or_regulatory_publication",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "robots_unavailable",
+        "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+        "retryable": true
+      },
+      "institution_name": "PES University",
+      "last_checked_at": "2026-12-03T08:13:31.228706Z",
+      "last_discovered_at": "2026-12-03T08:12:41.016310Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "d30f62e61d67eb6d0794935c3844bb313e58058eb5ecb26a7ea292d844a73fa0",
+      "metadata_version": "meta_d30f62e61d67eb6d0794935c",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source for directory 5; mapped campus ID 60",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:12:47.284114Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:13:29.094938Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "blocked_robots",
+      "source_domain": "pes.edu",
+      "source_id": "src_992d92a14ef016704a894bd4",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://pes.edu/infrastructure/"
+    }
+  ]
+}

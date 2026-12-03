@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/insights.css') }}">
+<section class="page-head">
+  <div><p class="eyebrow">Operational telemetry · source labeled</p><h1>IoT monitoring</h1><p class="muted">Stored readings retain their source label. Legacy development readings are never counted as live sensor data.</p></div>
+  <span id="monitoring-updated" class="status-tag warning">● {{ integration_status.sensor_status }}</span>
+</section>
+<section class="panel monitoring-filters">
+  <label>Building<select id="monitor-building"><option value="">All buildings</option>{% for building in buildings %}<option value="{{ building.id }}">{{ building.name }}</option>{% endfor %}</select></label>
+  <label>Sensor<select id="monitor-type"><option value="">All sensor types</option><option>Temperature</option><option>Humidity</option><option>Air Quality</option><option>CO2</option><option>Electricity</option><option>Water</option><option>Occupancy</option></select></label>
+  <label>Data source<select id="monitor-source"><option value="">All stored sources</option><option value="Real">Authorized real sensors</option><option value="Simulated">Legacy development simulator</option></select></label>
+  <label>From<input id="monitor-start" type="date"></label><label>To<input id="monitor-end" type="date"></label>
+  <button id="monitor-apply" class="primary-button" type="button">Apply filters</button>
+</section>
+<section class="panel monitoring-chart-panel">
+  <div class="panel-head"><div><p class="eyebrow">Sensor history</p><h2>Readings over time</h2></div><span class="muted">Last 1,000 matching samples</span></div>
+  <div id="monitoring-chart" class="chart"></div>
+</section>
+<section class="panel monitoring-table-panel">
+  <div class="panel-head"><div><p class="eyebrow">Stored readings</p><h2>Latest measurements</h2></div><span id="monitoring-source" class="muted">Loading source-labeled history…</span></div>
+  <div class="table-wrap"><table><thead><tr><th>Recorded at</th><th>Building</th><th>Sensor</th><th>Reading</th><th>Data source</th><th>Connection</th></tr></thead><tbody id="monitoring-rows"><tr><td colspan="6" class="empty-state">Loading sensor history…</td></tr></tbody></table></div>
+</section>
+<script>window.MONITORING_BUILDINGS={{ buildings|tojson }};</script>
+<script src="{{ url_for('static', filename='js/monitoring.js') }}" defer></script>
+{% endblock %}

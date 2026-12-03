@@ -1,0 +1,412 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 59,
+  "college_directory_id": 4,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Ramaiah Institute of Technology",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/87bae5b855aca9e495d7b9ddc170bb531f0c928bbbc5a6e394a7c317aa4b13b3.html",
+      "campus_id": 59,
+      "canonical_url": "https://www.msrit.edu/contact-us.html",
+      "classification_evidence": "Official Ramaiah Institute of Technology contact page identifies the institute.",
+      "college_directory_id": 4,
+      "content_sha256": "87bae5b855aca9e495d7b9ddc170bb531f0c928bbbc5a6e394a7c317aa4b13b3",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:07:33.821218Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official Ramaiah Institute of Technology contact page identifies the institute.",
+          "discovered_at": "2026-12-03T07:07:33.821218Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Ramaiah Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:47.461414Z",
+      "last_discovered_at": "2026-12-03T07:07:33.821218Z",
+      "last_final_url": "https://www.msrit.edu/contact-us.html",
+      "last_http_status": 200,
+      "last_modified_date": "Thu, 15 Oct 2026 09:36:03 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "0c69238e686fddfd949f6ae6561833b7d86fbef7eb47bc7e387ae1bf7b3868a4",
+      "metadata_version": "meta_0c69238e686fddfd949f6ae6",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official Ramaiah Institute of Technology contact page identifies the institute.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:42.403317Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:46.688477Z",
+          "attempts": 1,
+          "content_sha256": "87bae5b855aca9e495d7b9ddc170bb531f0c928bbbc5a6e394a7c317aa4b13b3",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.msrit.edu/contact-us.html",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.msrit.edu",
+      "source_id": "src_3a274a37aa84c4f468109f87",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://www.msrit.edu/contact-us.html"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/81c6e3abcbdff761d559d0a9c7f1203ed87bb4d4b3d033dd31ec93a3d073baf4.html",
+      "campus_id": 59,
+      "canonical_url": "https://www.msrit.edu/index.html",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 4,
+      "content_sha256": "81c6e3abcbdff761d559d0a9c7f1203ed87bb4d4b3d033dd31ec93a3d073baf4",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:24.455416Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.455416Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Ramaiah Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:47.975890Z",
+      "last_discovered_at": "2026-12-03T07:11:24.455416Z",
+      "last_final_url": "https://www.msrit.edu/index.html",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 02 Dec 2026 07:07:09 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:44.060624Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:47.715925Z",
+          "attempts": 1,
+          "content_sha256": "81c6e3abcbdff761d559d0a9c7f1203ed87bb4d4b3d033dd31ec93a3d073baf4",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.msrit.edu/index.html",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.msrit.edu",
+      "source_id": "src_d6f392f3dc24d95e17232500",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.msrit.edu/index.html"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/6b56bc768f7fb13ba25b21ba047afc461031b9dcf8efbea0739cb3e675748b87.html",
+      "campus_id": 59,
+      "canonical_url": "https://www.msrit.edu/department/eee.html",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 4,
+      "content_sha256": "6b56bc768f7fb13ba25b21ba047afc461031b9dcf8efbea0739cb3e675748b87",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:24.538407Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.538407Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Ramaiah Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:48.418246Z",
+      "last_discovered_at": "2026-12-03T07:11:24.538407Z",
+      "last_final_url": "https://www.msrit.edu/department/eee.html",
+      "last_http_status": 200,
+      "last_modified_date": "Thu, 15 Oct 2026 09:29:38 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:46.134100Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:48.243582Z",
+          "attempts": 1,
+          "content_sha256": "6b56bc768f7fb13ba25b21ba047afc461031b9dcf8efbea0739cb3e675748b87",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.msrit.edu/department/eee.html",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.msrit.edu",
+      "source_id": "src_4df30914e951958f7759391d",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.msrit.edu/department/eee.html"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/9e624033e82567205b4cd90ed6b2b87267bd1e06d7ff539c755d27e1be7858e4.html",
+      "campus_id": 59,
+      "canonical_url": "https://www.msrit.edu/department/ise.html",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 4,
+      "content_sha256": "9e624033e82567205b4cd90ed6b2b87267bd1e06d7ff539c755d27e1be7858e4",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:24.651039Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.651039Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Ramaiah Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:48.915818Z",
+      "last_discovered_at": "2026-12-03T07:11:24.651039Z",
+      "last_final_url": "https://www.msrit.edu/department/ise.html",
+      "last_http_status": 200,
+      "last_modified_date": "Wed, 25 Nov 2026 10:56:34 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:48.117599Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:48.712671Z",
+          "attempts": 1,
+          "content_sha256": "9e624033e82567205b4cd90ed6b2b87267bd1e06d7ff539c755d27e1be7858e4",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.msrit.edu/department/ise.html",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.msrit.edu",
+      "source_id": "src_72465ae8f7279cead14abbac",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.msrit.edu/department/ise.html"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/86ea7b922adffc058f88c489d1cc721c7120b956a3e18a9ef622b273e541b9c5.html",
+      "campus_id": 59,
+      "canonical_url": "https://www.msrit.edu/lab-programs/ise.html",
+      "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+      "college_directory_id": 4,
+      "content_sha256": "86ea7b922adffc058f88c489d1cc721c7120b956a3e18a9ef622b273e541b9c5",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T07:11:24.746234Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:24.746234Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_selected_official_infrastructure_source",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Ramaiah Institute of Technology",
+      "last_checked_at": "2026-12-03T07:20:49.406836Z",
+      "last_discovered_at": "2026-12-03T07:11:24.746234Z",
+      "last_final_url": "https://www.msrit.edu/lab-programs/ise.html",
+      "last_http_status": 200,
+      "last_modified_date": "Mon, 22 Jun 2020 11:00:09 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:15:50.126188Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:20:49.280968Z",
+          "attempts": 1,
+          "content_sha256": "86ea7b922adffc058f88c489d1cc721c7120b956a3e18a9ef622b273e541b9c5",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.msrit.edu/lab-programs/ise.html",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.msrit.edu",
+      "source_id": "src_b1d2bd14c3d2f672fcc53df5",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.msrit.edu/lab-programs/ise.html"
+    }
+  ]
+}

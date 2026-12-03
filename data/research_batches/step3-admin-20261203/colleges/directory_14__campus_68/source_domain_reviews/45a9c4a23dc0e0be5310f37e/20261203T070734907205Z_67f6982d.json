@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 68,
+  "college_directory_id": 14,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.iiitb.ac.in/contact-us"
+  ],
+  "review_note": "Official IIITB contact page identifies IIIT Bangalore and Electronics City Phase 1 address.",
+  "review_sha256": "a2bdfb10227faf7f61df39adf6e78b4714e91f933871025f393430579d58461b",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.iiitb.ac.in",
+  "source_id": "src_07733c684c7b91564705bd8a",
+  "source_url": "https://www.iiitb.ac.in/contact-us"
+}

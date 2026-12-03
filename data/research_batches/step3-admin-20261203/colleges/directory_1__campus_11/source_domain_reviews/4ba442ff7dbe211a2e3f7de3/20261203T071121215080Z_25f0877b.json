@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 11,
+  "college_directory_id": 1,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sirmvit.edu/department-of-electronics-communication/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "3b22e93c4b58ae6079aaf411e6c75a1b1af3d6f045b3e422f13c0c55f768bf7f",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sirmvit.edu",
+  "source_id": "src_637fe75e2a5688e4bcb31c9d",
+  "source_url": "https://www.sirmvit.edu/department-of-electronics-communication/"
+}

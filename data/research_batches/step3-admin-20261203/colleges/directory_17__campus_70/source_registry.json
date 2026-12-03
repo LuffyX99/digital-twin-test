@@ -1,0 +1,115 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 70,
+  "college_directory_id": 17,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Bangalore University",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 70,
+      "canonical_url": "https://eng.bangaloreuniversity.ac.in/",
+      "classification_evidence": "Official Bangalore University portal, linked by a signed University notification; UGC HEI profile identifies the Jnanabharathi Campus.",
+      "college_directory_id": 17,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:07:34.948108Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official Bangalore University portal, linked by a signed University notification; UGC HEI profile identifies the Jnanabharathi Campus.",
+          "discovered_at": "2026-12-03T07:07:34.948108Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": {
+        "code": "dns_failed",
+        "message": "Could not resolve eng.bangaloreuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+        "retryable": true
+      },
+      "institution_name": "Bangalore University",
+      "last_checked_at": "2026-12-03T08:10:01.163901Z",
+      "last_discovered_at": "2026-12-03T07:07:34.948108Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "8af2d2a59888aae4b7d4cfdd32a8ef9076aa11d9b1198a66b24f5cb0e8515ee8",
+      "metadata_version": "meta_8af2d2a59888aae4b7d4cfdd",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official Bangalore University portal, linked by a signed University notification; UGC HEI profile identifies the Jnanabharathi Campus.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T07:16:56.881403Z",
+          "attempts": 3,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "dns_failed",
+            "message": "Could not resolve eng.bangaloreuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+            "retryable": true
+          },
+          "final_url": "https://eng.bangaloreuniversity.ac.in/",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T07:22:40.997992Z",
+          "attempts": 3,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "dns_failed",
+            "message": "Could not resolve eng.bangaloreuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+            "retryable": true
+          },
+          "final_url": "https://eng.bangaloreuniversity.ac.in/",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:59.649548Z",
+          "attempts": 3,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "dns_failed",
+            "message": "Could not resolve eng.bangaloreuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+            "retryable": true
+          },
+          "final_url": "https://eng.bangaloreuniversity.ac.in/",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        }
+      ],
+      "retrieval_status": "failed",
+      "source_domain": "eng.bangaloreuniversity.ac.in",
+      "source_id": "src_ef63792075225b76811b70d9",
+      "source_status": "active",
+      "source_type_claim": "website",
+      "source_url": "https://eng.bangaloreuniversity.ac.in/"
+    }
+  ]
+}

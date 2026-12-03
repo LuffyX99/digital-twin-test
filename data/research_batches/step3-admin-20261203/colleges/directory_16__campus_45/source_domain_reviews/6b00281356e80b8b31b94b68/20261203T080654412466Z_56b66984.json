@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 45,
+  "college_directory_id": 16,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.jainuniversity.ac.in/contact"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "d96e0148afef53c6467ac24155a9a49dad0e9e0b75b2960ab8210ce6f9f764b4",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.jainuniversity.ac.in",
+  "source_id": "src_e7137e8073c55c48195fc80b",
+  "source_url": "https://www.jainuniversity.ac.in/contact"
+}

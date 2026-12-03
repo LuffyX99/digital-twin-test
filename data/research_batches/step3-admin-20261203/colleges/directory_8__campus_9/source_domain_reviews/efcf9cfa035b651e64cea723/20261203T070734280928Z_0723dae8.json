@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 9,
+  "college_directory_id": 8,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://nitte.edu.in/nmit/contact-nmit.php/index.php"
+  ],
+  "review_note": "Official NMIT contact page identifies the institute and Yelahanka Bengaluru campus.",
+  "review_sha256": "22b55142dd4d3e0c8828a009b48906b966a2a623d2ba53dbb0cd189f34edd31e",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "nitte.edu.in",
+  "source_id": "src_0779f65f3e2d34da09bb8188",
+  "source_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php"
+}

@@ -1,0 +1,89 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/colleges.css') }}">
+<section class="page-head bengaluru-directory-head">
+  <div>
+    <p class="eyebrow">MULTI-COLLEGE DIGITAL TWIN</p>
+    <h1>Bengaluru Colleges</h1>
+    <p class="muted">Search and filter the 24 listed Bengaluru colleges. Details remain unverified unless supported by an official source.</p>
+  </div>
+  <div class="directory-actions">
+    <a class="secondary-button" href="{{ url_for('bengaluru_map') }}">Open 3D Map</a>
+    {% if is_admin %}
+    <button class="primary-button" type="button" id="add-college-button">Add College</button>
+    <button class="secondary-button" type="button" id="sync-osm-button">Sync OpenStreetMap</button>
+    {% endif %}
+  </div>
+</section>
+
+<section class="panel bengaluru-directory-panel">
+  <div class="directory-toolbar">
+    <label class="college-search">
+      <span aria-hidden="true">⌕</span>
+      <input id="directory-search" type="search" maxlength="100" placeholder="Search college name or location" autocomplete="off">
+    </label>
+    <label class="directory-category-filter">Category
+      <select id="directory-category">
+        <option value="">All categories</option>
+        <option value="Engineering">Engineering</option>
+        <option value="University/Degree">University/Degree</option>
+        <option value="PU College">PU College</option>
+      </select>
+    </label>
+    <div class="directory-count"><strong id="directory-total">—</strong><span>Bengaluru colleges</span></div>
+  </div>
+  <p id="directory-status" class="college-search-status" role="status" aria-live="polite">Loading directory…</p>
+  <div class="directory-table-wrap">
+    <table class="directory-table">
+      <thead><tr>
+        <th>College</th><th>Category</th><th>College ID</th><th>Location</th><th>Buildings</th><th>Floors</th><th>Rooms</th><th>Devices</th><th>Alerts</th><th>Maintenance</th><th>Data source</th><th>Actions</th>
+      </tr></thead>
+      <tbody id="directory-rows"></tbody>
+    </table>
+  </div>
+  <p class="osm-attribution">Only source-backed location details are shown. Directory presence does not verify an institution or its infrastructure.</p>
+</section>
+
+{% if is_admin %}
+<div id="college-editor" class="directory-modal" hidden>
+  <div class="directory-modal-backdrop" data-close-editor></div>
+  <form id="college-editor-form" class="panel directory-editor" novalidate>
+    <button class="directory-modal-close" type="button" aria-label="Close" data-close-editor>×</button>
+    <p class="eyebrow">ADMINISTRATION</p>
+    <h2 id="college-editor-title">Add Bengaluru college</h2>
+    <input type="hidden" name="campus_id">
+    <label>College name<input name="name" maxlength="180" required></label>
+    <label>Category
+      <select name="category" required>
+        <option value="">Choose category</option>
+        <option value="Engineering">Engineering</option>
+        <option value="University/Degree">University/Degree</option>
+        <option value="PU College">PU College</option>
+      </select>
+    </label>
+    <label>Location<input name="address" maxlength="500" value="Bengaluru, Karnataka" required></label>
+    <div class="directory-coordinate-fields">
+      <label>Latitude (optional)<input name="latitude" type="number" step="any" min="12.6" max="13.3"></label>
+      <label>Longitude (optional)<input name="longitude" type="number" step="any" min="77.3" max="78.1"></label>
+    </div>
+    <label>Location source URL (HTTPS, required with coordinates)<input name="location_source_url" type="url"></label>
+    <label>Official website<input name="website" type="url"></label>
+    <label>Contact phone<input name="contact_phone" maxlength="80"></label>
+    <label>Contact email<input name="contact_email" type="email" maxlength="160"></label>
+    <label class="directory-verification">
+      <input name="verification_status" type="checkbox" value="Verified">
+      Mark institution verified (requires a Wikidata ID and official HTTPS source)
+    </label>
+    <label class="verification-fields" hidden>Wikidata entity ID<input name="college_entity_id" placeholder="Q7528280"></label>
+    <label class="verification-fields" hidden>Official source URL<input name="official_source_url" type="url"></label>
+    <p id="college-editor-message" class="college-search-status" role="status"></p>
+    <div class="directory-editor-actions">
+      <button class="secondary-button" type="button" data-close-editor>Cancel</button>
+      <button class="primary-button" type="submit">Save College</button>
+    </div>
+  </form>
+</div>
+{% endif %}
+<script>window.BENGALURU_DIRECTORY_ADMIN={{ is_admin|tojson }};</script>
+<script src="{{ url_for('static', filename='js/bengaluru-colleges.js') }}" defer></script>
+{% endblock %}

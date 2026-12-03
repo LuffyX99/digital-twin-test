@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://newhorizoncollegeofengineering.in/infrastructure/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "8835c16f66523dbfbf0786e5e6c54b11279db47ffcc8d0ca77130280678f2812",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "newhorizoncollegeofengineering.in",
+  "source_id": "src_b391c16e46f639ab56e126ae",
+  "source_url": "https://newhorizoncollegeofengineering.in/infrastructure/"
+}

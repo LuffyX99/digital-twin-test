@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 66,
+  "college_directory_id": 12,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.cmrit.ac.in/contact-us"
+  ],
+  "review_note": "Official CMRIT contact page identifies CMR Institute of Technology and Kundalahalli address.",
+  "review_sha256": "4e81a9432db64051eb792b2d8a28d710f43758ce52d0689d7af2dc787a2b6d00",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.cmrit.ac.in",
+  "source_id": "src_c0f72659c1a850ed469b4a02",
+  "source_url": "https://www.cmrit.ac.in/contact-us"
+}

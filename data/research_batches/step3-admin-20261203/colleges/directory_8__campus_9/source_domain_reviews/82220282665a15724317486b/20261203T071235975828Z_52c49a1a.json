@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 9,
+  "college_directory_id": 8,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "cd0004d7eea3d58b5e015823c267d429e9535bffe7c686c876833a0b8c5467e4",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "nitte.edu.in",
+  "source_id": "src_c05796dbe630feef4a062cdd",
+  "source_url": "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf"
+}

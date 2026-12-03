@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 67,
+  "college_directory_id": 13,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://drait.edu.in/assets/files/NAAC/NAAC_SSR.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "49af3796158eebd3b519fe7869224efbb4fa6948d026c2fc6021c9da1cbf3f0c",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "drait.edu.in",
+  "source_id": "src_5c5f539513c7a2bce22a8f31",
+  "source_url": "https://drait.edu.in/assets/files/NAAC/NAAC_SSR.pdf"
+}

@@ -1,0 +1,20 @@
+.import-inline-status.error{color:var(--red)}
+.candidate-review-details{margin-top:10px;border-top:1px solid var(--line);padding-top:9px}
+.candidate-review-details summary{cursor:pointer;color:#397b5d;font-size:11px;font-weight:600}
+.candidate-review-form{display:grid;gap:10px;margin-top:10px}
+.candidate-review-form label{display:grid;gap:5px;color:var(--muted);font-size:10px}
+.candidate-review-form input:not([type=checkbox]),.candidate-review-form select,.candidate-review-form textarea,.import-approval-actions input{width:100%;border:1px solid var(--line);border-radius:4px;padding:8px;background:white;color:var(--ink);font:11px 'DM Sans'}
+.candidate-review-form textarea{min-height:62px;resize:vertical}
+.candidate-import-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px;border:1px solid var(--line);border-radius:5px;background:#fafbf9}
+.candidate-import-fields .source-warning{grid-column:1/-1}
+.independent-attestation{display:flex!important;align-items:start;gap:7px!important;line-height:1.5}
+.independent-attestation input{accent-color:var(--coral);margin-top:2px}
+.import-approval-actions{display:grid;gap:9px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.import-approval-actions #import-save-controls{display:grid;grid-template-columns:minmax(180px,1fr) auto;gap:8px;align-items:end}
+.import-approval-actions #import-save-controls label{display:grid;gap:5px;color:var(--muted);font-size:10px}
+.import-approval-actions #import-save-controls input{margin-top:5px}
+@media(max-width:700px){.candidate-import-fields{grid-template-columns:1fr}.candidate-import-fields .source-warning{grid-column:auto}.import-approval-actions #import-save-controls{grid-template-columns:1fr}}
+.source-domain-review-form{display:grid;gap:.75rem;margin:.9rem 0;padding:.85rem;border:1px solid var(--line,#d9e1e8);border-radius:12px;background:var(--panel-soft,#f8fafc)}
+.source-domain-review-form label{display:grid;gap:.35rem;font-size:.88rem}
+.source-domain-review-form textarea{width:100%;min-height:3.5rem;resize:vertical}
+.source-domain-review-form .independent-attestation{display:flex;align-items:flex-start;gap:.5rem}

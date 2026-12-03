@@ -1,0 +1,119 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 62,
+  "college_directory_id": 7,
+  "conflict_head_sha256": "8c0b6274d33513eb0fd5b97aca0001b153630e6cdfbe0cd63688f7a2ef9533da",
+  "conflicts": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "canonical_url": "https://website.dsce.edu.in/",
+      "college_directory_id": 7,
+      "conflict_id": "conflict_e7ac01b7812e45b9c2e287cc",
+      "conflict_reason": "Repeated source discovery proposed metadata that differs from the preserved original metadata.",
+      "detected_at": "2026-12-03T07:11:25.032750Z",
+      "event_hash": "8c0b6274d33513eb0fd5b97aca0001b153630e6cdfbe0cd63688f7a2ef9533da",
+      "original_metadata": {
+        "classification_evidence": "Official DSCE website identifies Dayananda Sagar College of Engineering and its Kumaraswamy Layout address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "original_metadata_sha256": "0f5f500c9342b00ac5498e69c3c4b3fca8c36dd0a6516dd7efc6a6a360b816c4",
+      "original_metadata_version": "meta_0f5f500c9342b00ac5498e69",
+      "previous_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "proposed_metadata": {
+        "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "proposed_metadata_sha256": "4c5bd6820a5eeac1d22006f1bd51983634ff8390d425c9c3fdc45f2648f72144",
+      "proposed_metadata_version": "meta_4c5bd6820a5eeac1d22006f1",
+      "sequence": 1,
+      "source_id": "src_8a62af5e9eb0cc5f2346bef7",
+      "state_history": [
+        {
+          "occurred_at": "2026-12-03T07:11:25.032750Z",
+          "state": "detected"
+        },
+        {
+          "occurred_at": "2026-12-03T07:11:25.032874Z",
+          "state": "quarantined"
+        }
+      ],
+      "status": "quarantined"
+    }
+  ],
+  "institution_name": "Dayananda Sagar College of Engineering",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": null,
+      "campus_id": 62,
+      "canonical_url": "https://website.dsce.edu.in/",
+      "classification_evidence": "Official DSCE website identifies Dayananda Sagar College of Engineering and its Kumaraswamy Layout address.",
+      "college_directory_id": 7,
+      "content_sha256": null,
+      "content_type": null,
+      "discovered_at": "2026-12-03T07:07:34.090004Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official DSCE website identifies Dayananda Sagar College of Engineering and its Kumaraswamy Layout address.",
+          "discovered_at": "2026-12-03T07:07:34.090004Z",
+          "discovery_method": "administrator_reviewed_official_public_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "website"
+        },
+        {
+          "classification_evidence": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+          "discovered_at": "2026-12-03T07:11:25.026480Z",
+          "discovery_method": "administrator_selected_official_infrastructure_source",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_public_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Dayananda Sagar College of Engineering",
+      "last_checked_at": null,
+      "last_discovered_at": "2026-12-03T07:11:25.026480Z",
+      "last_final_url": null,
+      "last_http_status": null,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "0f5f500c9342b00ac5498e69c3c4b3fca8c36dd0a6516dd7efc6a6a360b816c4",
+      "metadata_version": "meta_0f5f500c9342b00ac5498e69",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official DSCE website identifies Dayananda Sagar College of Engineering and its Kumaraswamy Layout address.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "website"
+      },
+      "retrieval_attempts": [],
+      "retrieval_status": "not_retrieved",
+      "source_domain": "website.dsce.edu.in",
+      "source_id": "src_8a62af5e9eb0cc5f2346bef7",
+      "source_status": "quarantined",
+      "source_type_claim": "website",
+      "source_url": "https://website.dsce.edu.in/"
+    }
+  ]
+}

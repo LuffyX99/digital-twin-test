@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 75,
+  "college_directory_id": 23,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.mesacs.in/contact"
+  ],
+  "review_note": "Official MES College of Arts, Commerce & Science contact page identifies the college and Malleswaram address.",
+  "review_sha256": "40f957a9892ae5b0a5f50e3e1d79030e9a5442065bc963c4eb199e0dc49c40e0",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.mesacs.in",
+  "source_id": "src_4c170fc96e4ed0eff4f9d79a",
+  "source_url": "https://www.mesacs.in/contact"
+}

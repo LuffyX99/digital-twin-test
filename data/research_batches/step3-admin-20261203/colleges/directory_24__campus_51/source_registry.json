@@ -1,0 +1,142 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 51,
+  "college_directory_id": 24,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "Seshadripuram College",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": [
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/2adfb70a6979cfe0848897277413e876d4d26be7001c568c251001b11e79014e.html",
+      "campus_id": 51,
+      "canonical_url": "https://www.spmcollege.ac.in/contact-us",
+      "classification_evidence": "Official source page checked for Seshadripuram College; directory-linked campuses.id is 51.",
+      "college_directory_id": 24,
+      "content_sha256": "2adfb70a6979cfe0848897277413e876d4d26be7001c568c251001b11e79014e",
+      "content_type": "text/html",
+      "discovered_at": "2026-12-03T08:06:55.845826Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Seshadripuram College; directory-linked campuses.id is 51.",
+          "discovered_at": "2026-12-03T08:06:55.845826Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_website_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Seshadripuram College",
+      "last_checked_at": "2026-12-03T08:08:03.150778Z",
+      "last_discovered_at": "2026-12-03T08:06:55.845826Z",
+      "last_final_url": "https://www.spmcollege.ac.in/contact-us",
+      "last_http_status": 200,
+      "last_modified_date": null,
+      "last_redirects": [],
+      "metadata_sha256": "fb15e9b386172409a7f0fc75d9f8db026571c8da3194dff931d333fc72bc6004",
+      "metadata_version": "meta_fb15e9b386172409a7f0fc75",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Seshadripuram College; directory-linked campuses.id is 51.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_website_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:08:00.137966Z",
+          "attempts": 1,
+          "content_sha256": "2adfb70a6979cfe0848897277413e876d4d26be7001c568c251001b11e79014e",
+          "content_type": "text/html",
+          "error": null,
+          "final_url": "https://www.spmcollege.ac.in/contact-us",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.spmcollege.ac.in",
+      "source_id": "src_b86884eb4b8ae67dd3809f0e",
+      "source_status": "active",
+      "source_type_claim": "official_website_claim",
+      "source_url": "https://www.spmcollege.ac.in/contact-us"
+    },
+    {
+      "batch_id": "step3-admin-20261203",
+      "cache_path": "source_cache/4846d71322e87e68902fc2d1153b9ba3a5976bb7dd8bf6789fae3e3cd9aee43b.pdf",
+      "campus_id": 51,
+      "canonical_url": "https://www.spmcollege.ac.in/downloads/AQAR-2022-2023.pdf",
+      "classification_evidence": "Official source page checked for Seshadripuram College; directory-linked campuses.id is 51.",
+      "college_directory_id": 24,
+      "content_sha256": "4846d71322e87e68902fc2d1153b9ba3a5976bb7dd8bf6789fae3e3cd9aee43b",
+      "content_type": "application/pdf",
+      "discovered_at": "2026-12-03T08:06:56.005471Z",
+      "discovery_history": [
+        {
+          "classification_evidence": "Official source page checked for Seshadripuram College; directory-linked campuses.id is 51.",
+          "discovered_at": "2026-12-03T08:06:56.005471Z",
+          "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+          "document_version": null,
+          "domain_relationship_claim": "institution_controlled_claim",
+          "last_modified_date": null,
+          "publication_date": null,
+          "source_type_claim": "official_pdf_claim"
+        }
+      ],
+      "discovery_method": "administrator_reviewed_official_campus_and_infrastructure_page",
+      "document_version": null,
+      "domain_relationship_claim": "institution_controlled_claim",
+      "domain_review_status": "unreviewed",
+      "error": null,
+      "institution_name": "Seshadripuram College",
+      "last_checked_at": "2026-12-03T08:08:05.385834Z",
+      "last_discovered_at": "2026-12-03T08:06:56.005471Z",
+      "last_final_url": "https://www.spmcollege.ac.in/downloads/AQAR-2022-2023.pdf",
+      "last_http_status": 200,
+      "last_modified_date": "Thu, 08 Aug 2024 08:13:39 GMT",
+      "last_redirects": [],
+      "metadata_sha256": "5c4fe8c1f8a14eeffe60332a2139ce3e2bf1f1613bb040bf086a65caf6aef36d",
+      "metadata_version": "meta_5c4fe8c1f8a14eeffe60332a",
+      "publication_date": null,
+      "registered_metadata": {
+        "classification_evidence": "Official source page checked for Seshadripuram College; directory-linked campuses.id is 51.",
+        "document_version": null,
+        "domain_relationship_claim": "institution_controlled_claim",
+        "last_modified_date": null,
+        "publication_date": null,
+        "source_type_claim": "official_pdf_claim"
+      },
+      "retrieval_attempts": [
+        {
+          "attempted_at": "2026-12-03T08:08:03.212349Z",
+          "attempts": 1,
+          "content_sha256": "4846d71322e87e68902fc2d1153b9ba3a5976bb7dd8bf6789fae3e3cd9aee43b",
+          "content_type": "application/pdf",
+          "error": null,
+          "final_url": "https://www.spmcollege.ac.in/downloads/AQAR-2022-2023.pdf",
+          "http_status": 200,
+          "redirects": [],
+          "status": "succeeded"
+        }
+      ],
+      "retrieval_status": "succeeded",
+      "source_domain": "www.spmcollege.ac.in",
+      "source_id": "src_51e535e24ea8dbf8ab959e12",
+      "source_status": "active",
+      "source_type_claim": "official_pdf_claim",
+      "source_url": "https://www.spmcollege.ac.in/downloads/AQAR-2022-2023.pdf"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 9,
+  "college_directory_id": 8,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://nitte.edu.in/nmit/amenities.php"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "04ac3922bca71e46fb6e30b0151b94762b067ef7f985fb87dfc94c45d9bcc032",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "nitte.edu.in",
+  "source_id": "src_042619e5b71ce90d2b120a69",
+  "source_url": "https://nitte.edu.in/nmit/amenities.php"
+}

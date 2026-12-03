@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 51,
+  "college_directory_id": 24,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.spmcollege.ac.in/downloads/AQAR-2022-2023.pdf"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "f5e1a53584168a966de343e67b866506e8add19dbf943eba0263938244de5f20",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.spmcollege.ac.in",
+  "source_id": "src_51e535e24ea8dbf8ab959e12",
+  "source_url": "https://www.spmcollege.ac.in/downloads/AQAR-2022-2023.pdf"
+}

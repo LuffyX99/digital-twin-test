@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 69,
+  "college_directory_id": 15,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bkc.christuniversity.in/uploads/activities/EnergyAuditReport-ChristCentralCampus-2024%20%282%29_20251010084459.pdf"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "548b30719fe5b8f9641f00279c8da0c36ac4b9e044fb80eeddb35b14d0f53a0d",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bkc.christuniversity.in",
+  "source_id": "src_b18f21ef7126073ba63725aa",
+  "source_url": "https://bkc.christuniversity.in/uploads/activities/EnergyAuditReport-ChristCentralCampus-2024%20%282%29_20251010084459.pdf"
+}

@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <p class="eyebrow">Space utilization</p>
+    <h1>Smart classrooms</h1>
+    <p class="muted">Only verified rooms and fresh readings from authorized sensors are shown.</p>
+  </div>
+  <span class="status-tag warning">{{ data_source_status }}</span>
+</section>
+<section class="panel">
+  <div class="panel-head">
+    <div><p class="eyebrow">Classroom availability</p><h2>Campus rooms</h2></div>
+    <span class="status-tag warning">{{ data_source_status }}</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Room</th><th>Building</th><th>Type</th><th>Occupancy</th><th>Capacity used</th><th>Connected devices</th><th>Availability</th></tr></thead>
+      <tbody>
+        {% for room in rooms %}
+          <tr>
+            <td><strong>{{ room.name }}</strong></td>
+            <td>{{ room.building_name }}</td>
+            <td>{{ room.room_type }}</td>
+            <td>{{ room.occupancy if room.occupancy is not none else 'Data Not Available' }} / {{ room.capacity if room.capacity is not none else 'Data Not Available' }}</td>
+            <td>{{ room.occupancy_percent ~ '%' if room.occupancy_percent is not none else 'Data Not Available' }}</td>
+            <td>Lights {{ 'ON' if room.lights_on is sameas true else 'OFF' if room.lights_on is sameas false else 'Unknown' }} · Fan {{ 'ON' if room.fans_on is sameas true else 'OFF' if room.fans_on is sameas false else 'Unknown' }} · Projector {{ 'ON' if room.projector_on is sameas true else 'OFF' if room.projector_on is sameas false else 'Unknown' }} · AC {{ 'ON' if room.ac_on is sameas true else 'OFF' if room.ac_on is sameas false else 'Unknown' }}</td>
+            <td><span class="status-tag {{ 'critical' if room.availability == 'Full' else 'warning' if room.availability == 'Unknown' else 'good' }}">{{ room.availability }}</span></td>
+          </tr>
+        {% else %}
+          <tr><td colspan="7" class="empty-state">Information Not Available — no verified classroom records are connected to this campus.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

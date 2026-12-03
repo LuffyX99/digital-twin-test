@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 61,
+  "college_directory_id": 6,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://bit-bangalore.edu.in/department-industry-labs/ece"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "ffa06f27b0e88eb2cce372067675e1ceffbda5b853fd5238e9211e6f085c7fdb",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "bit-bangalore.edu.in",
+  "source_id": "src_aca2e502dc048c77b41b9543",
+  "source_url": "https://bit-bangalore.edu.in/department-industry-labs/ece"
+}

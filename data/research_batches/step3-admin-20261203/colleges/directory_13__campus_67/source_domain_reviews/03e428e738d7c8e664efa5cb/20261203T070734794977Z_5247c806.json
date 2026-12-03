@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 67,
+  "college_directory_id": 13,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://drait.edu.in/home/Contact-Us"
+  ],
+  "review_note": "Official Dr. AIT contact page identifies the institute and Mallathahalli address.",
+  "review_sha256": "844909bdd43144332d0ffb9d42e07f43f2ed5febe4913dd800701f600c109538",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "drait.edu.in",
+  "source_id": "src_0c9010a72a4acd050c03ef26",
+  "source_url": "https://drait.edu.in/home/Contact-Us"
+}

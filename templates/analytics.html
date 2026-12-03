@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/insights.css') }}">
+<section class="page-head">
+  <div><p class="eyebrow">Campus intelligence</p><h1>AI predictions &amp; analytics</h1><p class="muted">Forecasting is clearly labeled as historical baseline or demonstration when trained history is insufficient.</p></div>
+  <button class="secondary-button" id="refresh-predictions" type="button">↻ Refresh forecasts</button>
+</section>
+<section class="panel prediction-disclaimer"><strong>Model transparency</strong><span>Electricity, water, and occupancy forecasts use a rolling historical mean with a descriptive range. They are not trained ML forecasts and no accuracy metric is claimed. Maintenance estimates are labeled with their model source.</span></section>
+<section class="panel prediction-filters">
+  <label>Campus building<select id="prediction-building"><option value="">All buildings</option>{% for building in buildings %}<option value="{{ building.id }}">{{ building.name }}</option>{% endfor %}</select></label>
+  <span id="prediction-status" class="muted">Waiting for results</span>
+</section>
+<section class="panel prediction-chart-panel">
+  <div class="panel-head"><div><p class="eyebrow">Next-hour estimate</p><h2>Actual history and baseline</h2></div><span class="muted">Forecast period · next hour</span></div>
+  <div id="prediction-chart" class="chart"></div>
+</section>
+<section class="panel prediction-table-panel">
+  <div class="panel-head"><div><p class="eyebrow">Forecast output</p><h2>Baseline estimates</h2></div></div>
+  <div class="table-wrap"><table><thead><tr><th>Building</th><th>Metric</th><th>Baseline</th><th>Descriptive range</th><th>Samples</th><th>Qualification</th></tr></thead><tbody id="prediction-rows"><tr><td colspan="6" class="empty-state">Loading historical estimates…</td></tr></tbody></table></div>
+</section>
+{% if session.get('role') == 'Administrator' %}
+<section class="panel maintenance-prediction-panel">
+  <div class="panel-head"><div><p class="eyebrow">Existing maintenance model</p><h2>Equipment risk assessments</h2></div><span class="muted">Source is shown per result</span></div>
+  <div class="table-wrap"><table><thead><tr><th>Equipment</th><th>Building</th><th>Classification</th><th>Risk score</th><th>Model source</th></tr></thead><tbody id="maintenance-rows"><tr><td colspan="5" class="empty-state">Waiting for results…</td></tr></tbody></table></div>
+</section>
+{% endif %}
+<script src="{{ url_for('static', filename='js/analytics.js') }}" defer></script>
+{% endblock %}

@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 59,
+  "college_directory_id": 4,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.msrit.edu/contact-us.html"
+  ],
+  "review_note": "Official Ramaiah Institute of Technology contact page identifies the institute.",
+  "review_sha256": "0fe5cb3926b310b95b653de25f82a66267a602d166badcfd8fb8f7f4dbfe6742",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.msrit.edu",
+  "source_id": "src_3a274a37aa84c4f468109f87",
+  "source_url": "https://www.msrit.edu/contact-us.html"
+}

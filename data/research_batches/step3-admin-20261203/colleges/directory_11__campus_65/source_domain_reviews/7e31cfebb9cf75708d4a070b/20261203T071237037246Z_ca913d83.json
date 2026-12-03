@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 65,
+  "college_directory_id": 11,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://newhorizoncollegeofengineering.in/wp-content/uploads/2025/02/Tweaked-MCA-2024-25-final-academic-ruls-and-regulation.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "980fa2fcb751602b354eb2bd462830d4b68f94b3a5eb21cbe0b5dbb35efaf7c5",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "newhorizoncollegeofengineering.in",
+  "source_id": "src_39c44be2cfb4f3978e950322",
+  "source_url": "https://newhorizoncollegeofengineering.in/wp-content/uploads/2025/02/Tweaked-MCA-2024-25-final-academic-ruls-and-regulation.pdf"
+}

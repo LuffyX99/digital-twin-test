@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 6,
+  "college_directory_id": 3,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.bmsce.ac.in/Contact-us"
+  ],
+  "review_note": "Official BMSCE contact page identifies B.M.S. College of Engineering and Bull Temple Road, Basavanagudi.",
+  "review_sha256": "dfdd12801c3e651d44461aa1a8ec814b0170c5549b495b27a11e40fd937b55e6",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.bmsce.ac.in",
+  "source_id": "src_33de12eb545b037a507ac7cb",
+  "source_url": "https://www.bmsce.ac.in/Contact-us"
+}

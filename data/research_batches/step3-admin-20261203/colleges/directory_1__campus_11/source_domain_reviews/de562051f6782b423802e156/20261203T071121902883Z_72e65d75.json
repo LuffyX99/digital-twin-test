@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 11,
+  "college_directory_id": 1,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institution disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "3a2f022f1ec5ee14c52e9c2ecafa0475ccff648eb54a54941b6d6e2f5a6027b4",
+  "reviewed_at": "2026-12-03T07:11:20.842173+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.sirmvit.edu",
+  "source_id": "src_7ede4528605ed5a0e49921ff",
+  "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf"
+}

@@ -1,0 +1,204 @@
+.admin-role,
+.academic-role{background:#071225;color:#e8f0ff}
+.admin-role .main-content,
+.academic-role .main-content{min-height:100vh;background:#071225;color:#e8f0ff}
+.admin-role .topbar,
+.academic-role .topbar{background:#0b1730;border-color:rgba(117,151,207,.18);color:#e8f0ff}
+.admin-role .topbar .breadcrumb,
+.academic-role .topbar .breadcrumb{color:#7e92b3}
+.admin-role .top-actions .icon-button,
+.academic-role .top-actions .icon-button{color:#b9c9e2}
+.academic-dashboard{max-width:1480px;margin:0 auto;padding:30px 34px 44px;color:#e8f0ff}
+.academic-hero{display:flex;justify-content:space-between;align-items:center;gap:24px;margin:0 0 22px}
+.academic-hero h1{margin:5px 0 8px;color:#f4f8ff;font-size:clamp(28px,3vw,40px);letter-spacing:-.04em}
+.academic-dashboard .eyebrow{margin:0 0 8px;color:#58aaff;font-size:10px;font-weight:800;letter-spacing:.13em}
+.academic-dashboard .muted{margin:0;color:#93a6c5}
+.academic-profile-card{display:flex;align-items:center;gap:12px;padding:12px 16px;min-width:220px;border:1px solid rgba(81,149,255,.25);border-radius:14px;background:linear-gradient(135deg,rgba(18,42,80,.92),rgba(10,24,48,.94));box-shadow:0 10px 36px rgba(0,0,0,.2)}
+.academic-avatar{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#2188ff,#704bff);color:#fff;font-size:19px;font-weight:800}
+.academic-profile-card strong,.academic-profile-card small{display:block}
+.academic-profile-card small{margin-top:4px;color:#92a7c7;font-size:11px}
+.demo-data-note{margin:0 0 18px;padding:12px 15px;border:1px solid rgba(53,157,255,.25);border-radius:10px;background:rgba(16,54,93,.36);color:#b8cbe7;font-size:12px}
+.demo-data-note strong{color:#64b7ff}
+.academic-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.academic-stat-card{position:relative;overflow:hidden;min-height:120px;padding:18px;border:1px solid rgba(111,153,219,.19);border-radius:15px;background:linear-gradient(145deg,#101f3d,#0c1830);box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.academic-stat-card:after{position:absolute;right:-25px;bottom:-45px;width:110px;height:110px;border-radius:50%;background:rgba(39,135,255,.08);content:""}
+.academic-stat-card small,.academic-stat-card span{display:block;color:#9eb0ca;font-size:11px}
+.academic-stat-card strong{position:relative;z-index:1;display:block;margin:10px 0 6px;color:#f2f7ff;font-size:30px;letter-spacing:-.03em}
+.academic-stat-card.attendance-stat strong{color:#54c9ff}
+.academic-stat-card.risk-stat strong{color:#ffb36a}
+.academic-content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
+.academic-panel{min-width:0;padding:19px;border:1px solid rgba(109,154,223,.2);border-radius:15px;background:linear-gradient(145deg,rgba(14,29,55,.98),rgba(10,22,44,.98));box-shadow:0 12px 30px rgba(0,0,0,.16)}
+.academic-panel.wide-panel{grid-column:1/-1}
+.academic-panel-heading{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:15px}
+.academic-panel-heading h2{margin:0;color:#f0f5ff;font-size:18px;letter-spacing:-.02em}
+.academic-panel-heading>span{color:#8eabd2;font-size:11px}
+.academic-panel-heading .eyebrow{margin:0 0 5px}
+.source-pill{padding:5px 8px;border:1px solid rgba(80,167,255,.3);border-radius:999px;background:rgba(29,114,208,.12);color:#69bdff!important;font-size:9px!important;font-weight:800;letter-spacing:.08em}
+.academic-chart{min-height:235px;width:100%}
+.academic-list{display:grid;gap:9px}
+.academic-list-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px;border:1px solid rgba(112,151,211,.13);border-radius:10px;background:rgba(20,39,71,.52)}
+.academic-list-row strong,.academic-list-row small{display:block}
+.academic-list-row strong{color:#eaf2ff;font-size:12px}
+.academic-list-row small{margin-top:4px;color:#91a5c5;font-size:10px;line-height:1.55}
+.academic-list-row>span{flex:0 0 auto;color:#83baff;font-size:10px}
+.academic-status{padding:5px 8px;border:1px solid rgba(72,182,255,.23);border-radius:999px;background:rgba(30,124,213,.13)}
+.suggestion-row{align-items:flex-start}
+.faculty-class-card{padding:14px;border:1px solid rgba(100,148,220,.15);border-radius:11px;background:rgba(20,39,71,.48)}
+.faculty-class-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.faculty-class-heading strong,.faculty-class-heading small{display:block}
+.faculty-class-heading strong{color:#edf4ff;font-size:13px}
+.faculty-class-heading small,.faculty-class-subtitle{margin-top:5px;color:#93a7c8;font-size:10px}
+.faculty-class-score{text-align:right}
+.faculty-class-score strong{color:#55c7ff;font-size:20px}
+.faculty-class-score small{font-size:9px}
+.faculty-class-subtitle{margin-bottom:0}
+.faculty-action-form{display:grid;gap:10px;padding:14px;margin:0 0 12px;border:1px solid rgba(103,151,220,.14);border-radius:11px;background:rgba(8,21,42,.45)}
+.faculty-action-form h3{margin:0;color:#dce9ff;font-size:13px}
+.faculty-action-form label{display:grid;gap:6px;color:#9eb2d0;font-size:10px}
+.faculty-action-form input,
+.faculty-action-form select,
+.faculty-action-form textarea{width:100%;padding:9px 10px;border:1px solid rgba(120,157,210,.23);border-radius:8px;outline:none;background:#0b1932;color:#edf4ff;font:inherit}
+.faculty-action-form textarea{resize:vertical}
+.faculty-action-form input:focus,
+.faculty-action-form select:focus,
+.faculty-action-form textarea:focus{border-color:#338eff;box-shadow:0 0 0 3px rgba(51,142,255,.12)}
+.attendance-row{display:flex!important;grid-template-columns:none!important;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid rgba(116,152,209,.11)}
+.attendance-row span{color:#e1ebfa}
+.attendance-row small{display:block;margin-top:3px;color:#91a5c5}
+.attendance-row select{width:auto;min-width:112px}
+.academic-button{justify-self:start;padding:9px 13px;border:1px solid rgba(58,149,255,.5);border-radius:8px;background:linear-gradient(135deg,#2186ff,#3269ef);color:#fff;font-size:11px;font-weight:700;cursor:pointer}
+.academic-button:hover{filter:brightness(1.12)}
+.academic-button.secondary{background:rgba(26,95,170,.25)}
+.form-feedback{min-height:14px;margin:0;color:#75d8ae;font-size:10px}
+.form-feedback.error-feedback{color:#ff8c92}
+.faculty-risk-card{display:grid;gap:10px;padding:12px;border:1px solid rgba(255,172,99,.17);border-radius:10px;background:rgba(82,52,30,.12)}
+.faculty-risk-card>div strong,.faculty-risk-card>div small{display:block}
+.faculty-risk-card>div strong{color:#ffcf9c;font-size:12px}
+.faculty-risk-card>div small{margin-top:4px;color:#b29b82;font-size:10px}
+.compact-list{margin-top:12px}
+.academic-updated{margin:14px 0 0;color:#8095b5;font-size:10px}
+.academic-dashboard .empty-state{padding:15px;color:#96a9c5;font-size:11px}
+.admin-role .admin-page{color:#e9f1ff}
+.admin-role .admin-page h1,
+.admin-role .admin-page h2,
+.admin-role .admin-page h3,
+.admin-role .admin-page strong{color:#ecf4ff}
+.admin-role .admin-page .muted,
+.admin-role .admin-page small{color:#93a7c6}
+.admin-role .admin-page .panel,
+.admin-role .admin-page .stat-card,
+.admin-role .admin-page .college-count-card{border:1px solid rgba(103,151,220,.2);background:linear-gradient(145deg,#101f3d,#0c1830);color:#e9f1ff;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.admin-role .admin-page .stat-card{min-height:90px}
+.admin-role .admin-page .dashboard-heading h1{color:#f3f7ff}
+.admin-role .admin-page .dashboard-date,
+.admin-role .admin-page .eyebrow{color:#58aaff}
+.admin-role .admin-page .college-directory-results,
+.admin-role .admin-page .event-row,
+.admin-role .admin-page .quick-action{border-color:rgba(115,153,207,.16);background:rgba(19,38,70,.58);color:#dce9fb}
+.admin-role .admin-page .dashboard-live-status small,
+.admin-role .admin-page .college-directory-copy p,
+.admin-role .admin-page .event-row small{color:#91a5c5}
+.admin-role .admin-page input,
+.admin-role .admin-page select{border:1px solid rgba(113,153,213,.25);background:#0b1932;color:#eaf2ff}
+.admin-role .admin-page .demo-simulator-panel{display:flex;justify-content:space-between;align-items:center;gap:22px;margin-top:15px;padding:19px;border-color:rgba(61,155,255,.3);background:linear-gradient(120deg,rgba(15,48,88,.86),rgba(11,25,48,.96))}
+.admin-role .admin-page .demo-simulator-panel h2{margin:0 0 6px;color:#eaf4ff;font-size:17px}
+.admin-role .admin-page .demo-simulator-panel .muted{max-width:560px;margin:0 0 8px}
+.admin-role .admin-page .demo-simulator-panel #demo-simulator-updated{color:#69bdff;font-size:10px}
+.demo-simulator-metrics{display:flex;flex-wrap:wrap;gap:12px}
+.demo-simulator-metrics span{min-width:110px;padding:10px;border:1px solid rgba(119,163,226,.16);border-radius:9px;background:rgba(5,16,34,.34)}
+.demo-simulator-metrics small,.demo-simulator-metrics strong{display:block}
+.demo-simulator-metrics small{color:#97abc9;font-size:9px}
+.demo-simulator-metrics strong{margin-top:4px;color:#f1f7ff;font-size:18px}
+.admin-academic-stat-grid .stat-card small em{margin-left:4px;color:#61baff;font-size:8px;font-style:normal;font-weight:800;letter-spacing:.08em}
+.admin-role .admin-page .dashboard-campus-picker select{color:#eff5ff}
+.admin-role .dashboard-data-notice{border:1px solid rgba(82,157,255,.2);background:rgba(16,54,93,.36);color:#b8cbe7}
+.admin-role .dashboard-register-link{color:#69bdff}
+.admin-role .admin-management{max-width:1480px;margin:0 auto;padding:30px 34px 44px}
+.admin-role .management-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:17px}
+.admin-role .management-heading h1{margin:4px 0 8px;color:#f2f7ff;font-size:clamp(28px,3vw,38px);letter-spacing:-.04em}
+.admin-role .management-heading .muted{margin:0;color:#91a5c5}
+.admin-role .management-heading .dashboard-campus-picker{display:grid;gap:6px;color:#9eb1cf;font-size:10px}
+.admin-role .management-heading select{min-width:240px;padding:9px 11px;border:1px solid rgba(112,155,216,.24);border-radius:8px;background:#0b1932;color:#edf4ff}
+.management-message{margin:0 0 14px;color:#8fb4e8;font-size:11px}
+.admin-role .management-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
+.admin-role .management-form{display:grid;gap:11px;padding:19px}
+.admin-role .management-form h2,.admin-role .management-table-panel h2{margin:0;color:#edf4ff;font-size:17px}
+.admin-role .management-form label{display:grid;gap:6px;color:#9db1d0;font-size:10px}
+.admin-role .management-form input,
+.admin-role .management-form select,
+.admin-role .management-form textarea{width:100%;padding:9px 10px;border:1px solid rgba(114,154,213,.24);border-radius:8px;outline:none;background:#0b1932;color:#eaf2ff;font:inherit}
+.admin-role .management-form textarea{resize:vertical}
+.admin-role .management-form input:focus,
+.admin-role .management-form select:focus,
+.admin-role .management-form textarea:focus{border-color:#3697ff;box-shadow:0 0 0 3px rgba(54,151,255,.12)}
+.admin-role .management-create-form{max-width:760px;margin-bottom:15px}
+.admin-role .management-table-panel{margin-top:15px;padding:18px}
+.admin-role .management-table-panel .panel-head{margin-bottom:13px}
+.admin-role .management-table-panel table{width:100%;border-collapse:collapse}
+.admin-role .management-table-panel th,
+.admin-role .management-table-panel td{padding:10px 9px;border-bottom:1px solid rgba(112,151,211,.13);color:#bfcee5;text-align:left;font-size:10px;vertical-align:middle}
+.admin-role .management-table-panel th{color:#7e99be;font-size:9px;text-transform:uppercase;letter-spacing:.08em}
+.admin-role .management-table-panel td strong{color:#e8f1ff}
+.admin-role .management-table-panel .empty-state{text-align:center}
+.admin-role .management-table-panel .table-action{padding:5px 8px;margin:2px;border:1px solid rgba(82,157,255,.24);border-radius:6px;background:rgba(21,83,151,.2);color:#79baff;font-size:9px;cursor:pointer}
+.admin-role .management-table-panel .table-action:hover{background:rgba(37,111,200,.3)}
+.admin-role .management-table-panel .table-action:disabled{opacity:.45;cursor:not-allowed}
+.admin-role .management-table-panel .danger-action{border-color:rgba(255,117,127,.23);background:rgba(132,43,50,.18);color:#ff9a9f}
+.admin-role .academic-profile-fields{display:grid;grid-template-columns:1fr 130px;gap:9px}
+.admin-role .academic-profile-fields label:last-child{grid-column:1/-1}
+.admin-role .admin-management .demo-data-note{margin-top:0}
+.admin-role .admin-management .primary-button{justify-self:start}
+.admin-role .admin-management .error-feedback{color:#ff8c92}
+.admin-role .admin-management .form-feedback{min-height:14px}
+.admin-role .campus-page-head{padding:26px 42px 18px;color:#e9f1ff}
+.admin-role .campus-page-head h1,
+.admin-role .campus-twin-section h2,
+.admin-role .campus-twin-section h3{color:#edf4ff}
+.admin-role .campus-page-head .muted,
+.admin-role .campus-twin-section .muted{color:#91a5c5}
+.admin-role .college-source-warning{border-color:rgba(82,157,255,.25);background:#10264a;color:#c5d9f4}
+.admin-role .campus-twin-section .panel,
+.admin-role .campus-layout .panel{border:1px solid rgba(103,151,220,.2);background:linear-gradient(145deg,#101f3d,#0c1830);color:#e9f1ff}
+.admin-role .campus-twin-section .twin-viewport{background:#0b1932}
+.admin-role .campus-twin-section .twin-info-panel h3,
+.admin-role .campus-twin-section .twin-building-stats strong,
+.admin-role .campus-twin-section .twin-list-item span{color:#eaf2ff}
+.admin-role .campus-twin-section .twin-building-stats,
+.admin-role .campus-twin-section .twin-building-stats div,
+.admin-role .campus-twin-section .twin-building-list,
+.admin-role .campus-twin-section .twin-list-item{border-color:rgba(112,151,211,.17);background:#0b1932}
+.admin-role .campus-twin-section .twin-building{border-color:rgba(82,157,255,.28);background:linear-gradient(145deg,#10264a,#0b1932);color:#eaf2ff}
+.admin-role .campus-twin-section .twin-building strong{color:#eaf2ff}
+.admin-role .campus-twin-section .twin-building small{color:#91a5c5}
+.admin-role .campus-twin-section .twin-controls button,
+.admin-role .campus-twin-section .twin-controls .twin-search{border-color:rgba(82,157,255,.3);background:rgba(7,22,44,.94);color:#b9d8fa}
+.admin-role .campus-twin-section .twin-controls input{color:#eaf2ff}
+.admin-role .campus-twin-section .twin-status-legend{border-color:rgba(82,157,255,.25);background:rgba(7,22,44,.92);color:#d7e8fb}
+.admin-role .campus-layout .campus-search,
+.admin-role .campus-layout .campus-result{border-color:rgba(112,151,211,.18);background:#101f3d;color:#e9f1ff}
+.admin-role .campus-layout .campus-search input{color:#eaf2ff}
+.admin-role .bengaluru-directory-head h1,
+.admin-role .bengaluru-map-head h1,
+.admin-role .page-head h1,
+.admin-role .page-head h2{color:#f2f7ff}
+.admin-role .bengaluru-directory-head .muted,
+.admin-role .bengaluru-map-head .muted,
+.admin-role .page-head .muted{color:#91a5c5}
+.admin-role .main-content > .panel,
+.admin-role .dashboard-grid .panel,
+.admin-role .metric-card,
+.admin-role .list-panel{color:var(--ink)}
+.admin-role .main-content > .panel h2,
+.admin-role .main-content > .panel h3,
+.admin-role .main-content > .panel strong,
+.admin-role .dashboard-grid .panel h2,
+.admin-role .dashboard-grid .panel h3,
+.admin-role .dashboard-grid .panel strong,
+.admin-role .metric-card strong,
+.admin-role .list-panel h2,
+.admin-role .list-panel strong{color:var(--ink)}
+.admin-role .admin-page .device-donut strong{color:#1a2a43}
+.admin-role .admin-page .device-donut small{color:#5b697c}
+@media(max-width:1050px){.academic-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.academic-content-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.academic-dashboard{padding:22px 16px 34px}.academic-hero{align-items:flex-start;flex-direction:column}.academic-profile-card{width:100%}.academic-panel.wide-panel{grid-column:auto}.admin-role .admin-page .demo-simulator-panel{align-items:flex-start;flex-direction:column}.demo-simulator-metrics{width:100%}.demo-simulator-metrics span{flex:1}.admin-role .admin-management{padding:22px 16px 34px}.admin-role .management-heading{align-items:flex-start;flex-direction:column}.admin-role .management-columns{grid-template-columns:1fr}.admin-role .management-heading select{min-width:min(100%,320px)}.admin-role .management-table-panel{overflow-x:auto}.admin-role .management-table-panel table{min-width:620px}}
+@media(max-width:430px){.academic-stat-grid{gap:9px}.academic-stat-card{min-height:108px;padding:13px}.academic-stat-card strong{font-size:25px}.academic-list-row{align-items:flex-start;flex-direction:column}.attendance-row{align-items:flex-start!important;flex-direction:column}}

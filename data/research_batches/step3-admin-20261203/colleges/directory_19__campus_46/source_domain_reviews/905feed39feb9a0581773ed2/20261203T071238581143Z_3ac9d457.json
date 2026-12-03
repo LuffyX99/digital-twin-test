@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 46,
+  "college_directory_id": 19,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://mccblr.edu.in/infrastructure/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "043b8d21b8c8806c9870bd1a611196d56e44168ba5b8e51346585872773a2b8d",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "mccblr.edu.in",
+  "source_id": "src_753578a2f14354b7c13fb434",
+  "source_url": "https://mccblr.edu.in/infrastructure/"
+}

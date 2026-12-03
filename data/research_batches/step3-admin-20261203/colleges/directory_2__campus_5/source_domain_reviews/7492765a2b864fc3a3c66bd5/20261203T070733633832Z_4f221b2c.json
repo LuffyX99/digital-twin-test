@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 5,
+  "college_directory_id": 2,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf"
+  ],
+  "review_note": "Official RVCE-hosted AICTE mandatory disclosure identifies R.V. College of Engineering and its RV Vidyaniketan Post address.",
+  "review_sha256": "f3b1837b77d5fd352ce88d482c7685e13a8084412b3e6affcd70d477ddb79731",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "rvce.edu.in",
+  "source_id": "src_ac1d8c6c9c3afba55ab25324",
+  "source_url": "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf"
+}

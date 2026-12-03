@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% block content %}
+<link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet" media="print" onload="this.media='all'">
+<section class="page-head bengaluru-map-head">
+  <div>
+    <p class="eyebrow">REGISTERED COLLEGE LOCATIONS</p>
+    <h1>Bengaluru 3D Campus Map</h1>
+    <p class="muted">Geographic markers use saved college coordinates. Building pins appear only for verified buildings with coordinates.</p>
+  </div>
+  <a class="secondary-button" href="{{ url_for('explore_colleges') }}">College Directory</a>
+</section>
+<section class="bengaluru-map-layout">
+  <div class="panel bengaluru-map-panel">
+    <div id="bengaluru-map" role="application" aria-label="Interactive 3D map of registered Bengaluru colleges"></div>
+    <div class="map-control-bar">
+      <button type="button" data-map-control="zoom-in" aria-label="Zoom in">＋</button>
+      <button type="button" data-map-control="zoom-out" aria-label="Zoom out">−</button>
+      <button type="button" data-map-control="rotate" aria-label="Rotate map">⟳ Rotate</button>
+      <button type="button" data-map-control="reset" aria-label="Reset camera">Reset camera</button>
+    </div>
+    <div id="map-status" class="map-status" role="status" aria-live="polite">Loading registered college coordinates…</div>
+    <div class="osm-attribution map-attribution">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>, ODbL 1.0 · MapLibre</div>
+  </div>
+  <aside class="panel campus-map-details">
+    <p class="eyebrow">SELECTED LOCATION</p>
+    <h2 id="map-selection-title">Select a college marker</h2>
+    <p id="map-selection-address" class="muted">Registered locations only. A map listing is not proof of official institution verification.</p>
+    <dl id="map-college-metrics" class="map-metrics" hidden></dl>
+    <div id="map-selection-actions" class="map-selection-actions" hidden></div>
+    <div class="map-data-note">
+      <strong>Campus 3D buildings</strong>
+      <p>City building geometry comes from the displayed map style. Campus-specific building points require verified building coordinates; no building locations are inferred.</p>
+    </div>
+    <div class="map-data-note">
+      <strong>Live devices</strong>
+      <p id="map-live-status">No Live Data Available. An authorized campus data source is required.</p>
+    </div>
+  </aside>
+</section>
+<script id="maplibre-script" async src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js" onload="window.maplibreReady=true" onerror="window.maplibreFailed=true"></script>
+<script src="{{ url_for('static', filename='js/bengaluru-map.js') }}" defer></script>
+{% endblock %}

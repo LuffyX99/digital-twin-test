@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 51,
+  "college_directory_id": 24,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.spmcollege.ac.in/contact-us"
+  ],
+  "review_note": "Reviewed as an official institutional or authoritative public disclosure source. Use only claims whose stated campus/location matches the source text; physical parent associations still require candidate review.",
+  "review_sha256": "9dd9a7dd960322d692d0ae6365145b44d0857b91217c5ec535053ffec688ea49",
+  "reviewed_at": "2026-12-03T08:06:52.768340Z",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.spmcollege.ac.in",
+  "source_id": "src_b86884eb4b8ae67dd3809f0e",
+  "source_url": "https://www.spmcollege.ac.in/contact-us"
+}

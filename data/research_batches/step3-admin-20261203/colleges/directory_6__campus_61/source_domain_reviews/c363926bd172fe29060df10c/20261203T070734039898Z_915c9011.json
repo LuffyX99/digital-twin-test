@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 61,
+  "college_directory_id": 6,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://www.bit-bangalore.edu.in/"
+  ],
+  "review_note": "Official BIT website identifies Bangalore Institute of Technology and K R Road, V V Pura.",
+  "review_sha256": "824cd5708e15bd90573c1694ce6a12f24ae65c166c7302a086c7ad50a9698262",
+  "reviewed_at": "2026-12-03T07:07:30.973856+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "www.bit-bangalore.edu.in",
+  "source_id": "src_c0e7f04cfe1b8ee155bd643d",
+  "source_url": "https://www.bit-bangalore.edu.in/"
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page }} | Digital Twin Smart Campus</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  {% if session.get('role') in ['Administrator', 'Faculty'] %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/role-dashboards.css') }}">
+  {% endif %}
+  {% if page in ['Explore colleges', 'College details', 'Bengaluru Colleges', 'Bengaluru 3D Map'] %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/colleges.css') }}">
+  {% endif %}
+  <script async src="https://cdn.plot.ly/plotly-2.35.2.min.js" onerror="window.plotlyLoadFailed=true"></script>
+  <script async src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script>
+    window.whenPlotlyReady = function (callback) {
+      if (typeof window.Plotly !== 'undefined') return callback(window.Plotly);
+      if (window.plotlyLoadFailed) return callback(null);
+      const script = document.querySelector('script[src*="plot.ly"]');
+      if (!script) return callback(null);
+      script.addEventListener('load', () => callback(window.Plotly), { once: true });
+      script.addEventListener('error', () => {
+        window.plotlyLoadFailed = true;
+        callback(null);
+      }, { once: true });
+    };
+  </script>
+</head>
+<body class="{{ 'admin-role' if session.get('role') == 'Administrator' else 'academic-role' if session.get('role') == 'Faculty' else '' }}">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="{{ url_for('dashboard') }}">
+        <span class="brand-mark">DT</span>
+        <span><strong>Digital Twin</strong><small>Smart Campus</small></span>
+      </a>
+      <nav>
+        {% if session.get('role') == 'Administrator' %}
+        <p class="nav-label">Campus administration</p>
+        <a class="{{ 'active' if page == 'Dashboard' else '' }}" href="{{ url_for('dashboard') }}"><b>⌂</b> Dashboard</a>
+        <a class="{{ 'active' if request.path == '/admin/buildings' else '' }}" href="{{ url_for('admin_management_page', section='buildings') }}"><b>▦</b> Buildings &amp; Floors</a>
+        <a class="{{ 'active' if request.path == '/admin/rooms' else '' }}" href="{{ url_for('admin_management_page', section='rooms') }}"><b>▤</b> Rooms &amp; Classrooms</a>
+        <a class="{{ 'active' if request.path == '/admin/equipment' else '' }}" href="{{ url_for('admin_management_page', section='equipment') }}"><b>⌁</b> Equipment &amp; Devices</a>
+        <a class="{{ 'active' if request.path == '/admin/infrastructure-import' else '' }}" href="{{ url_for('admin_infrastructure_import_page') }}"><b>⇧</b> Automated Infrastructure Import</a>
+        <a class="{{ 'active' if request.path == '/admin/alerts' else '' }}" href="{{ url_for('admin_management_page', section='alerts') }}"><b>!</b> Alerts &amp; Notifications</a>
+        <a class="{{ 'active' if request.path == '/admin/campus-model' else '' }}" href="{{ url_for('admin_campus_model') }}"><b>⌖</b> Campus 3D Model</a>
+        <a class="{{ 'active' if request.path == '/admin/security' else '' }}" href="{{ url_for('admin_management_page', section='security') }}"><b>◉</b> Security Monitoring</a>
+        <a class="{{ 'active' if request.path == '/admin/faculty' else '' }}" href="{{ url_for('admin_management_page', section='faculty') }}"><b>♧</b> Faculty Management</a>
+        <a class="{{ 'active' if request.path == '/admin/users' else '' }}" href="{{ url_for('admin_management_page', section='users') }}"><b>♙</b> User Management</a>
+        <a href="{{ url_for('issues') }}"><b>◫</b> Maintenance Management</a>
+        <a href="{{ url_for('section_page', section='analytics') }}"><b>⌗</b> Reports &amp; Analytics</a>
+        <a href="{{ url_for('section_page', section='settings') }}"><b>⚙</b> Settings</a>
+        {% elif session.get('role') == 'Faculty' %}
+        <p class="nav-label">Faculty workspace</p>
+        <a class="{{ 'active' if page == 'Faculty Dashboard' else '' }}" href="{{ url_for('dashboard') }}"><b>⌂</b> Dashboard</a>
+        <a href="{{ url_for('dashboard') }}#my-classes"><b>▦</b> My Classes</a>
+        <a href="{{ url_for('dashboard') }}#student-roster"><b>♙</b> Student Roster</a>
+        <a href="{{ url_for('dashboard') }}#attendance"><b>✓</b> Attendance</a>
+        <a href="{{ url_for('dashboard') }}#assignments"><b>▤</b> Assignments</a>
+        <a href="{{ url_for('dashboard') }}#performance"><b>⌗</b> Academic Reports</a>
+        <a href="{{ url_for('dashboard') }}#announcements"><b>♢</b> Announcements</a>
+        <a href="{{ url_for('section_page', section='alerts') }}"><b>!</b> Campus Alerts</a>
+        <a href="{{ url_for('campus_map') }}"><b>⌖</b> Campus Facilities</a>
+        <a href="{{ url_for('issues') }}"><b>◫</b> Maintenance</a>
+        {% else %}
+        <p class="nav-label">Campus operations</p>
+        <a class="{{ 'active' if page == 'Dashboard' else '' }}" href="{{ url_for('dashboard') }}"><b>⌂</b> Dashboard</a>
+        <a href="{{ url_for('section_page', section='monitoring') }}"><b>⌁</b> Monitoring</a>
+        <a href="{{ url_for('section_page', section='alerts') }}"><b>!</b> Alerts {% if metrics is defined and metrics.alerts %}<em>{{ metrics.alerts }}</em>{% endif %}</a>
+        <a href="{{ url_for('issues') }}"><b>◫</b> Maintenance</a>
+        <a href="{{ url_for('section_page', section='reports') }}"><b>⌗</b> Reports</a>
+        {% endif %}
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-chip">
+          <span>{{ session.get('display_name', session.get('user', 'U'))[:2]|upper }}</span>
+          <div><strong>{{ session.get('display_name', session.get('user', 'User')) }}</strong><small>{{ session.get('role', 'Campus user') }}</small></div>
+        </div>
+        <a class="logout" href="{{ url_for('logout') }}">Logout ↗</a>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
+        <div><span class="breadcrumb">Smart Campus /</span><strong>{{ page }}</strong></div>
+        <div class="top-actions">
+          <button class="icon-button" type="button" aria-label="Notifications" onclick="window.location.href='{{ url_for('section_page', section='alerts') }}'">♢<i></i></button>
+          <div class="avatar">{{ session.get('display_name', session.get('user', 'U'))[:2]|upper }}</div>
+        </div>
+      </header>
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+  <script>
+    window.CURRENT_USER={{ session.get('display_name', session.get('user', 'User'))|tojson }};
+    window.CURRENT_USERNAME={{ session.get('user', '')|tojson }};
+    window.CURRENT_ROLE={{ session.get('role', 'Campus user')|tojson }};
+  </script>
+  <script async src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

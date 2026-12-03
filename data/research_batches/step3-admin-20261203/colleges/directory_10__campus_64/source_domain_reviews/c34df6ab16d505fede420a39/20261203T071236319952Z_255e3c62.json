@@ -1,0 +1,19 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 64,
+  "college_directory_id": 10,
+  "decision": "verified_official",
+  "domain_control_attested": true,
+  "evidence_checked": [
+    "https://mvjce.edu.in/programmes/artificial-intelligence-and-machine-learning/laboratories/"
+  ],
+  "review_note": "Official college infrastructure, laboratory, library, facilities, or institutional disclosure page selected for source-backed research; registration is not candidate approval.",
+  "review_sha256": "73fe0f550044d0c8974331124a9dff5f168192bf52e280ba449aff5bf598f63e",
+  "reviewed_at": "2026-12-03T07:12:34.298966+00:00",
+  "reviewer_identity": "Jayanth-u917",
+  "reviewer_role": "Administrator",
+  "schema_version": "source_domain_review_v1",
+  "source_domain": "mvjce.edu.in",
+  "source_id": "src_fe1ce3ee419e661161f0f3c4",
+  "source_url": "https://mvjce.edu.in/programmes/artificial-intelligence-and-machine-learning/laboratories/"
+}
